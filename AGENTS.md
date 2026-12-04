@@ -1,0 +1,14 @@
+# cutcipe — agent notes
+
+This repo is a collection of video-editing skills in `skills/<name>/SKILL.md` (standard SKILL.md format, read by Claude Code and Codex).
+When a request matches a skill's description, open that SKILL.md and follow it; `SKILL_DIR` in the commands means that skill's folder.
+
+- behind-subject-text — title behind the person (Remotion)
+- space-tunnel — 3D shard tunnel transition (Hypit)
+- ktv-captions — karaoke-style bilingual (zh + en) talking-head captions (ffmpeg + faster-whisper)
+- title-package — animated title presets (ffmpeg/libass)
+- rhythm-rough-cut — beat-synced rough cut and talking-head jump cuts (ffmpeg + librosa)
+
+House rules for every skill: keep the source aspect ratio; keep original audio, no sound effects unless asked;
+plan table → previews → render, waiting for the user's OK at each gate; check renders for glitch / black frames.
+Talk to the user in their language.

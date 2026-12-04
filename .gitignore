@@ -1,0 +1,13 @@
+work/
+*-work/
+node_modules/
+.hypit/
+__pycache__/
+*.mp4
+*.mov
+*.MOV
+*.webm
+*.wav
+*.m4a
+*.mp3
+.DS_Store
