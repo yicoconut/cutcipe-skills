@@ -1,0 +1,25 @@
+{
+  "name": "cinematic-tunnel",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "hypit": {
+    "project": true
+  },
+  "dependencies": {
+    "@hypit/hypit": "0.3.6",
+    "@hypit/composition": "0.1.0",
+    "@hypit/media": "0.1.0",
+    "@hypit/timeline": "0.1.0",
+    "@hypit/spatial": "0.1.0",
+    "@hypit/temporal": "0.1.0",
+    "@hypit/html-program": "0.1.1",
+    "@hypit/film": "0.2.0",
+    "@hypit/html-video": "0.2.0",
+    "@hypit/timeline-author": "0.2.0",
+    "@hypit/media-local": "0.2.1",
+    "@hypit/provider-html-local": "0.2.0",
+    "@cinematic/shard-tunnel": "file:packages/shard-tunnel",
+    "@hypit/media-operations": "0.2.0"
+  }
+}
