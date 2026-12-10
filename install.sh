@@ -23,4 +23,4 @@ for d in "${DESTS[@]}"; do
   done
   echo "installed ${SKILLS[*]} -> $d"
 done
-command -v ffmpeg >/dev/null || echo "note: ffmpeg is required by every skill (macOS: brew install ffmpeg)"
+command -v ffmpeg >/dev/null || echo "note: video-editing workflows require ffmpeg (macOS: brew install ffmpeg)"
