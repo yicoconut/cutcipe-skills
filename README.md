@@ -56,6 +56,8 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 
 新增 Skill 时，在 `skills/<英文标识>/` 创建一份 `SKILL.md`，并把它用到的脚本或参考文件放在同一目录。安装单个 Skill 时运行 `bash install.sh <英文标识>`。
 
+Cutcipe Motion 网页的口播、游戏模板和播客分类读取发布时的场景清单。新增或调整网页分类时，更新该清单里的 Skill 标识和动效 ID，再发布网页。[场景清单](catalog/motion-scenes.json)
+
 ## License
 MIT. Fonts downloaded by setup scripts are SIL OFL. Hypit and Remotion keep their own licenses (Remotion requires a company license for some commercial uses).
 
