@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "repository": "https://github.com/yicoconut/cutcipe-skills",
+  "skills": {
+    "motion-prompt": { "zh": "Motion Prompt 动效参考", "en": "Motion Prompt" },
+    "behind-subject-text": { "zh": "人物背后字幕", "en": "Behind-subject text" },
+    "ktv-captions": { "zh": "KTV 字幕", "en": "Karaoke captions" },
+    "title-package": { "zh": "标题包装", "en": "Title package" },
+    "rhythm-rough-cut": { "zh": "节奏粗剪", "en": "Rhythm rough cut" },
+    "space-tunnel": { "zh": "空间隧道", "en": "Space tunnel" }
+  },
+  "scenes": [
+    {
+      "id": "talking-head",
+      "label": { "zh": "口播", "en": "Talking head" },
+      "skills": ["motion-prompt", "ktv-captions", "behind-subject-text", "title-package", "rhythm-rough-cut"],
+      "effects": "all"
+    },
+    {
+      "id": "gaming",
+      "label": { "zh": "游戏模板", "en": "Gaming templates" },
+      "skills": ["motion-prompt", "rhythm-rough-cut", "title-package", "space-tunnel"],
+      "effects": [
+        "trans-glitch",
+        "trans-whip",
+        "sticker-arrow",
+        "move-ramp",
+        "data-gauge-chart",
+        "motion-glitch",
+        "motion-impact-shake",
+        "motion-motion-trail",
+        "motion-zoom-through",
+        "motion2-pixelate",
+        "motion2-shatter",
+        "cam-speed-ramp",
+        "cam-freeze-frame",
+        "cam2-pov-shot",
+        "cam2-montage",
+        "lp3-holographic-card",
+        "lp3-crt-effect",
+        "ui-toast"
+      ]
+    },
+    {
+      "id": "podcast",
+      "label": { "zh": "播客", "en": "Podcast" },
+      "skills": ["motion-prompt", "ktv-captions", "title-package", "rhythm-rough-cut"],
+      "effects": [
+        "caption-popin",
+        "caption-karaoke",
+        "caption-bilingual",
+        "caption-typeon",
+        "title-hook",
+        "title-lower",
+        "trans-jump",
+        "trans-dissolve",
+        "frame-split",
+        "beat-bars",
+        "motion2-split-screen",
+        "cam2-morph-cut",
+        "lp-sticky-header",
+        "lp-scroll-progress-bar",
+        "lp2-background-color-change",
+        "lp2-scrollspy",
+        "lp3-shrinking-header",
+        "ui-breadcrumbs"
+      ]
+    }
+  ]
+}
