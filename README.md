@@ -10,6 +10,7 @@
 | [`title-package`](skills/title-package/SKILL.md) | 7 animated title presets — cinema, chapter, location, typewriter, split, stamp, lower third — burned with libass | ffmpeg |
 | [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Scores raw clips, cuts them on the music's beats into an editable EDL, renders; one-command jump-cut for talking heads | ffmpeg · librosa |
 | [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Clean up fillers, repeated takes, and long pauses, with a timecoded cut list for review | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
+| [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Turn live-action street footage into an open-world HUD edit with a moving minimap, missions and XP | macOS · Python 3.11+ · Pillow · FFmpeg |
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Browse motion graphics, camera moves and transitions by number, then adapt selected examples to your project | Node 18+ · internet access for the upstream gallery |
 
 ## Install
@@ -52,6 +53,7 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 | `title-package` 标题包装 | 电影片名、章节卡、地点标签、打字机、合拢、砸字、人名条 |
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
+| `neon-video-hud` 霓虹游戏 HUD | 给实拍加动态地图、任务和 XP，交付成片及可编辑的事件文件 |
 | `motion-prompt` 动效参考 | 按编号查找上游动效、运镜、转场和界面效果，将选中的示例应用到自己的项目 |
 
 安装：`git clone` 后运行 `bash install.sh`，Claude Code 和 Codex 会同时装好。
