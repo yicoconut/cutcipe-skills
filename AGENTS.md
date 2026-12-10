@@ -8,7 +8,8 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - ktv-captions — karaoke-style bilingual (zh + en) talking-head captions (ffmpeg + faster-whisper)
 - title-package — animated title presets (ffmpeg/libass)
 - rhythm-rough-cut — beat-synced rough cut and talking-head jump cuts (ffmpeg + librosa)
+- motion-prompt — browse and adapt numbered motion, camera and interface effects from the upstream Motion Prompt library
 
-House rules for every skill: keep the source aspect ratio; keep original audio, no sound effects unless asked;
+House rules for editing workflows: keep the source aspect ratio; keep original audio, no sound effects unless asked;
 plan table → previews → render, waiting for the user's OK at each gate; check renders for glitch / black frames.
 Talk to the user in their language.
