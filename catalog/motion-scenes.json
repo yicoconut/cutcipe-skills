@@ -8,7 +8,8 @@
     "title-package": { "zh": "标题包装", "en": "Title package" },
     "rhythm-rough-cut": { "zh": "节奏粗剪", "en": "Rhythm rough cut" },
     "space-tunnel": { "zh": "空间隧道", "en": "Space tunnel" },
-    "talking-head-rough-cut": { "zh": "口播粗剪", "en": "Talking-head rough cut" }
+    "talking-head-rough-cut": { "zh": "口播粗剪", "en": "Talking-head rough cut" },
+    "neon-video-hud": { "zh": "霓虹游戏 HUD", "en": "Neon Video HUD" }
   },
   "scenes": [
     {
@@ -20,7 +21,7 @@
     {
       "id": "gaming",
       "label": { "zh": "游戏模板", "en": "Gaming templates" },
-      "skills": ["motion-prompt", "rhythm-rough-cut", "title-package", "space-tunnel"],
+      "skills": ["motion-prompt", "rhythm-rough-cut", "title-package", "space-tunnel", "neon-video-hud"],
       "effects": [
         "trans-glitch",
         "trans-whip",
