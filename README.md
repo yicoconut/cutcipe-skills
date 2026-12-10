@@ -1,6 +1,6 @@
 # cutcipe-skills ✂️ — video-editing skills for Claude Code & Codex
 
-**Cut + recipe.** Five skills for editing your footage, plus Motion Prompt for finding and adapting effects. The editing skills preserve the source aspect ratio and original audio by default.
+**Cut + recipe.** Skills for editing your footage, plus Motion Prompt for finding and adapting effects. The editing skills preserve the source aspect ratio and original audio by default.
 
 | Skill | What it does | Needs |
 |---|---|---|
@@ -9,6 +9,7 @@
 | [`ktv-captions`](skills/ktv-captions/SKILL.md) | Karaoke-style talking-head captions: Chinese line fills word by word, English translation underneath; burn in or export .ass/.srt | ffmpeg · faster-whisper |
 | [`title-package`](skills/title-package/SKILL.md) | 7 animated title presets — cinema, chapter, location, typewriter, split, stamp, lower third — burned with libass | ffmpeg |
 | [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Scores raw clips, cuts them on the music's beats into an editable EDL, renders; one-command jump-cut for talking heads | ffmpeg · librosa |
+| [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Clean up fillers, repeated takes, and long pauses, with a timecoded cut list for review | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Browse motion graphics, camera moves and transitions by number, then adapt selected examples to your project | Node 18+ · internet access for the upstream gallery |
 
 ## Install
@@ -41,7 +42,7 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 
 ## 中文说明
 
-**cutcipe = cut + recipe（剪辑配方）**。这里有 5 个剪辑 Skill 和 1 个动效参考 Skill。剪辑 Skill 在本机素材上先给方案、再出预览，确认后渲染。默认保持原片比例和原声。
+**cutcipe = cut + recipe（剪辑配方）**。这里有剪辑和动效参考 Skill。剪辑 Skill 在本机素材上先给方案、再出预览，确认后渲染。默认保持原片比例和原声。
 
 | Skill | 用途 |
 |---|---|
@@ -50,15 +51,18 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 | `ktv-captions` KTV 口播字幕 | 中文逐字扫色 + 英文翻译，烧录或导出 .ass / .srt |
 | `title-package` 标题包装 | 电影片名、章节卡、地点标签、打字机、合拢、砸字、人名条 |
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
+| `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
 | `motion-prompt` 动效参考 | 按编号查找上游动效、运镜、转场和界面效果，将选中的示例应用到自己的项目 |
 
 安装：`git clone` 后运行 `bash install.sh`，Claude Code 和 Codex 会同时装好。
 
 新增 Skill 时，在 `skills/<英文标识>/` 创建一份 `SKILL.md`，并把它用到的脚本或参考文件放在同一目录。安装单个 Skill 时运行 `bash install.sh <英文标识>`。
 
-Cutcipe Motion 网页的口播、游戏模板和播客分类读取发布时的场景清单。新增或调整网页分类时，更新该清单里的 Skill 标识和动效 ID，再发布网页。[场景清单](catalog/motion-scenes.json)
+Cutcipe Motion 网页的口播、游戏模板、播客和粗剪分类读取发布时的场景清单。新增或调整网页分类时，更新该清单里的 Skill 标识和动效 ID，再发布网页。[场景清单](catalog/motion-scenes.json)
 
 ## License
 MIT. Fonts downloaded by setup scripts are SIL OFL. Hypit and Remotion keep their own licenses (Remotion requires a company license for some commercial uses).
 
 Motion Prompt is by Shohei Ohtaki. The complete upstream skill directory was imported at commit `258f5f35016d1e2104aac9201f24df7a521cbe52` with its MIT license. The skill reads examples from the upstream catalog. [Source](https://github.com/showheyohtaki/motion-prompt/tree/258f5f35016d1e2104aac9201f24df7a521cbe52/skills/motion-prompt) · [Upstream MIT license](skills/motion-prompt/LICENSE)
+
+The talking-head rough-cut reference adapts the *Agent Video Editor* recipe by kmilo93sd. [Reference and source](skills/talking-head-rough-cut/references/talking-head.md) · [Upstream MIT license](skills/talking-head-rough-cut/LICENSE)

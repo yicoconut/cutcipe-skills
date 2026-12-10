@@ -7,7 +7,8 @@
     "ktv-captions": { "zh": "KTV 字幕", "en": "Karaoke captions" },
     "title-package": { "zh": "标题包装", "en": "Title package" },
     "rhythm-rough-cut": { "zh": "节奏粗剪", "en": "Rhythm rough cut" },
-    "space-tunnel": { "zh": "空间隧道", "en": "Space tunnel" }
+    "space-tunnel": { "zh": "空间隧道", "en": "Space tunnel" },
+    "talking-head-rough-cut": { "zh": "口播粗剪", "en": "Talking-head rough cut" }
   },
   "scenes": [
     {
@@ -65,6 +66,12 @@
         "lp3-shrinking-header",
         "ui-breadcrumbs"
       ]
+    },
+    {
+      "id": "rough-cut",
+      "label": { "zh": "粗剪", "en": "Rough cut" },
+      "skills": ["talking-head-rough-cut"],
+      "effects": []
     }
   ]
 }
