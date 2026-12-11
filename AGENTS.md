@@ -9,6 +9,7 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - title-package — animated title presets (ffmpeg/libass)
 - rhythm-rough-cut — beat-synced rough cut and talking-head jump cuts (ffmpeg + librosa)
 - talking-head-rough-cut — transcript-led cleanup for single-speaker videos and a timecoded cut list
+- talking-head-visual-preview — talking-head rough cut, bilingual captions, screen-recording B-roll and phonecall overlays
 - neon-video-hud — turn live-action street footage into an open-world HUD edit with an editable events file
 - motion-prompt — browse and adapt numbered motion, camera and interface effects from the upstream Motion Prompt library
 

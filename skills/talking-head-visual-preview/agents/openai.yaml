@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播剪辑与画面预览"
+  short_description: "从文案粗剪到 B-roll、phonecall、双语字幕和两轮确认后的成片"
+  default_prompt: "用 $talking-head-visual-preview 读取我的口播素材，给我逐段时间轴、画面和字幕方案，通过两轮确认后生成六帧左右的预览卡。"

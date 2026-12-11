@@ -9,13 +9,14 @@
     "rhythm-rough-cut": { "zh": "节奏粗剪", "en": "Rhythm rough cut" },
     "space-tunnel": { "zh": "空间隧道", "en": "Space tunnel" },
     "talking-head-rough-cut": { "zh": "口播粗剪", "en": "Talking-head rough cut" },
+    "talking-head-visual-preview": { "zh": "粗剪、双语字幕与录屏", "en": "Rough cut, bilingual captions and B-roll" },
     "neon-video-hud": { "zh": "霓虹游戏 HUD", "en": "Neon Video HUD" }
   },
   "scenes": [
     {
       "id": "talking-head",
       "label": { "zh": "口播", "en": "Talking head" },
-      "skills": ["motion-prompt", "ktv-captions", "behind-subject-text", "title-package", "rhythm-rough-cut"],
+      "skills": ["motion-prompt", "ktv-captions", "behind-subject-text", "title-package", "rhythm-rough-cut", "talking-head-visual-preview"],
       "effects": "all"
     },
     {
@@ -33,7 +34,7 @@
     {
       "id": "rough-cut",
       "label": { "zh": "粗剪", "en": "Rough cut" },
-      "skills": ["talking-head-rough-cut"],
+      "skills": ["talking-head-rough-cut", "talking-head-visual-preview"],
       "effects": []
     }
   ]
