@@ -1,0 +1,603 @@
+{
+  "items": [
+    {
+      "id": "title-hook",
+      "index": 9,
+      "kind": "overlay",
+      "name": {
+        "zh": "开头标题条",
+        "en": "Hook title"
+      },
+      "meaning": {
+        "zh": "开场先压一条大标题贴纸，第一句说完就退场，把脸和后面的字幕让出来。",
+        "en": "A large title sticker lands at the open and leaves when the first line finishes, so the face and later captions stay clear."
+      },
+      "prompt": {
+        "zh": "开头加一条标题贴纸。用样片的钩子文案，放在胸口安全区，1.5 秒左右退场。",
+        "en": "Open with a title sticker. Use the hook line, place it in the lower safe zone, and take it off by about 1.5s."
+      },
+      "timing": {
+        "zh": "0.05 秒弹入，1.25–1.55 秒退出。之后这条图层是空的。",
+        "en": "Spring in at 0.05s and leave between 1.25 and 1.55s. The layer is empty after that."
+      },
+      "specs": [
+        {
+          "zh": "黄底黑字黑描边，硬投影 8px",
+          "en": "Yellow fill, black type, black stroke, 8px hard shadow"
+        },
+        {
+          "zh": "不使用画面上半部，避免压住额头",
+          "en": "Stay out of the upper frame so the forehead stays clear"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Title_card"
+    },
+    {
+      "id": "title-lower",
+      "index": 10,
+      "kind": "overlay",
+      "name": {
+        "zh": "人名条",
+        "en": "Lower third"
+      },
+      "meaning": {
+        "zh": "左色条加名字和一行身份，从左侧擦入，停在胸口，片尾擦出。",
+        "en": "A name and a role line with a color block on the left. It wipes in, holds on the chest, and wipes out."
+      },
+      "prompt": {
+        "zh": "加人名条。名字一行，身份小字一行，左侧钴蓝竖条，从左擦入。",
+        "en": "Add a lower third. Name on the first line, role smaller underneath, cobalt bar on the left, wipe in from the left."
+      },
+      "timing": {
+        "zh": "0.35 秒开始擦入，4.35–4.75 秒擦出。",
+        "en": "Wipe in from 0.35s and wipe out from 4.35 to 4.75s."
+      },
+      "specs": [
+        {
+          "zh": "擦入 0.35 秒，easeInOut",
+          "en": "0.35s wipe, easeInOut"
+        },
+        {
+          "zh": "竖条宽 16px，颜色 #0047AB",
+          "en": "16px bar in #0047AB"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lower_third"
+    },
+    {
+      "id": "motion-mask-reveal",
+      "index": 53,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "mask-reveal",
+      "orig_num": 5,
+      "name": {
+        "zh": "分割线揭示",
+        "en": "Split-line Mask Reveal"
+      },
+      "meaning": {
+        "zh": "干净的标题入场，适合开场点题。",
+        "en": "A title and a subtitle reveal from a split line."
+      },
+      "prompt": {
+        "zh": "主标题「AI 自动剪口播」 / 副标题「3 秒出一条爆款」",
+        "en": "Reveal the title and subtitle from a center line."
+      },
+      "timing": {
+        "zh": "开场 0–0.5s 或说到主题词时：分割线从中心向两侧展开（0.4s）；主标题从线下方往上顶出、副标题从线上方往下露出（各约 0.65s，quintic ease-out，错开 0.2s）；透明度始终不变，只靠遮罩。退场主标题向上、副标题向下滑出遮罩（0.3s）。",
+        "en": "The line opens, then the two lines slide out from behind it."
+      },
+      "specs": [
+        {
+          "zh": "原卡横版两段文字以中间横线为界。竖屏保持上下结构：整体放胸口区 x 96–876、y 1040–1400。主标题 96–120px 粗体，副标题 44–56px；分割线宽约 600–760px、高 8px。标题若想放顶部，只能在 y 288–330，空间不够，不建议。",
+          "en": "Title block on the chest, not in the top strip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/005.txt"
+    },
+    {
+      "id": "motion-light-sweep",
+      "index": 69,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "light-sweep",
+      "orig_num": 22,
+      "name": {
+        "zh": "扫光",
+        "en": "Light Sweep"
+      },
+      "meaning": {
+        "zh": "标题条质感强调，常用。",
+        "en": "A light band crosses a title bar, then a star sparks."
+      },
+      "prompt": {
+        "zh": "标题条「AI 自动剪口播」+ ✨",
+        "en": "Sweep a light across the title bar."
+      },
+      "timing": {
+        "zh": "标题出现后 0.3s 开始扫光，光带 1.0s 内从左到右斜穿（倾斜约 24°，quadratic ease-in-out）；光带离开右上角时四角星闪一下（0.6s）。",
+        "en": "The band crosses in about 1s. A spark hits as it leaves."
+      },
+      "specs": [
+        {
+          "zh": "原卡是 400×112 的徽章。竖屏标题条约 760×140px，放胸口下方 x 106–866、y 1100–1240，圆角 32px；光带宽约 180px、细光线 18px，裁在标题条内。四角星放标题条右上角，注意 x ≤900。",
+          "en": "Bar about 760x150 on the chest. The spark stays left of x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/022.txt"
+    },
+    {
+      "id": "motion2-text-mask",
+      "index": 84,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "text-mask",
+      "orig_num": 133,
+      "name": {
+        "zh": "文字镂空（视频填充文字）",
+        "en": "Text Mask (Video-filled Text)"
+      },
+      "meaning": {
+        "zh": "文字镂空（视频填充文字）",
+        "en": "The title is a window onto a closer view of the presenter."
+      },
+      "prompt": {
+        "zh": "AI剪辑",
+        "en": "Fill AI CUT with a zoomed frame."
+      },
+      "timing": {
+        "zh": "开头 0–0.3s 出现大标题，文字内部的画面一直在动；在 3.5s 左右可以让文字外的画面短暂亮起到 100%（原版 3.45–3.85s 亮起、4.25–4.65s 回落），作为一次『揭晓』，再回到镂空。",
+        "en": "Dim the outside by 12%, then lift that dim around 3.5s."
+      },
+      "specs": [
+        {
+          "zh": "超粗大字『AI剪辑』，字号 260–340px，居中，放在胸前到腹部 y 1050–1400。做法：离屏画布画文字，再用 source-in 把一段画面合成进字形里，外加 6px 白描边。文字内填充的画面：用底层数字人的放大裁切（比如脸部特写）或一段纯色动态渐变，文字外的画面保持原样或压暗 12%——这里和原版相反（原版是字外 12%、字内全亮），因为我们要保留人物。不要把大字压在脸上。",
+          "en": "White stroke. The letters sit on the chest, not the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/133.txt"
+    },
+    {
+      "id": "lp-parallax-scrolling",
+      "index": 119,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "parallax-scrolling",
+      "orig_num": 73,
+      "name": {
+        "zh": "多层视差标题卡",
+        "en": "Parallax title card"
+      },
+      "meaning": {
+        "zh": "标题卡停在人物下方，底纹、山形和文字以不同速度上移。",
+        "en": "A title card sits below the face. The ground, the hills, and the type rise at different speeds."
+      },
+      "prompt": {
+        "zh": "标题卡：「AI 剪辑，一个人就是一支团队」，副标：3 个我每天都在用的工作流",
+        "en": "Title card: one person, a whole team. Subtitle: three workflows I use every day."
+      },
+      "timing": {
+        "zh": "开场后约 0.2 秒入场，0.8 秒内上移 120px，各层按 0.15、0.4、0.7、1.0 的系数走，停留后在 3.7 秒淡出。",
+        "en": "Enters just after the open, rises 120px over 0.8s at speeds 0.15, 0.4, 0.7 and 1.0, then fades after the hold."
+      },
+      "specs": [
+        {
+          "zh": "760×280 的透明卡放在 x 100、y 980，避开脸部 y 400–900。山和圆是自制矢量。",
+          "en": "A 760 by 280 card at x 100, y 980, below the face. Hills and the circle are drawn vectors."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/073.txt"
+    },
+    {
+      "id": "lp-sticky-header",
+      "index": 121,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "sticky-header",
+      "orig_num": 75,
+      "name": {
+        "zh": "常驻话题条",
+        "en": "Pinned topic bar"
+      },
+      "meaning": {
+        "zh": "一条半透明话题条贴在安全区顶边，换话题时改字。",
+        "en": "A translucent topic bar pins to the top of the safe area and changes line when the topic changes."
+      },
+      "prompt": {
+        "zh": "话题条常驻：「口播剪辑 · 第 2 步：去口癖」",
+        "en": "Pinned topic: Talking-head edit, step 2, cut the filler."
+      },
+      "timing": {
+        "zh": "约 0.2 秒从顶部滑入，带 12px 阴影，中段换两次字，片尾滑出。",
+        "en": "Slides in from the top around 0.2s with a 12px shadow, swaps the line twice, then slides out."
+      },
+      "specs": [
+        {
+          "zh": "828×64，x 72–900，y 296。左侧 40px 方标，文字 34px，右侧不放按钮。",
+          "en": "828 by 64 at y 296. A 40px mark on the left, 34px type, no button on the right."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/075.txt"
+    },
+    {
+      "id": "lp-marquee",
+      "index": 140,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "marquee",
+      "orig_num": 94,
+      "name": {
+        "zh": "滚动字幕带",
+        "en": "Ticker marquee band"
+      },
+      "meaning": {
+        "zh": "下巴下方一条深色字带匀速向左循环。",
+        "en": "A dark ticker under the chin loops to the left at a steady speed."
+      },
+      "prompt": {
+        "zh": "滚动文字：口播剪辑 · 字幕包装 · 数字人 · 模板 · AI 工具",
+        "en": "Ticker: talking head, captions, avatar, templates, AI tools."
+      },
+      "timing": {
+        "zh": "中段淡入，约 4.8 秒走完一整组，无缝循环，段末 0.3 秒淡出。",
+        "en": "Fades in mid-clip, loops one group about every 4.8s, then fades out."
+      },
+      "specs": [
+        {
+          "zh": "带高 72px，y 1020–1092，x 72–900，文字 40px。",
+          "en": "72px band at y 1020, x 72 to 900, 40px type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/094.txt"
+    },
+    {
+      "id": "lp2-hide-on-scroll-header",
+      "index": 147,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "hide-on-scroll-header",
+      "orig_num": 149,
+      "name": {
+        "zh": "话题条滑出让位",
+        "en": "Hide-on-scroll bar slide-away"
+      },
+      "meaning": {
+        "zh": "话题条先停在安全区顶边，讲到案例时向上滑走，回到主线再滑回来。",
+        "en": "The topic bar sits at the top of the safe area, slides away for the case, then returns."
+      },
+      "prompt": {
+        "zh": "讲到案例细节时，话题条先收起",
+        "en": "The bar steps aside for the case, then comes back."
+      },
+      "timing": {
+        "zh": "0.15 秒滑入，1.55 秒滑出，3.15 秒滑回。",
+        "en": "In at 0.15s, away at 1.55s, back at 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "828×64，x 72–900，y 296。由节拍触发，不跟滚动。",
+          "en": "828 by 64 at y 296. The beat triggers it, not a scroll."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/149.txt"
+    },
+    {
+      "id": "lp3-shrinking-header",
+      "index": 171,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "shrinking-header",
+      "orig_num": 245,
+      "name": {
+        "zh": "人名条收缩成胶囊",
+        "en": "Shrinking lower-third pill"
+      },
+      "meaning": {
+        "zh": "人名条先以全宽出现在胸口下，再收成一条黑胶囊。",
+        "en": "The name bar opens wide under the chest, then shrinks into a black pill."
+      },
+      "prompt": {
+        "zh": "张三，做 AI 剪辑",
+        "en": "Alex, an AI editor."
+      },
+      "timing": {
+        "zh": "0.2 秒淡入，2.4 秒起用 0.9 秒收缩。",
+        "en": "Fades in at 0.2s and shrinks from 2.4s over 0.9s."
+      },
+      "specs": [
+        {
+          "zh": "全宽 828×80 在 y 1020，胶囊 520×60。不盖脸。",
+          "en": "Full size is 828 by 80 at y 1020. The pill is 520 by 60. The face stays clear."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/245.txt"
+    },
+    {
+      "id": "ui-breadcrumbs",
+      "index": 208,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "breadcrumbs",
+      "orig_num": 66,
+      "name": {
+        "zh": "路径式话题条",
+        "en": "Breadcrumb topic bar"
+      },
+      "meaning": {
+        "zh": "头顶一条路径先写到口播剪辑，点一下教程后，后面那层淡掉。",
+        "en": "A path above the head names the talking-head layer, then that layer fades when lessons is tapped."
+      },
+      "prompt": {
+        "zh": "首页，教程，口播剪辑。我们讲到哪一层。",
+        "en": "Home, lessons, talking head. This is the layer we are on."
+      },
+      "timing": {
+        "zh": "0.85 秒点教程，末级 0.3 秒淡出。",
+        "en": "Lessons is tapped at 0.85s and the last crumb fades over 0.3s."
+      },
+      "specs": [
+        {
+          "zh": "奶油条 y 296、宽 756。字 32px。不压到脸上。",
+          "en": "The cream bar is at y 296 and 756 wide. Type is 32px. It stays off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/066.txt"
+    },
+    {
+      "id": "sc-brace-expand",
+      "index": 225,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "brace-expand",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "花括号弹开揭示标题",
+        "en": "Brace Expand"
+      },
+      "meaning": {
+        "zh": "{ 本期主题：AI 剪辑 }",
+        "en": "The brace Expand move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "{ 本期主题：AI 剪辑 }",
+        "en": "Show Brace Expand on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.2s 光标闪一下；0.2s 一对小括号硬切出现；0.2–0.9s 括号带过冲向左右弹开并放大；文字的 clip 宽度严格跟括号内缘同时展开；0.9–1.4s 落定；1.4s 后字距微松；停留到 4.4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-gradient-transition",
+      "index": 252,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "gradient-transition",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "渐变条在三类渐变间平滑过渡",
+        "en": "Gradient Transition"
+      },
+      "meaning": {
+        "zh": "这一期，三件事",
+        "en": "The gradient Transition move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期，三件事",
+        "en": "Show Gradient Transition on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.6s 线性渐变；1.6–3.2s 径向渐变；3.2–4.8s 圆锥渐变；段间 0.2s 交叉淡化换类型；同类型内部角度、色标、中心、半径逐参数插值。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-paper-title-card",
+      "index": 277,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "paper-title-card",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "纸质压印标题条",
+        "en": "Paper Title Card"
+      },
+      "meaning": {
+        "zh": "接下来，我们看看它到底值不值",
+        "en": "The paper Title Card move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "接下来，我们看看它到底值不值",
+        "en": "Show Paper Title Card on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.2s 逐词压印上纸（每词 0.15s）；强调词斜体强调色；1.2–1.5s 短划线收束；停留到 4.3s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-title-demote-to-label",
+      "index": 308,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "title-demote-to-label",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "大标题降格为小节标签",
+        "en": "Title Demote To Label"
+      },
+      "meaning": {
+        "zh": "第二部分：怎么剪",
+        "en": "The title Demote To Label move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "第二部分：怎么剪",
+        "en": "Show Title Demote To Label on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.8s 大标题居中显影；0.8–1.6s 站稳一拍；1.6–2.4s 连续缩小到 0.3 倍并平移到左侧落成小节标签；之后内容区条目在标签下生长；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-010",
+      "index": 329,
+      "group": "titlebar",
+      "kind": "footage",
+      "orig_id": "010",
+      "orig_num": 10,
+      "scene": "竖屏",
+      "name": {
+        "zh": "像素街机 HUD 标题",
+        "en": "Pixel 8-bit CRT platformer"
+      },
+      "meaning": {
+        "zh": "「第 3 关：别再手动对账！」，左上角「分数 00450 生命 ❤❤❤」",
+        "en": "The pixel 8-bit CRT platformer treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "「第 3 关：别再手动对账！」，左上角「分数 00450 生命 ❤❤❤」",
+        "en": "Show Pixel 8-bit CRT platformer on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 标题逐字像素式落下并各弹一次；1–2s 第二行关键词闪烁；2–4s 左上 HUD 分数随口播跳字加分；4–5s「通关」像素星星爆开。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-140",
+      "index": 361,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "140",
+      "orig_num": 140,
+      "scene": "竖屏",
+      "name": {
+        "zh": "手绘招牌",
+        "en": "Saigon sign painter"
+      },
+      "meaning": {
+        "zh": "蓝色铁皮招牌上，毛笔逐笔写出「阿华牛肉面」，下方一行小字「巷子深处」",
+        "en": "The saigon sign painter card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "蓝色铁皮招牌上，毛笔逐笔写出「阿华牛肉面」，下方一行小字「巷子深处」",
+        "en": "Show Saigon sign painter on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.3s 空白招牌和边框，毛笔从右侧飞入，涂出两笔试色；0.3–1.2s 毛笔沿笔画写出大字；1.2–3s 红色描边与奶油外描边出现；3–5s 一行小字加铆钉高光。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-podcast-trich-doan",
+      "index": 367,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "podcast-trich-doan",
+      "orig_num": 4,
+      "scene": "竖屏",
+      "name": {
+        "zh": "播客片段（置顶标题）",
+        "en": "Podcast clip"
+      },
+      "meaning": {
+        "zh": "节目名「创业夜话」＋金句「别在三十岁前买房」",
+        "en": "The podcast clip card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "节目名「创业夜话」＋金句「别在三十岁前买房」",
+        "en": "Show Podcast clip on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.8s 顶部标题卡滑入并保持到结束；字幕 2–3 字一组轻轻上滑；1 个关键词变橙。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-ban-tin-nhanh",
+      "index": 372,
+      "group": "titlebar",
+      "kind": "overlay",
+      "orig_id": "ban-tin-nhanh",
+      "orig_num": 9,
+      "scene": "竖屏",
+      "name": {
+        "zh": "快讯滚动条",
+        "en": "Quick news"
+      },
+      "meaning": {
+        "zh": "红标「快讯」＋「今日起，新规正式实施」",
+        "en": "The quick news card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "红标「快讯」＋「今日起，新规正式实施」",
+        "en": "Show Quick news on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 红标滑入；字幕条整条从左滑入；数字变青；每句话一次 1.08× 轻推。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    }
+  ]
+}

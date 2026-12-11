@@ -1,0 +1,1512 @@
+{
+  "stats": {
+    "caption-popin": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "caption-karaoke": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "caption-bilingual": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "caption-typeon": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "caption-bounce": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "keyword-burst": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "keyword-underline": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "keyword-tracking": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "title-hook": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "title-lower": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-hard": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-jump": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-whip": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-dissolve": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-fade": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-wipe": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "trans-glitch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "move-punch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "move-ramp": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sticker-arrow": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "list-points": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "frame-split": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "beat-bars": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cta-follow": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-venn-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-2x2-matrix": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-logic-tree": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-pyramid-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-mind-map": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-flowchart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-cycle-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-fishbone-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-scatter-plot": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-bubble-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-heatmap": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-radar-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-gauge-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-combo-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-pictogram-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-100-stacked-bar-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-gantt-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-timeline": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-funnel-chart": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-customer-journey-map": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-treemap": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-swimlane-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-chevron-process": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "data-concentric-circle-diagram": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-pop-in": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-stagger": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-burst": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-line-draw": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-mask-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-typewriter": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-count-up": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-kinetic-typography": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-easing": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-overshoot": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-squash-and-stretch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-shape-morph": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-liquid-motion": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-motion-trail": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-particles": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-mask-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-shape-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-liquid-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-zoom-through": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-flip": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-light-sweep": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-glitch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion-impact-shake": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-anticipation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-follow-through": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-bounce": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-wiggle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-pulse": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-motion-path": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-ping-pong-loop": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-stop-motion-style": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-text-scramble": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-wave-text": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-text-on-a-path": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-variable-font-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-text-mask": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-repeater": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-kaleidoscope": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-line-boil": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-push-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-blinds-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-cube-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-page-curl": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-pixelate": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-shatter": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-exploded-view": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "motion2-split-screen": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-pan": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-tilt": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-dolly-in": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-zoom-in": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-handheld": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-dutch-angle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-slow-motion": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-speed-ramp": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-freeze-frame": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-jump-cut": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-whip-pan": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-cross-dissolve": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-wipe": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam-smash-cut": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-barrel-roll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-steadicam": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-pov-shot": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-extreme-close-up": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-insert-shot": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-morph-cut": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-fade-to-black": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-iris-out": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "cam2-montage": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-parallax-scrolling": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-fade-in-on-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-sticky-header": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-pinning": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-horizontal-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-scroll-snap": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-scroll-progress-bar": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-highlighter-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-hover-lift": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-image-zoom-on-hover": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-cursor-follower": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-magnetic-button": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-ripple-effect": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-underline-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-before-after-slider": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-exit-intent-popup": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-preloader": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-lazy-loading": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-infinite-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-page-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-smooth-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-marquee": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-animated-gradient": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp-floating-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-timeline-on-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-scroll-text-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-stacking-cards": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-background-color-change": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-hide-on-scroll-header": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-scrollspy": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-back-to-top-button": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-zoom-on-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-3d-tilt": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-spotlight-hover": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-image-swap-on-hover": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-text-roll-on-hover": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-hover-image-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-floating-label": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-inline-validation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-loading-button": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-view-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-lightbox": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-hotspots": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-countdown-timer": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-animated-shape-divider": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-like-button-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-scroll-down-cue": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp2-background-video": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-scrollytelling": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-image-sequence-on-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-velocity-skew": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-multi-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-shrinking-header": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-reveal-footer": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-cover-flow": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-infinite-canvas": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-dock-magnification": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-holographic-card": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-image-trail": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-fluid-simulation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-scratch-to-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-swipe-cards": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-split-flap-display": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-flip-animation": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-liquid-glass": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-fluted-glass": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-liquid-metal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-caustics": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-dappled-light": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-topographic-contour-lines": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-halftone": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lp3-crt-effect": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-modal-dialog": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-drawer": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-bottom-sheet": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-accordion": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-dropdown-menu": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-tooltip": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-popover": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-toast": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-tabs": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-carousel": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-toggle-switch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-segmented-control": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-filter-chips": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-range-slider": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-stepper": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-pagination": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-hamburger-menu": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-breadcrumbs": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-mega-menu": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-step-indicator": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-skeleton-screen": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-spinner": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-badge": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "ui-empty-state": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-assemble-then-type-flyin": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-aurora-bloom-bg-flip": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-autolayout-gap-dial": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-avatar-bracket-carousel": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-beat-cut-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-beat-step-list-theme-cycle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-before-after-slider-scrub": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-bezier-source-converge-merge": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-blur-slide": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-bottom-push-stack-wipe": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-brace-expand": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-brand-frame-snap": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-brand-ink-open": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-canvas-materialize-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-card-flip-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-card-stack": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-carousel-3d": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-chart-live-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-chip-grid-single-select-blackout": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-circle-match-iris": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-cloner-depth-echo": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-collab-cursor-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-countdown-arc-scatter": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-crane-rise-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-crash-zoom-punch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-deck-deal-flyin": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-doc-park-left-pill-deal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-document-typewriter-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-draw-svg-trace": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-element-body-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-flying-words": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-fracture": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-fui-hud-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-gauge-readout-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-glass-pill-dictation-typing": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-glitch-cycle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-glow-flyline-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-gradient-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-gradient-word-sweep": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-grain-dissolve": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-hashtag-to-pill-materialize": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-icon-field-colorize": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-icon-performance-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-impact-feedback": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-integration-hub-map": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-lead-word-zoom-assemble": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-letterspace-materialize": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-light-play-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-line-carry-transition": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-list-reveal": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-list-stack-press": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-logo-shrink-wordmark-lockup": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-magician-card-flourish": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-marker-underline-title": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-mosaic-reframe": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-neon-frame-forerun": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-neon-triple-marquee": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-orbit-ring-title-open": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-outline-word-fill": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-outro-group-photo-launch": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-page-turn-transitions": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-panel-grid-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-paper-title-card": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-picker-carousel-feature-cycle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-pill-chip-slot-cycle-handled": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-pill-slot-cycle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-print-texture-transitions": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-product-card-progressive-assemble": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-quad-split-parallel-scenes": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-radial-ripple-phone-chips": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-radial-wave": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-research-card-stack-scroll": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-rhythm-interrupt-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-riso-print-hits": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-row-embed": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-sakuga-timing-shift": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-scan-bracket-sweep": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-scanline-annotate-focus": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-scanline-assemble-flyin": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-scroll-brake-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-segmented-thumb-hero": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-shot-transitions": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-slam-entrance-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-speed-ramp-freeze": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-spotlight-hero-card": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-spotlight-sweep-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-stroke-segment-build": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-tear-streak-transitions": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-tension-camera-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-text-as-mask": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-text-column-converge": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-theme-switch-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-timeline-travel": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-title-demote-to-label": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-trailer-grammar-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-transition-hidden-cut": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-transition-travel": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-type-and-filter": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-type-assembly-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-type-entrance-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-type-rhythm-sync": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-typewriter-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-ui-strip-away-outro": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-ui-to-brand-morph": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-value-stagger-gradient": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-vertical-word-roll-blur-cycle": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-voice-waveform-live": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-wall-reveal-moves": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-white-flash-logo-simplify-cut": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-wipe-transitions": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-word-relay-filmstrip": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "sc-word-relay-geometry": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-007": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-009": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-010": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-022": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-037": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-038": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-039": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-042": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-043": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-045": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-046": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-048": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-051": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-056": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-062": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-066": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-071": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-076": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-089": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-092": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-100": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-103": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-108": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-109": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-111": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-112": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-113": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-115": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-120": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-124": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-127": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-128": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-136": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-138": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-140": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-141": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-142": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-sach-gon": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-phu-de-nay-mau": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-thong-tin-do-hoa": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-podcast-trich-doan": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-ke-chuyen": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-top-danh-sach": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-review-san-pham": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-huong-dan-buoc": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-ban-tin-nhanh": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-quan-diem-gat": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-chot-don-livestream": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-vlog-nhe": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-meo-15s": {
+      "downloads": 0,
+      "likes": 0
+    },
+    "lr-cau-noi-hay": {
+      "downloads": 0,
+      "likes": 0
+    }
+  }
+}

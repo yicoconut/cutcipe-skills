@@ -1,0 +1,571 @@
+{
+  "items": [
+    {
+      "id": "beat-bars",
+      "index": 23,
+      "kind": "overlay",
+      "name": {
+        "zh": "声浪条",
+        "en": "Sound bars"
+      },
+      "meaning": {
+        "zh": "一排声浪跟着设计好的语句能量起伏。样片没有声音，所以这是对齐台词的能量包络，不是从音频里测出来的。",
+        "en": "A row of bars follows a designed speech envelope. The clip is silent, so this is timed to the lines, not measured from audio."
+      },
+      "prompt": {
+        "zh": "加声浪条。有台词时抬高，气口时落下。不要假装分析了这条无声样片。",
+        "en": "Add sound bars. Rise on the spoken lines and fall in the gaps. Do not pretend this silent clip was analyzed."
+      },
+      "timing": {
+        "zh": "能量包络覆盖四句台词，句内用正弦做出起伏，句间接近静音。",
+        "en": "The envelope covers the four lines, with a sine inside each line and near-silence in the gaps."
+      },
+      "specs": [
+        {
+          "zh": "12 根条，相位错开，颜色黄到钴蓝",
+          "en": "12 bars, offset phase, yellow to cobalt"
+        },
+        {
+          "zh": "整体放在字幕安全带里",
+          "en": "The group sits in the caption band"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Music_visualization"
+    },
+    {
+      "id": "motion2-stop-motion-style",
+      "index": 79,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "stop-motion-style",
+      "orig_num": 128,
+      "name": {
+        "zh": "定格动画（低帧率卡顿）",
+        "en": "Stop-motion Look (Posterize Time)"
+      },
+      "meaning": {
+        "zh": "低帧率和抖动是纯画面效果，不依赖声音。",
+        "en": "The presenter holds about 8 frames a second for a short beat."
+      },
+      "prompt": {
+        "zh": "手作感 · 8 帧/秒",
+        "en": "Posterize the frame at 8 fps with a small jitter."
+      },
+      "timing": {
+        "zh": "用在一个轻松的小段落（约 1.5–2.5s），比如讲『想要手作感』时；段首段尾各用 0.1s 在正常 30fps 和 8fps 之间切换。",
+        "en": "About 2.4s, with 0.1s ramps at each end."
+      },
+      "specs": [
+        {
+          "zh": "这是对人物画面本身做处理：把底层数字人降到约 8fps（canvas 里按时间 u 取整到 0.125s 一档，用该档起点的视频帧 drawImage，每档保持约 0.125s），每帧叠加固定随机的轻微偏移（±8–10px 横向、±7–9px 纵向，旋转 ±0.15rad，缩放 ±5%），让画面像定格拍摄一样抖。前两帧以 0.28、0.12 透明度叠成洋葱皮残影。原版上下的胶片齿孔黑边（各 26px）和『8コマ/秒』标签，竖屏里建议去掉，或只在左下安全区放一个小标签『8 帧/秒』。注意：底片是对口型的数字人，降帧后嘴型会变卡，时长不宜超过 2.5s。",
+          "en": "Onion-skin the previous two holds. Label sits in the safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/128.txt"
+    },
+    {
+      "id": "motion2-kaleidoscope",
+      "index": 86,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "kaleidoscope",
+      "orig_num": 135,
+      "name": {
+        "zh": "万花筒",
+        "en": "Kaleidoscope"
+      },
+      "meaning": {
+        "zh": "万花筒",
+        "en": "The frame mirrors into eight wedges for under a second."
+      },
+      "prompt": {
+        "zh": "（无文字，或角落小字「换个风格」）",
+        "en": "Mirror the picture into 8 slices from the center."
+      },
+      "timing": {
+        "zh": "在兴奋的高潮句或两句话之间的气口处出现：0.3s 从中心扩散铺满，保持 0.6–1.0s，0.3s 收回；也可以当作两句之间的风格化转场。",
+        "en": "Open, hold, and close within 0.95s."
+      },
+      "specs": [
+        {
+          "zh": "原版是一个楔形里 13 个自绘彩色图形（圆、菱形、三角），做 8 等分镜像对称，图形从中心向外扩散到半径 300，整组每 4.7s 转 90°。竖屏改编有两种：① 叠加层：自绘图形的万花筒，中心放在画面中心 (540, 960) 或下半部 (486, 1200)，作为装饰；② 画面处理：把底层数字人画面本身做 8 瓣镜像，这样会把人脸镜像成花纹。作为转场建议用 ②，时长 ≤ 1s，避免长时间遮住人物。中心的白色八角星保留。",
+          "en": "White eight-point star at the center."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/135.txt"
+    },
+    {
+      "id": "cam-slow-motion",
+      "index": 102,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "slow-motion",
+      "orig_num": 37,
+      "name": {
+        "zh": "慢动作",
+        "en": "Slow Motion"
+      },
+      "meaning": {
+        "zh": "改变播放速度即可展示；无声样片不会暴露音画问题。",
+        "en": "Half speed, with the two nearest stored frames crossfaded."
+      },
+      "prompt": {
+        "zh": "右上安全区内角标：「慢动作 ×0.5」",
+        "en": "Badge: Slow x0.5."
+      },
+      "timing": {
+        "zh": "在博主表情最兴奋的一瞬间（比如张嘴笑）放慢 1.0–1.5s，再恢复正常速度。",
+        "en": "Slow the excited beat for about 1.3s, then resume."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版固定机位，人物一次跳跃被拉长到 3.8s（相当于 120fps ×0.25），落叶也慢速飘落，右上角显示「120fps ×0.25」。竖屏改编：把样片局部播放速度降到 0.5×，引擎在浏览器 canvas 里渲染：canvas 不能插帧，30fps 素材降到 0.5× 时同一帧会被重复显示，看起来一顿一顿。可在相邻两帧之间按小数时间做透明度混合（globalAlpha 交叉淡化两帧）来柔化卡顿，或把慢放幅度控制在 0.75× 左右。注意：口播慢动作会让嘴型变慢，因为无声所以不会出现音画不同步，但嘴型节奏会显得拖。角标放 x 600–900、y 300–370（右边界 900 以内）。",
+          "en": "globalAlpha blends adjacent stored frames. The clip is silent, so the mouth simply drags."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/037.txt"
+    },
+    {
+      "id": "cam-speed-ramp",
+      "index": 103,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "speed-ramp",
+      "orig_num": 38,
+      "name": {
+        "zh": "速度渐变（变速）",
+        "en": "Speed Ramp"
+      },
+      "meaning": {
+        "zh": "时间重映射加一张速度曲线即可，无声不影响。",
+        "en": "The picture goes fast, then slow. A curve shows the rate."
+      },
+      "prompt": {
+        "zh": "速度曲线小图 + 「×2.4 → ×0.25」",
+        "en": "Curve from x2.4 down to x0.25."
+      },
+      "timing": {
+        "zh": "前段快速，到关键表情（兴奋张嘴）前 0.3s 平滑降到慢速，慢速保持约 1s 后恢复。",
+        "en": "Fast, ease down before the expression, hold about 1s, then recover."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版同一镜头内播放速度从 2.4× 平滑降到 0.25×（切换用 0.7s 二次缓入缓出），人物跑步跳跃，左下角有 120×40px 速度曲线和蓝色当前点。竖屏改编：对样片做时间重映射，先快后慢。速度曲线小图放在左侧 x 72–380、y 1180–1400（胸口毛衣区域，纯色好读，且在底部 1480 以上），曲线线宽 5px，当前点半径 10px。曲线是叠加层，可透明导出；变速本身作用于画面。",
+          "en": "Curve at the left of the chest, 5px stroke, 10px dot. The slow part blends stored frames."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/038.txt"
+    },
+    {
+      "id": "cam-freeze-frame",
+      "index": 104,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "freeze-frame",
+      "orig_num": 40,
+      "name": {
+        "zh": "定格",
+        "en": "Freeze Frame"
+      },
+      "meaning": {
+        "zh": "冻结一帧即可，口播里常用作强调。",
+        "en": "One frame holds, with a border, a pause mark, and a line of type."
+      },
+      "prompt": {
+        "zh": "定格时叠大字：「就是这一刻！」",
+        "en": "This moment!"
+      },
+      "timing": {
+        "zh": "在博主说到关键词或表情最高点时定格 0.8–1.2s，再继续播放。",
+        "en": "Hold about 1.1s on the peak, then continue."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版在跳跃顶点停 1.4s（1.6s 停、3.0s 继续），定格期间画面四周出现 5px 蓝色边框，底部中央有白色圆角框里的暂停图标（两条蓝竖条），0.12s 淡入淡出，右上角显示 FREEZE。竖屏改编：选一个嘴型好看、表情兴奋的帧定格。蓝色边框改为内缩到安全区内的描边（x 72–900、y 288–1480，线宽 10–12px），或干脆不用边框。暂停图标不要放底部中央（底部 440px 是平台 UI），改放左上 x 72–200、y 300–420。定格时叠的大字放胸口区域 y 1080–1320，居中于 x 72–900，字号 96–130px。注意定格会让 5s 样片的后续内容被截短，需要从定格点继续时总时长会变长。",
+          "en": "Stroke inside the safe zone. Pause mark at the upper left. Type on the chest."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/040.txt"
+    },
+    {
+      "id": "cam2-montage",
+      "index": 118,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "montage",
+      "orig_num": 192,
+      "name": {
+        "zh": "蒙太奇（快切段落）",
+        "en": "Montage"
+      },
+      "meaning": {
+        "zh": "是用同一素材不同裁切模拟的蒙太奇，机位变化有限，但快切节奏和日期跳跃能表达出来。",
+        "en": "Six hard cuts with different crops, and a day label that jumps."
+      },
+      "prompt": {
+        "zh": "第 1 天 → 第 7 天 → 第 30 天",
+        "en": "Day 1 through day 30."
+      },
+      "timing": {
+        "zh": "5s 内切 6 段，每段约 0.83s，切点 0 / 0.83 / 1.67 / 2.5 / 3.33 / 4.17s，全部硬切 0 帧；右上角日期随段跳 '第 1 天→第 3 天→第 7 天→第 12 天→第 20 天→第 30 天'。",
+        "en": "Cuts at 0, 0.83, 1.67, 2.5, 3.33 and 4.17s."
+      },
+      "specs": [
+        {
+          "zh": "原作：7 个短镜头直切（0.75/0.7/0.65/0.65/0.65/0.6/0.7s），每个镜头机位、高度、焦距都不同（跟拍跑者、跳跃、日出、仰拍举手、城市行走、环绕、旗前举手），右上日期 DAY 1→30，底部时间带 7 段、当前段蓝色。与 Jump cut 区别：Jump cut 保持同一构图。竖屏改编：只有一段样片，用同一段的不同裁切和缩放假装不同机位：100% 原构图 / 130% 推近脸 / 115% 偏左裁 / 160% 眼部 / 110% 偏低取胸口 / 140% 偏右裁，6 段硬切，每段取样片不同时间点以增加变化。右上安全区 x 600–900、y 300–372 放日期标签 44px 粗体白字黑描边。底部时间带不搬。",
+          "en": "Crops stand in for different setups. The day label sits in the upper right of the safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/192.txt"
+    },
+    {
+      "id": "lp-scroll-progress-bar",
+      "index": 125,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "scroll-progress-bar",
+      "orig_num": 79,
+      "name": {
+        "zh": "口播进度条",
+        "en": "Speech progress bar"
+      },
+      "meaning": {
+        "zh": "顶边一条进度按四步走完，不显示百分比。",
+        "en": "A bar along the top fills in four steps, with no percent numerals."
+      },
+      "prompt": {
+        "zh": "进度条跟着讲解，一共分 4 个部分",
+        "en": "A progress bar in four parts, with no percent numerals."
+      },
+      "timing": {
+        "zh": "每步 0.45 秒推进、再停 0.4 秒，满格后淡出。",
+        "en": "Each step moves for 0.45s and holds 0.4s, then the bar fades."
+      },
+      "specs": [
+        {
+          "zh": "x 72–900，y 296，高 8px。四个圆点标出章节。",
+          "en": "8px bar at y 296, x 72 to 900, with four chapter dots."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/079.txt"
+    },
+    {
+      "id": "lp3-image-trail",
+      "index": 177,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "image-trail",
+      "orig_num": 251,
+      "name": {
+        "zh": "图片拖尾落点",
+        "en": "Image trail drops"
+      },
+      "meaning": {
+        "zh": "手指沿路径走动，每隔一会儿落下一张会缩小的色块照片。",
+        "en": "A finger walks a path and drops swatches that shrink away."
+      },
+      "prompt": {
+        "zh": "一路记下来的素材",
+        "en": "Notes dropped along the way."
+      },
+      "timing": {
+        "zh": "从 0.4 秒起大约每 0.12 秒落一张，寿命 0.85 秒。",
+        "en": "Drops about every 0.12s from 0.4s, and each lasts 0.85s."
+      },
+      "specs": [
+        {
+          "zh": "照片落在 y 980 以下。没有文字，也没有库存照片。",
+          "en": "Drops stay below y 980. No type and no stock photos."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/251.txt"
+    },
+    {
+      "id": "ui-pagination",
+      "index": 206,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "pagination",
+      "orig_num": 64,
+      "name": {
+        "zh": "页码圆点切换",
+        "en": "Pagination pager"
+      },
+      "meaning": {
+        "zh": "页码圆点从第 1 页跳到第 2 页、第 3 页，再回到第 1 页，上面的三行跟着换。",
+        "en": "The pager steps from page 1 to 2 to 3 and back, and the three lines above change with it."
+      },
+      "prompt": {
+        "zh": "第 1 页、第 2 页、第 3 页，分三页看完。",
+        "en": "Page 1, page 2, page 3. Read it in three beats."
+      },
+      "timing": {
+        "zh": "0.7、1.9、3.1 秒各跳一页，蓝圆 0.2 秒移过去。",
+        "en": "Pages change at 0.7, 1.9 and 3.1s. The blue circle moves over 0.2s."
+      },
+      "specs": [
+        {
+          "zh": "七个圆直径 80，y 1420，居中。列表在 y 1060。",
+          "en": "Seven circles of diameter 80 sit at y 1420, centered. The list is at y 1060."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/064.txt"
+    },
+    {
+      "id": "sc-beat-step-list-theme-cycle",
+      "index": 220,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "beat-step-list-theme-cycle",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "三通道节拍器（列表／胶囊／底色同拍）",
+        "en": "Beat Step List Theme Cycle"
+      },
+      "meaning": {
+        "zh": "轻快 · 沉稳 · 热烈 · 克制",
+        "en": "The beat Step List Theme Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "轻快 · 沉稳 · 热烈 · 克制",
+        "en": "Show Beat Step List Theme Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 铺垫；每拍 0.6s，共 4 拍（0.6–3.0s）；每拍同帧完成列表上移一行、胶囊换色、全场色调换色；3.0s 起收尾 hold，停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-impact-feedback",
+      "index": 258,
+      "group": "beat",
+      "kind": "footage",
+      "orig_id": "impact-feedback",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "命中反馈两式（连招顿帧／动漫打击帧）",
+        "en": "Impact Feedback"
+      },
+      "meaning": {
+        "zh": "砰！就是这一句",
+        "en": "The impact Feedback move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "砰！就是这一句",
+        "en": "Show Impact Feedback on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 式 hit-counter：落点那一刻顿帧 3 帧，随即蹦出伤害数字和 combo 跳字；B 式 anime-impact：命中瞬间 2 帧负片，叠集中线与 RGB 色散，0.3s 内衰减；放在 2.0s 前后，一条样片只用一次。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-radial-wave",
+      "index": 285,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "radial-wave",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "圆点阵列径向通电波",
+        "en": "Radial Wave"
+      },
+      "meaning": {
+        "zh": "节奏一起，全场通电",
+        "en": "The radial Wave move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "节奏一起，全场通电",
+        "en": "Show Radial Wave on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.9s 圆点按到波源（卡片中心）的欧氏距离错峰点亮，每点 scale 过冲到 1.5 再落回常亮；2.4–3.6s 第二道亮蓝脉冲从外圈反向收拢回中心；之后常亮并微呼吸；4.4s 起淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-sakuga-timing-shift",
+      "index": 290,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "sakuga-timing-shift",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "一拍三转一拍一",
+        "en": "Sakuga Timing Shift"
+      },
+      "meaning": {
+        "zh": "慢慢走……突然冲刺！",
+        "en": "The sakuga Timing Shift move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "慢慢走……突然冲刺！",
+        "en": "Show Sakuga Timing Shift on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–2.2s 元素每 3 帧才动一步，手翻书式顿挫移动；2.2s 高潮瞬间切成逐帧丝滑冲刺；2.2–2.8s 冲到终点；之后落定到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-value-stagger-gradient",
+      "index": 319,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "value-stagger-gradient",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "数值梯度柱阵（四属性错峰）",
+        "en": "Value Stagger Gradient"
+      },
+      "meaning": {
+        "zh": "节奏，是一排会呼吸的柱子",
+        "en": "The value Stagger Gradient move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "节奏，是一排会呼吸的柱子",
+        "en": "Show Value Stagger Gradient on the podcast frame."
+      },
+      "timing": {
+        "zh": "第一拍 0.2–2.4s 原点在首位，梯度从左到右单调铺开；第二拍 2.6–4.4s 错峰原点换到中心，脉冲幅度以中心为最大重新铺开；停到 4.8s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-voice-waveform-live",
+      "index": 321,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "voice-waveform-live",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "录音胶囊实时声纹",
+        "en": "Voice Waveform Live"
+      },
+      "meaning": {
+        "zh": "（边说边亮）嗯，我们接着往下聊",
+        "en": "The voice Waveform Live move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "（边说边亮）嗯，我们接着往下聊",
+        "en": "Show Voice Waveform Live on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 胶囊入场；0.5–1.9s 「说」，波形中部高耸；1.9–2.7s 「停」，缩成点线；2.7–4.0s 再「说」；4.0–4.6s 提交，波形塌缩成一条线。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-103",
+      "index": 348,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "103",
+      "orig_num": 103,
+      "scene": "竖屏",
+      "name": {
+        "zh": "长曝光光轨",
+        "en": "Long-exposure light trails"
+      },
+      "meaning": {
+        "zh": "长曝光光轨，叠在这条竖屏口播上。",
+        "en": "The long-exposure light trails card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "（手势、肩部动作带出彩色光轨）",
+        "en": "Show Long-exposure light trails on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 青色加粉色光轨缠绕；1–2s 粉色大弧线由上而下；2–3s 最亮时一次白闪；3–5s 光轨渐隐。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-115",
+      "index": 354,
+      "group": "beat",
+      "kind": "overlay",
+      "orig_id": "115",
+      "orig_num": 115,
+      "scene": "竖屏",
+      "name": {
+        "zh": "声呐针板",
+        "en": "Sonar pin screen"
+      },
+      "meaning": {
+        "zh": "声呐针板，叠在这条竖屏口播上。",
+        "en": "The sonar pin screen card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "（声呐圈扫过，要点逐个「滴」一声浮现）",
+        "en": "Show Sonar pin screen on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 一圈涟漪由中心扩散，针头起伏；0.5–1.2s 声呐环加扫描线出现并开始转动；1.2–4.4s 扫描线每转 1.6s 一圈，扫过时点亮对应标记；4.4–5s 收尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    }
+  ]
+}

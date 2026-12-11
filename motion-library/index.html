@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="把剪辑手法叠在竖屏口播上预览。">
+    <title>Cutcipe 剪辑配方</title>
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Baloo+2:wght@800&family=Bangers&family=Barlow+Condensed:wght@700&family=Be+Vietnam+Pro:wght@700&family=Bungee&family=IBM+Plex+Mono:wght@600&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@500&family=Montserrat:wght@800&family=Nunito:wght@800&family=Oswald:wght@700&family=Patrick+Hand&family=Playfair+Display:wght@700;900&family=Press+Start+2P&family=Space+Grotesk:wght@700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="preload" href="assets/fonts/smiley-sans-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/noto-sans-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/noto-sans-sc-variable.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+    <header class="top">
+        <div class="container">
+            <div class="logo">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                    <rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#FFE55C" stroke="#000" stroke-width="2.5"/>
+                    <path d="M23.2 9.2c-2-1.5-4.3-2.2-6.4-2.2-5.2 0-8.8 3.7-8.8 9s3.6 9 8.8 9c2.1 0 4.4-.7 6.4-2.2" fill="none" stroke="#000" stroke-width="6.2" stroke-linecap="round"/>
+                    <path d="M23.2 9.2c-2-1.5-4.3-2.2-6.4-2.2-5.2 0-8.8 3.7-8.8 9s3.6 9 8.8 9c2.1 0 4.4-.7 6.4-2.2" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M24.2 6.4h3.4l-1.7 3.2z" fill="#FF4444" stroke="#000" stroke-width="0.7" stroke-linejoin="round"/>
+                    <path d="M24.2 9.4v15" stroke="#FF4444" stroke-width="2.1" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text">Cutcipe</span>
+            </div>
+            <nav class="nav">
+                <div class="lang-switch" role="group">
+                    <button type="button" data-lang="zh" data-t="lang.zh" class="active" aria-pressed="true">中文</button>
+                    <button type="button" data-lang="en" data-t="lang.en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" data-aria="aria.theme" aria-label="切换主题">
+                    <span class="theme-icon"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <p class="hero-subtitle" data-t="hero.subtitle">竖屏口播效果预览</p>
+                    <h1 class="hero-title" data-t="hero.title">剪辑配方</h1>
+                    <p class="hero-desc" data-t="hero.desc">每条手法都叠在同一个人的 9:16 口播上。贴图层画在画面上方，原片类则改景别、速度和切换。</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-value">377</div>
+                            <div class="stat-label" data-t="hero.items">项目</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">11</div>
+                            <div class="stat-label" data-t="hero.packs">分包</div>
+                        </div>
+                    </div>
+                    <p class="hero-license" data-t="hero.license">MIT 许可证</p>
+                </div>
+                <div class="hero-right">
+                    <div class="install-card">
+                        <h3 data-t="install.title">怎么用</h3>
+                        <p data-t="install.desc">点开一条看竖屏成片，打开安全区检查有没有挡脸，再把提示词交给剪辑代理。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tools">
+        <div class="container">
+            <div class="scene-row">
+                <span class="scene-label" data-t="scene.label">剪辑场景</span>
+                <div class="pack-filters" id="scene-filters" role="group" data-aria="scene.label" aria-label="剪辑场景"></div>
+            </div>
+            <div class="tools-row">
+                <div class="pack-filters" id="pack-filters" role="group">
+                    <button type="button" class="pack-btn active" data-pack="all" aria-pressed="true">
+                        <span data-t="pack.all">全部</span>
+                        <span class="count">71</span>
+                    </button>
+                </div>
+                <div class="tools-right">
+                    <div class="search-box">
+                        <input type="search" id="search" placeholder="搜索名称、编号..." data-t-placeholder="search.placeholder" autocomplete="off">
+                    </div>
+                    <button type="button" class="safe-btn" id="safe-btn" data-t="safe.zone" aria-pressed="false">安全区</button>
+                    <button type="button" class="pause-btn" id="pause-btn" data-aria="aria.pause" aria-label="暂停全部">
+                        <span id="pause-icon">⏸</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <h2><span id="item-count">71</span> <span data-t="gallery.items">个项目</span></h2>
+            </div>
+            <div id="grid"></div>
+        </div>
+    </main>
+
+    <div class="tray" id="tray" hidden>
+        <div class="container">
+            <div class="tray-header">
+                <h3>
+                    <span data-t="tray.selected">已选择</span>
+                    <span class="tray-count">0</span>
+                    <span data-t="tray.items">项</span>
+                </h3>
+                <button type="button" class="tray-clear" data-t="tray.clear">清空</button>
+            </div>
+            <div class="tray-items" id="tray-items"></div>
+            <div class="tray-actions">
+                <button type="button" class="btn-primary" id="copy-prompt" data-t="tray.copy">复制提示词</button>
+            </div>
+        </div>
+    </div>
+
+    <dialog id="detail" class="detail-modal">
+        <div class="detail-header">
+            <span class="detail-id"></span>
+            <div class="detail-controls">
+                <button type="button" class="detail-nav" id="prev-btn" data-aria="aria.prev" aria-label="上一个">←</button>
+                <button type="button" class="detail-nav" id="next-btn" data-aria="aria.next" aria-label="下一个">→</button>
+                <button type="button" class="detail-close" id="close-btn" data-aria="aria.close" aria-label="关闭">×</button>
+            </div>
+        </div>
+        <div class="detail-content">
+            <div class="detail-left">
+                <div class="detail-stage">
+                    <canvas class="detail-canvas" width="270" height="480"></canvas>
+                    <div class="stage-stats" data-stat-id="">
+                        <button type="button" class="stat-btn stat-like" aria-pressed="false" aria-label="喜欢，0">
+                            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-6.4-4.1-9.1-7.7C.8 10.2 1.4 6.6 4.2 5.2 6.2 4.2 8.4 4.7 12 8c3.6-3.3 5.8-3.8 7.8-2.8 2.8 1.4 3.4 5 1.3 7.6-2.7 3.6-9.1 7.7-9.1 7.7z"/></svg>
+                            <span class="stat-count">0</span>
+                        </button>
+                        <button type="button" class="stat-btn stat-download" aria-label="下载，0">
+                            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+                            <span class="stat-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <h2 class="detail-name"></h2>
+                <p class="detail-name-en"></p>
+                <p class="detail-meta"></p>
+                <div class="detail-section">
+                    <h3 data-t="detail.meaning">含义</h3>
+                    <p class="detail-meaning"></p>
+                </div>
+                <div class="detail-section">
+                    <h3 data-t="detail.how">如何跟 AI 说</h3>
+                    <div class="detail-prompt"></div>
+                </div>
+                <div class="detail-section">
+                    <h3 data-t="detail.spec">动作规格</h3>
+                    <ul class="detail-specs"></ul>
+                </div>
+            </div>
+            <div class="detail-right">
+                <button type="button" class="btn-secondary" id="export-overlay" data-t="export.overlay">导出透明层</button>
+                <button type="button" class="btn-secondary" id="export-preview" data-t="export.preview">导出成片</button>
+                <button type="button" class="btn-primary" id="copy-detail-prompt" data-t="detail.copy">复制提示词</button>
+                <button type="button" class="btn-secondary" id="select-detail" data-t="detail.select">选择</button>
+            </div>
+        </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Cutcipe. <span data-t="footer.license">MIT 许可证</span></p>
+            <p data-t="footer.inspired">基于 Shohei Ohtaki 的 motion-prompt，MIT；Vincentwei1021 的 video-shotcraft，Apache-2.0；以及 Lumtek 的 LumReels，MIT</p>
+        </div>
+    </footer>
+
+    <video id="stage-video" class="stage-video" src="assets/samples/presenter.mp4" muted playsinline loop preload="auto"></video>
+    <script src="assets/motion-port.js"></script>
+    <script src="assets/motion2-port.js"></script>
+    <script src="assets/camera-port.js"></script>
+    <script src="assets/camera2-port.js"></script>
+    <script src="assets/lp-port.js"></script>
+    <script src="assets/lp2-port.js"></script>
+    <script src="assets/lp3-port.js"></script>
+    <script src="assets/ui-port.js"></script>
+    <script src="assets/shotcraft-port.js"></script>
+    <script src="assets/lumreels-port.js"></script>
+    <script src="assets/runtime.js"></script>
+    <script src="assets/agent-bridge.js"></script>
+    <script src="assets/catalog.js"></script>
+    <script src="assets/stats.js"></script>
+    <script src="assets/site.js"></script>
+</body>
+</html>

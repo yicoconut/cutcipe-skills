@@ -1,0 +1,928 @@
+{
+  "items": [
+    {
+      "id": "caption-popin",
+      "index": 1,
+      "kind": "overlay",
+      "name": {
+        "zh": "弹入字幕",
+        "en": "Pop-in captions"
+      },
+      "meaning": {
+        "zh": "一句台词里的词依次弹到胸口安全区，带一点过冲，句间留白。",
+        "en": "Words in the current line spring into the lower safe zone, one after another, and clear between lines."
+      },
+      "prompt": {
+        "zh": "用弹入字幕。每个词在说出口时从 0 弹到 1，弹簧略过冲，落在胸口以下，不要挡脸。",
+        "en": "Use pop-in captions. Spring each word from 0 to 1 as it is spoken, with a small overshoot, below the chin and off the face."
+      },
+      "timing": {
+        "zh": "对齐样片四句：0.15–1.35、1.45–2.55、2.70–3.85、4.00–4.85 秒。气口和循环接缝没有字。",
+        "en": "Lock to the four lines at 0.15–1.35, 1.45–2.55, 2.70–3.85 and 4.00–4.85s. Leave the gaps and the loop seam empty."
+      },
+      "specs": [
+        {
+          "zh": "词间隔 0.08 秒，弹簧 spring(w=16, d=7)，最大约 1.12 倍",
+          "en": "0.08s between words, spring(w=16, d=7), peak about 1.12"
+        },
+        {
+          "zh": "字盒落在 x 96–864，y 1216–1452",
+          "en": "Box sits at x 96–864, y 1216–1452"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kinetic_typography"
+    },
+    {
+      "id": "caption-karaoke",
+      "index": 2,
+      "kind": "overlay",
+      "name": {
+        "zh": "逐字高亮",
+        "en": "Karaoke highlight"
+      },
+      "meaning": {
+        "zh": "整句先摆好，正在说的那个词变成黄色并略放大，已说的是白色，未说的是灰色。",
+        "en": "The whole line is set first. The spoken word turns yellow and grows slightly; said words are white, upcoming words are gray."
+      },
+      "prompt": {
+        "zh": "用逐字高亮字幕。未说灰、正在说黄、已说白，高亮跟着这句的进度走。",
+        "en": "Use a karaoke highlight. Gray before the word, yellow on the current word, white after it, synced to the line."
+      },
+      "timing": {
+        "zh": "高亮在每一句的 t 到 end 之间匀速扫过词组。",
+        "en": "The highlight walks the words evenly from each line start to its end."
+      },
+      "specs": [
+        {
+          "zh": "当前词放大到 1.16，颜色 #FFE55C",
+          "en": "Current word scales to 1.16 in #FFE55C"
+        },
+        {
+          "zh": "底是深色圆角条，不进入脸部区域",
+          "en": "Dark rounded bar, kept off the face"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "caption-bilingual",
+      "index": 3,
+      "kind": "overlay",
+      "name": {
+        "zh": "双语字幕",
+        "en": "Bilingual captions"
+      },
+      "meaning": {
+        "zh": "主语言一行，翻译小一号叠在下面，一起从下方淡入。",
+        "en": "A primary line with a smaller translation under it. Both fade up together."
+      },
+      "prompt": {
+        "zh": "做双语字幕。中文在上，英文在下，字号大约 1 比 0.62，放在安全区底部。",
+        "en": "Make bilingual captions. Primary line on top, translation below at about 0.62 size, in the lower safe zone."
+      },
+      "timing": {
+        "zh": "每句开始 0.18 秒内淡入，句尾淡出。",
+        "en": "Fade in over 0.18s at each line and fade out as the line ends."
+      },
+      "specs": [
+        {
+          "zh": "主行约 52px，副行约 32px，行距 14px",
+          "en": "Primary about 52px, secondary about 32px, 14px gap"
+        },
+        {
+          "zh": "英文界面的副行用西班牙文，避免出现中文",
+          "en": "In English mode the second line is Spanish, so the frame stays free of Chinese"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Subtitle_(captioning)"
+    },
+    {
+      "id": "caption-typeon",
+      "index": 4,
+      "kind": "overlay",
+      "name": {
+        "zh": "打字机字幕",
+        "en": "Type-on captions"
+      },
+      "meaning": {
+        "zh": "当前这句像打字一样逐字出现，末尾有一个闪动的光标块。",
+        "en": "The current line types on character by character, with a blinking block cursor."
+      },
+      "prompt": {
+        "zh": "用打字机字幕。按这句的时长把字打完，光标在没打完时闪烁。",
+        "en": "Use type-on captions. Reveal the line across its duration and blink a cursor until it finishes."
+      },
+      "timing": {
+        "zh": "字速按该句时长均分，句间清空。",
+        "en": "Spread the characters across the line duration and clear the gaps."
+      },
+      "specs": [
+        {
+          "zh": "光标 0.5 秒闪一次",
+          "en": "Cursor blinks every 0.5s"
+        },
+        {
+          "zh": "等宽感用系统无衬线，不是另一套字体文件",
+          "en": "System sans, no extra font file"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "caption-bounce",
+      "index": 5,
+      "kind": "overlay",
+      "name": {
+        "zh": "弹跳字幕",
+        "en": "Bounce captions"
+      },
+      "meaning": {
+        "zh": "整句字幕在每个词出口时向上弹一下，像跟着重音点头。",
+        "en": "The whole caption hops up as each word lands, like a nod on the stress."
+      },
+      "prompt": {
+        "zh": "给字幕加弹跳。每个词开始时整条上跳约 22px，再落回安全区。",
+        "en": "Bounce the caption. Hop the whole bar about 22px when each word starts, then settle inside the safe zone."
+      },
+      "timing": {
+        "zh": "弹跳点是每个词的出现时刻，不是均匀节拍器。",
+        "en": "Hops are on word starts, not a flat metronome."
+      },
+      "specs": [
+        {
+          "zh": "上跳 22px，下落用 easeOut",
+          "en": "22px hop, easeOut on the way down"
+        },
+        {
+          "zh": "条本身不越过 y 1180，避免顶到下巴",
+          "en": "The bar stays below y 1180 so it does not touch the chin"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "motion-typewriter",
+      "index": 54,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "typewriter",
+      "orig_num": 6,
+      "name": {
+        "zh": "打字机字幕",
+        "en": "Typewriter"
+      },
+      "meaning": {
+        "zh": "打字机逐字效果本身可做字幕；只剔除发送按钮这类交互 UI。",
+        "en": "Characters type onto a caption bar, with a cursor."
+      },
+      "prompt": {
+        "zh": "「把这段口播剪成爆款」",
+        "en": "Type the line onto a caption bar. No send button."
+      },
+      "timing": {
+        "zh": "模拟输入提示词时：每个字间隔约 0.1–0.24s（9 个字约 1.5–2s 打完），新字从 1.35 倍缩回 1；光标打字时常亮，停顿时 0.94s 周期闪烁；打完停留 0.5s，文字向上 70px 淡出。",
+        "en": "About 0.1-0.22s per character. Cursor blinks every 0.94s while waiting, then the bar lifts away."
+      },
+      "specs": [
+        {
+          "zh": "原卡是网页输入框 + 右侧发送按钮（按钮还会被按下）。竖屏去掉输入框和发送按钮这两个网页 UI，只保留逐字出现 + 光标，做成字幕条：x 96–876、y 1160–1320，字号 56–72px，深色半透明底条或描边保证在米色毛衣上可读。若要保留“输入提示词”的感觉，可保留圆角输入框外形但去掉按钮。",
+          "en": "Bar at x 96-876, y 1160-1320. No web form and no send button."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/006.txt"
+    },
+    {
+      "id": "motion2-wave-text",
+      "index": 81,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "wave-text",
+      "orig_num": 130,
+      "name": {
+        "zh": "波浪字幕",
+        "en": "Wave Text"
+      },
+      "meaning": {
+        "zh": "波浪字幕",
+        "en": "Each character rides a sine wave."
+      },
+      "prompt": {
+        "zh": "太！好！用！了！",
+        "en": "Wave So! Fun! on the chest."
+      },
+      "timing": {
+        "zh": "在兴奋的感叹句上持续起伏，一个完整波约 1.5s（原版 4.7s 三个波），持续整句 2–3s，句末 0.3s 淡出。",
+        "en": "One wave about every 1.5s, then a 0.3s fade."
+      },
+      "specs": [
+        {
+          "zh": "逐字上下起伏：第 i 个字偏移 = −40·sin(φ − 0.62i)，φ 随时间推进；上升的字纵向拉伸到 1.06，颜色从白渐变到黄；每个字下方的椭圆阴影随升高缩小。字号 100–130px，放在胸前 y≈1180，居中，宽度 ≤ 800px。起伏幅度 40px，所以上下各留 50px 余量，仍在 y 1480 以上。原版是深底白字，叠在米色毛衣上要加黑色描边或半透明深色底板保证可读。",
+          "en": "Dark bar and black stroke so it reads on the sweater."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/130.txt"
+    },
+    {
+      "id": "motion2-text-on-a-path",
+      "index": 82,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "text-on-a-path",
+      "orig_num": 131,
+      "name": {
+        "zh": "路径文字（波浪流动字幕）",
+        "en": "Text on a Path"
+      },
+      "meaning": {
+        "zh": "路径文字（波浪流动字幕）",
+        "en": "A caption rides a sine path across the chest."
+      },
+      "prompt": {
+        "zh": "AI自动剪口播 • 一键出片 • ",
+        "en": "Run a caption along a wave for the whole clip."
+      },
+      "timing": {
+        "zh": "作为持续的装饰字幕带，从开头 0.3s 淡入，贯穿 5s，片尾 0.3s 淡出；文字沿路径流动，每 4.7s 走完一份文案长度（竖屏可加快到每 3s 一份）。",
+        "en": "Fade in 0.3s, one copy every 3s, fade out 0.3s."
+      },
+      "specs": [
+        {
+          "zh": "一条正弦波浪路径 y = 1260 + 50·sin(2πx/420)，横穿 x 0–1080（文字从画面外进出），每个字按弧长定位并旋转到路径切线方向；路径下方 8px 画一条虚线（14/10）。字号 52–64px，白字，分隔符『•』黄色。整条带子在 y 1180–1360，位于人脸（y 300–900）下方、底部 440px（y 1480 以下）以上。原版是横版卡片中的英文『ALONG THE LINE •』，竖屏换成中文并加大字号。",
+          "en": "White type, yellow dots, dashed line under the path."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/131.txt"
+    },
+    {
+      "id": "lp2-scroll-text-reveal",
+      "index": 144,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "scroll-text-reveal",
+      "orig_num": 146,
+      "name": {
+        "zh": "逐字点亮字幕",
+        "en": "Karaoke word-by-word reveal"
+      },
+      "meaning": {
+        "zh": "字幕先以淡字铺在深色条上，再按句内进度逐字点成黄色。",
+        "en": "A caption sits dim on a dark bar, then each character turns yellow in order."
+      },
+      "prompt": {
+        "zh": "真正拉开差距的，从来不是工具，而是你剪辑的节奏感",
+        "en": "The gap is never the tool. It is your sense of pace."
+      },
+      "timing": {
+        "zh": "0.35 秒到 3.9 秒逐字点亮，句末淡出。样片没有字级时间戳，按整句均匀推进。",
+        "en": "Characters light from 0.35s to 3.9s. This clip has no word timestamps, so the line is even."
+      },
+      "specs": [
+        {
+          "zh": "字幕在 x 72–900、y 1180–1400，字号 52px，底下有半透明条。",
+          "en": "Captions sit at y 1180 to 1400, 52px, on a translucent bar."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/146.txt"
+    },
+    {
+      "id": "sc-aurora-bloom-bg-flip",
+      "index": 216,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "aurora-bloom-bg-flip",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "极光升起后底色压暗反转",
+        "en": "Aurora Bloom Bg Flip"
+      },
+      "meaning": {
+        "zh": "多年以来，剪辑都很慢……现在，一切都变了",
+        "en": "The aurora Bloom Bg Flip move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "多年以来，剪辑都很慢……现在，一切都变了",
+        "en": "Show Aurora Bloom Bg Flip on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.8s 底部紫橙柔焦 blob 升起并铺满，第一句 blur-in；1.8–2.2s 整个画面约 0.36s 内压暗到近黑、blob 压成余晖；2.4s 起第二句 blur-in（换句间留空档，不 cross-fade）；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-blur-slide",
+      "index": 223,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "blur-slide",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "逐词模糊滑入（默认标题）",
+        "en": "Blur Slide"
+      },
+      "meaning": {
+        "zh": "今天，我们聊聊口播怎么剪",
+        "en": "The blur Slide move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "今天，我们聊聊口播怎么剪",
+        "en": "Show Blur Slide on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3s 起每个词间隔 0.13s 入场，单词动画 0.7s；副标题从 1.0s 起错峰跟进；停留到 4.3s，4.3–4.8s 整体淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-glass-pill-dictation-typing",
+      "index": 249,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "glass-pill-dictation-typing",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "玻璃胶囊听写打字",
+        "en": "Glass Pill Dictation Typing"
+      },
+      "meaning": {
+        "zh": "你好，今天我们聊聊怎么剪口播",
+        "en": "The glass Pill Dictation Typing move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "你好，今天我们聊聊怎么剪口播",
+        "en": "Show Glass Pill Dictation Typing on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.7s 定宽玻璃胶囊以约 1.25 倍弹出，缓落到位；暖光自左淡到右铺满；0.8–3.6s 光标先行，匀速打出听写句；光与环境光随打字进度退去；3.6s 收尾成一条中性磨砂玻璃条，停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-glitch-cycle",
+      "index": 250,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "glitch-cycle",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "乱码熔断状态轮播",
+        "en": "Glitch Cycle"
+      },
+      "meaning": {
+        "zh": "正在转写 → 正在剪辑 → 正在配字幕 → 完成",
+        "en": "The glitch Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "正在转写 → 正在剪辑 → 正在配字幕 → 完成",
+        "en": "Show Glitch Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "4 条短语各 1.1–1.3s 轮播；每条头尾按概率关键帧 [1,0,0,0.1,0,0,1] 乱码，切换瞬间叠 RGB 分离和整行位移 6px；最后一条乱码概率收为 0，停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-lead-word-zoom-assemble",
+      "index": 260,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "lead-word-zoom-assemble",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "首词放大再组句",
+        "en": "Lead Word Zoom Assemble"
+      },
+      "meaning": {
+        "zh": "现在，开始，重新定义，口播剪辑",
+        "en": "The lead Word Zoom Assemble move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "现在，开始，重新定义，口播剪辑",
+        "en": "Show Lead Word Zoom Assemble on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.0s 首词以 2.3 倍占满字幕区并继续推近 6%；1.0–1.6s 一条曲线同时完成缩回终字号和整行左滑归位；1.3–2.6s 后续词各从槽位右侧 0.5em 依次推入；1.5–2.2s 副行浮出；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-type-assembly-moves",
+      "index": 313,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "type-assembly-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "文字集结三式",
+        "en": "Type Assembly Moves"
+      },
+      "meaning": {
+        "zh": "先拆，再合：好节奏都是拼出来的",
+        "en": "The type Assembly Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "先拆，再合：好节奏都是拼出来的",
+        "en": "Show Type Assembly Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 式 0.3–1.4s 每字间隔 0.05s 从裁切线下方滑升；B 式 0.3–2.0s 字符从四周漂移合拢；C 式 0.3–2.0s 字符沿曲线路径流入；三式按卡内选一种使用，落定后停到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-type-entrance-moves",
+      "index": 314,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "type-entrance-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "字符坠落物理砸地",
+        "en": "Type Entrance Moves (Letter Drop)"
+      },
+      "meaning": {
+        "zh": "哎呀，这个字掉下来了",
+        "en": "The type Entrance Moves (Letter Drop) move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "哎呀，这个字掉下来了",
+        "en": "Show Type Entrance Moves (Letter Drop) on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.4s 每字间隔 0.08s 从上方坠落、触底弹跳 2 次、歪斜站定；1.8s 最后一拍集体立正归位；停留到 4.4s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-type-rhythm-sync",
+      "index": 315,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "type-rhythm-sync",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "文字随声同步（字重脉冲／卡拉OK填色）",
+        "en": "Type Rhythm Sync"
+      },
+      "meaning": {
+        "zh": "这一句，我们逐字念出来",
+        "en": "The type Rhythm Sync move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一句，我们逐字念出来",
+        "en": "Show Type Rhythm Sync on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–4.3s；A 式每个节拍点（预设 0.5s 间隔）笔画变粗再弹回；B 式每个词按预设时间表依次点亮（每词 0.25–0.4s）；时间表是写死的，不读取音轨。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-typewriter-moves",
+      "index": 316,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "typewriter-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "打字机误删重打",
+        "en": "Typewriter Error Retype"
+      },
+      "meaning": {
+        "zh": "这只是一个普通工具……不，是你的剪辑搭子",
+        "en": "The typewriter Error Retype move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这只是一个普通工具……不，是你的剪辑搭子",
+        "en": "Show Typewriter Error Retype on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.4s 打出平庸词；1.4–1.9s 犹豫停顿；1.9–2.5s 退格删掉；2.5–3.6s 更快打出卖点词；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-007",
+      "index": 327,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "007",
+      "orig_num": 7,
+      "scene": "竖屏",
+      "name": {
+        "zh": "短信对话气泡",
+        "en": "Text-message story"
+      },
+      "meaning": {
+        "zh": "「他说：明天见？」「我：好呀！」（对话两句，最后一条带已读）",
+        "en": "The text-message story card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「他说：明天见？」「我：好呀！」（对话两句，最后一条带已读）",
+        "en": "Show Text-message story on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 联系人小头像条与第一条气泡出现；0.5–1.5s 第二、三条气泡依次弹出、整串上滚；1.5–3.5s 再来 2 条，「…」输入点跳动；3.5–5s 末条气泡变「已读」并轻轻抖一下。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-039",
+      "index": 333,
+      "group": "caption",
+      "kind": "footage",
+      "orig_id": "039",
+      "orig_num": 39,
+      "scene": "竖屏",
+      "name": {
+        "zh": "山寨动作大片预告",
+        "en": "Parody action trailer"
+      },
+      "meaning": {
+        "zh": "「这个夏天……」「一个人……」「一只袜子……」→ 片名「臭袜子大战」",
+        "en": "The parody action trailer treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "「这个夏天……」「一个人……」「一只袜子……」→ 片名「臭袜子大战」",
+        "en": "Show Parody action trailer on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 上下黑边划入，橙青调色；1–2.5s 两句旁白大字依次淡入再硬切；2.5–3.5s 片名砸入画面中心并带光晕；3.5–5s 镜头光斑扫过。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-128",
+      "index": 358,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "128",
+      "orig_num": 128,
+      "scene": "竖屏",
+      "name": {
+        "zh": "LED 诗句跑马灯",
+        "en": "Poetry stock ticker board"
+      },
+      "meaning": {
+        "zh": "两条 LED 跑马灯向左滚动：「一分耕耘一分收获」「不积跬步无以至千里」",
+        "en": "The poetry stock ticker board card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "两条 LED 跑马灯向左滚动：「一分耕耘一分收获」「不积跬步无以至千里」",
+        "en": "Show Poetry stock ticker board on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 标题一列一列点亮；1–3.6s 两条诗句带向左滚动，第二条错开一拍；3.6–5s 滚动变慢，高亮一句。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-138",
+      "index": 360,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "138",
+      "orig_num": 138,
+      "scene": "竖屏",
+      "name": {
+        "zh": "语谱图对话气球",
+        "en": "Spectrogram speech balloons"
+      },
+      "meaning": {
+        "zh": "对话气球逐音节弹出：「大家好」「今天讲三件事」，旁边语谱条随字跳动",
+        "en": "The spectrogram speech balloons card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "对话气球逐音节弹出：「大家好」「今天讲三件事」，旁边语谱条随字跳动",
+        "en": "Show Spectrogram speech balloons on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.3s 竖直扫描线从左到右扫过，其后的频谱带点亮；0.3–1s 主气球弹出，两行字逐音节弹跳；1–4s 第二个气球；4–5s 频谱渐隐。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-sach-gon",
+      "index": 364,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "sach-gon",
+      "orig_num": 1,
+      "scene": "竖屏",
+      "name": {
+        "zh": "干净利落字幕",
+        "en": "Clean and tight"
+      },
+      "meaning": {
+        "zh": "「大家好，今天只讲一个重点」",
+        "en": "The clean and tight card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「大家好，今天只讲一个重点」",
+        "en": "Show Clean and tight on the vertical presenter."
+      },
+      "timing": {
+        "zh": "整段 5 秒，每 2–3 个字换一张，约 1.5–2s 一张；第 3 秒一个关键词变黄；每 5s 一次 1.1× 轻推。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-phu-de-nay-mau",
+      "index": 365,
+      "group": "caption",
+      "kind": "footage",
+      "orig_id": "phu-de-nay-mau",
+      "orig_num": 2,
+      "scene": "竖屏",
+      "name": {
+        "zh": "醒目弹跳字幕＋快速变焦",
+        "en": "Bold pop captions, rapid zooms"
+      },
+      "meaning": {
+        "zh": "「三个月，赚了二十万」",
+        "en": "The bold pop captions, rapid zooms treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "「三个月，赚了二十万」",
+        "en": "Show Bold pop captions, rapid zooms on the vertical presenter."
+      },
+      "timing": {
+        "zh": "每个词 0.3–0.5s 一帧；每 1.2–2s 一次 1.22× 冲击变焦（0.9s 回落）；关键词变黄放大。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-ke-chuyen",
+      "index": 368,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "ke-chuyen",
+      "orig_num": 5,
+      "scene": "竖屏",
+      "name": {
+        "zh": "讲故事卡拉 OK 字幕",
+        "en": "Storytime"
+      },
+      "meaning": {
+        "zh": "「那天晚上，我做了一个决定……」",
+        "en": "The storytime card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「那天晚上，我做了一个决定……」",
+        "en": "Show Storytime on the vertical presenter."
+      },
+      "timing": {
+        "zh": "整段 5s，3–4 字一组，逐字高亮；第 2.5s 一次重点字变薄荷绿保持。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-quan-diem-gat",
+      "index": 373,
+      "group": "caption",
+      "kind": "footage",
+      "orig_id": "quan-diem-gat",
+      "orig_num": 10,
+      "scene": "竖屏",
+      "name": {
+        "zh": "暴论砸字幕",
+        "en": "Hot take"
+      },
+      "meaning": {
+        "zh": "「这个行业，全是骗局！」",
+        "en": "The hot take treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "「这个行业，全是骗局！」",
+        "en": "Show Hot take on the vertical presenter."
+      },
+      "timing": {
+        "zh": "每个词 0.3s 一砸；1.35× 冲击变焦每 2–3s 一次；红色关键词与最后的贴纸「别买」。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-chot-don-livestream",
+      "index": 374,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "chot-don-livestream",
+      "orig_num": 11,
+      "scene": "竖屏",
+      "name": {
+        "zh": "直播带货剪辑",
+        "en": "Livestream sales cut"
+      },
+      "meaning": {
+        "zh": "「今天只要 99，送三件，限量 50 份」",
+        "en": "The livestream sales cut card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「今天只要 99，送三件，限量 50 份」",
+        "en": "Show Livestream sales cut on the vertical presenter."
+      },
+      "timing": {
+        "zh": "1s 价签砸下；2.5s 赠品清单勾选；4s 贴纸「评论区下单」弹出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-vlog-nhe",
+      "index": 375,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "vlog-nhe",
+      "orig_num": 12,
+      "scene": "竖屏",
+      "name": {
+        "zh": "轻松 vlog",
+        "en": "Chill vlog"
+      },
+      "meaning": {
+        "zh": "「今天去了一家很喜欢的咖啡店」",
+        "en": "The chill vlog card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「今天去了一家很喜欢的咖啡店」",
+        "en": "Show Chill vlog on the vertical presenter."
+      },
+      "timing": {
+        "zh": "整段 5s，4–5 字一组，慢淡入淡出；3s 处一个关键词变蜜桃色。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-meo-15s",
+      "index": 376,
+      "group": "caption",
+      "kind": "overlay",
+      "orig_id": "meo-15s",
+      "orig_num": 13,
+      "scene": "竖屏",
+      "name": {
+        "zh": "15 秒小技巧",
+        "en": "15-second tip"
+      },
+      "meaning": {
+        "zh": "钩子「一招告别卡顿」",
+        "en": "The 15-second tip card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "钩子「一招告别卡顿」",
+        "en": "Show 15-second tip on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 顶部大字钩子；其余字幕 1–2 字一次猛弹；4.5s 结尾贴纸「搞定！」。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    }
+  ]
+}

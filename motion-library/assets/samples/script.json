@@ -1,0 +1,36 @@
+{
+  "cycle": 5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "zh": {
+    "hook": "开口三秒就抓人",
+    "name": "林可",
+    "role": "剪辑配方",
+    "keyword": "放大",
+    "cta": "关注我，下条更狠",
+    "look": "看这里",
+    "points": ["先写钩子", "剪掉气口", "放大关键词"],
+    "lines": [
+      {"t": 0.15, "end": 1.35, "text": "今天只讲一个技巧", "words": ["今天", "只讲", "一个", "技巧"], "sub": "One tip. That's it."},
+      {"t": 1.45, "end": 2.55, "text": "先把废话剪掉", "words": ["先把", "废话", "剪掉"], "sub": "Cut the filler first."},
+      {"t": 2.7, "end": 3.85, "text": "关键词给我放大", "words": ["关键词", "给我", "放大"], "sub": "Then pop the keyword."},
+      {"t": 4.0, "end": 4.85, "text": "关注，下条更狠", "words": ["关注", "下条", "更狠"], "sub": "Follow for the next one."}
+    ]
+  },
+  "en": {
+    "hook": "Hook them in one line",
+    "name": "Lin Ke",
+    "role": "Cutcipe",
+    "keyword": "POP",
+    "cta": "Follow for the next one",
+    "look": "Look here",
+    "points": ["Write the hook", "Cut the filler", "Pop the keyword"],
+    "lines": [
+      {"t": 0.15, "end": 1.35, "text": "One tip. That's it.", "words": ["One", "tip.", "That's", "it."], "sub": "Un solo consejo."},
+      {"t": 1.45, "end": 2.55, "text": "Cut the filler first.", "words": ["Cut", "the", "filler", "first."], "sub": "Corta el relleno."},
+      {"t": 2.7, "end": 3.85, "text": "Then pop the keyword.", "words": ["Then", "pop", "the", "keyword."], "sub": "Resalta la palabra."},
+      {"t": 4.0, "end": 4.85, "text": "Follow for the next one.", "words": ["Follow", "for", "the", "next."], "sub": "Sigue para la siguiente."}
+    ]
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "items": [
+    {
+      "id": "move-punch",
+      "index": 18,
+      "kind": "footage",
+      "name": {
+        "zh": "推近放大",
+        "en": "Punch-in zoom"
+      },
+      "meaning": {
+        "zh": "说到关键词时镜头推向脸，停一下，再退回全景，人脸中心尽量不动。",
+        "en": "On the keyword the frame punches in on the face, holds, then eases back. The face center stays put."
+      },
+      "prompt": {
+        "zh": "做推近放大。以脸为中心放到约 1.6 倍，用弹簧推进，再在下一句前回去。",
+        "en": "Punch in on the face to about 1.6x with a spring, then ease back before the next line."
+      },
+      "timing": {
+        "zh": "2.65 秒起推，3.9 秒开始退，4.7 秒回到 1 倍。",
+        "en": "Start at 2.65s, ease out from 3.9s, and be back at 1x by 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "锚点大约在 x 540、y 640，这是样片的眼睛高度",
+          "en": "Anchor near x 540, y 640, the eye line of this clip"
+        },
+        {
+          "zh": "弹簧 spring(w=14, d=6)",
+          "en": "Spring spring(w=14, d=6)"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "move-ramp",
+      "index": 19,
+      "kind": "footage",
+      "timeMap": "ramp",
+      "name": {
+        "zh": "变速",
+        "en": "Speed ramp"
+      },
+      "meaning": {
+        "zh": "开头和结尾放慢，中段加快，5 秒时又回到样片开头，方便循环。",
+        "en": "Slow at both ends, fast through the middle, and back on the first frame at 5s so it loops."
+      },
+      "prompt": {
+        "zh": "做变速。用先慢后快再慢的曲线重映射这 5 秒，画廊里和其他卡片共用一个画面时钟，打开详情才能看到真正的快慢。",
+        "en": "Speed-ramp the 5s clip with a slow-fast-slow curve. The gallery shares one clock, so open the item to see the real remap."
+      },
+      "timing": {
+        "zh": "源时间是 easeInOut 二次曲线。速度在中点大约 2 倍，两端接近 0。",
+        "en": "Source time follows an easeInOut quad. Speed is about 2x at the midpoint and near 0 at both ends."
+      },
+      "specs": [
+        {
+          "zh": "详情和导出会按曲线跳转样片时间",
+          "en": "Detail view and export seek the clip along the curve"
+        },
+        {
+          "zh": "画廊卡片显示速度读数和拖影，避免 24 个画面各解一次视频",
+          "en": "Gallery cards show the speed readout and a streak, so one decoder serves every card"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "cam-pan",
+      "index": 96,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "pan",
+      "orig_num": 25,
+      "name": {
+        "zh": "横摇（摇镜头）",
+        "en": "Pan"
+      },
+      "meaning": {
+        "zh": "平面画面加横向位移就能表现横摇，适合无声样片。",
+        "en": "A sideways slide of the enlarged frame reads as a pan."
+      },
+      "prompt": {
+        "zh": "左上角小标签：「横摇 Pan」",
+        "en": "Pan the frame about 60px each way."
+      },
+      "timing": {
+        "zh": "在博主说出开头钩子「AI 自动剪口播」之后的半拍开始横移，1.2–1.5s 内完成，落定后保持到句末。",
+        "en": "Ease across about 1.3s after the hook, then hold."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版是固定机位只转 yaw（-18°→+18°，2.9s 三次缓入缓出，近景远景同步横移、无视差）。竖屏改编：把画面整体放大到约 112%，然后在 x 方向平移约 ±60px（缓入缓出），模拟原地摇摄；因为是单层平面，不需要也不可能做视差。放大后左右各多出约 65px，够 ±60px 的位移，不会露黑边。脸始终留在画面中部，不要摇出安全区。原版右上角的角度读数（-18°→+18°）可改成左上角小标签，放在 x 72–300、y 300–370，字号 36–44px，避开头发。",
+          "en": "Scale to 112% and slide ±60px. No parallax. Label at the upper left."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/025.txt"
+    },
+    {
+      "id": "cam-tilt",
+      "index": 97,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "tilt",
+      "orig_num": 26,
+      "name": {
+        "zh": "竖摇（上下摇镜头）",
+        "en": "Tilt"
+      },
+      "meaning": {
+        "zh": "纵向平移可直接表现竖摇。",
+        "en": "A vertical slide reads as a tilt."
+      },
+      "prompt": {
+        "zh": "左上角小标签：「竖摇 Tilt」",
+        "en": "Tilt from the chest up toward the face."
+      },
+      "timing": {
+        "zh": "博主说到「从头到尾」这类纵向意象的词时，从下往上摇 1.2s，停住约 0.5s。",
+        "en": "Move up for 1.2s, then hold about 0.5s."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版固定机位只改 pitch（-3°→+21°，2.9s），画面整体向下滑，人物从底部出画、塔顶进入。竖屏改编：竖屏高度大，上下空间比横版多，适合竖摇。画面放大约 110%，沿 y 方向平移约 80–100px（缓入缓出），做出从胸口往上摇到脸、或从脸往上摇到头顶背景的效果。注意不要让脸移到 y<288 的顶部平台区。",
+          "en": "Scale to 110% and travel about 100px on y. Keep the face below the top safe line."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/026.txt"
+    },
+    {
+      "id": "cam-dolly-in",
+      "index": 98,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "dolly-in",
+      "orig_num": 27,
+      "name": {
+        "zh": "推镜头（轨道推进）",
+        "en": "Dolly In"
+      },
+      "meaning": {
+        "zh": "以脸为中心放大即可近似推镜；视差只能用叠加前景暗示。",
+        "en": "Scaling toward the face approximates a dolly. A soft block hints at depth."
+      },
+      "prompt": {
+        "zh": "标题：「越推越近，重点来了」",
+        "en": "Push in. Title: closer on the point."
+      },
+      "timing": {
+        "zh": "在博主抛出重点前 0.3s 开始推进，1.0–1.5s 推到近景，重点词出口时到位。",
+        "en": "Start just before the point and arrive in 1.0 to 1.5s."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版相机整体前移 5.8m，人物放大约 3.6 倍，前景柱子和石头快速掠出画面，远山几乎不变（有视差）。竖屏改编：以脸部中心（约 x 540、y 640）为锚点，缩放 100%→125–135%，缓入缓出。单层画面无法做前景掠过的视差，所以和变焦推近的观感会接近；可在画面左侧边缘加一层自绘的虚化前景色块（半透明）快速掠出，暗示推进。脸放大后仍要在 x 72–900 内。",
+          "en": "Scale from 100% to 132% toward the face. A blurred block leaves to the left."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/027.txt"
+    },
+    {
+      "id": "cam-zoom-in",
+      "index": 99,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "zoom-in",
+      "orig_num": 28,
+      "name": {
+        "zh": "变焦推近",
+        "en": "Zoom In"
+      },
+      "meaning": {
+        "zh": "整体缩放就是变焦，完全可用。",
+        "en": "A short scale-up is a zoom, quicker than the dolly."
+      },
+      "prompt": {
+        "zh": "角标：「24mm → 87mm」",
+        "en": "Badge: 24mm to 87mm."
+      },
+      "timing": {
+        "zh": "说到关键词「自动」的瞬间快速变焦推近 0.6–0.8s（比推镜头更干脆），停在近景。",
+        "en": "0.7s, then hold the close view."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版机位不动，只把焦距 330px→1200px（约 3.6 倍，显示 24mm→87mm），所有层同比例放大、无遮挡关系变化。竖屏改编：以画面中心或脸部为锚点整体缩放 100%→130%，时间更短、更干脆，和「推镜头」区分开（推镜头慢而有纵深感，变焦快而平面）。左上角 x 72 起、y 300–370 可放「24mm → 87mm」角标，字号 36–40px 等宽字体，用系统等宽字体（如 Menlo / Noto Sans Mono）。",
+          "en": "Scale from 100% to 130% about the center. Mono badge. No foreground slab."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/028.txt"
+    },
+    {
+      "id": "cam-handheld",
+      "index": 100,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "handheld",
+      "orig_num": 34,
+      "name": {
+        "zh": "手持晃动",
+        "en": "Handheld"
+      },
+      "meaning": {
+        "zh": "轻微抖动叠加在画面上即可，适合口播增加现场感。",
+        "en": "Three sine waves add a light handheld shake."
+      },
+      "prompt": {
+        "zh": "左上角标签：「手持 Handheld」",
+        "en": "Label: Handheld."
+      },
+      "timing": {
+        "zh": "全程持续，轻微不规则晃动，不要有节奏感的规律摆动。",
+        "en": "Continuous, irregular, and light enough to read the mouth."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版用多组不同周期的正弦叠加模拟手持：yaw 最多约 ±1.6°、pitch 约 ±1.2°、roll 约 ±1.6°，高度 ±0.03m，持续无缓动。竖屏改编：画面先放大约 106% 防止露边，再叠加平移（x/y 各 ±12–20px）、旋转 ±1.2–1.6°，用 3 组不同频率正弦叠加，保持轻微，别晃到让嘴型难读。",
+          "en": "Scale to 108%, then about ±20px and ±1.5 degrees."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/034.txt"
+    },
+    {
+      "id": "cam-dutch-angle",
+      "index": 101,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "dutch-angle",
+      "orig_num": 36,
+      "name": {
+        "zh": "荷兰角（倾斜构图）",
+        "en": "Dutch Angle"
+      },
+      "meaning": {
+        "zh": "整幅画面旋转即可。",
+        "en": "The whole frame rolls and holds."
+      },
+      "prompt": {
+        "zh": "左上角标签：「∠ 15°」",
+        "en": "Label the angle."
+      },
+      "timing": {
+        "zh": "在博主说「有点不对劲」或制造悬念的句子上，0.8–1.2s 倾斜到位并保持。",
+        "en": "Roll in over about 1.1s and hold."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版只绕镜头轴 roll 0→0.36rad（约 21°），1.6s 三次缓入缓出，之后保持倾斜约 2s 供观看构图。竖屏改编：以画面中心旋转，竖屏对角线更长，旋转后四角露黑边更明显，需预先放大约 125%（21° 时）或把角度控制在 10–15°、放大约 118%。口播里建议 12–15°，太斜会显得人物失衡。角度标签放左上 x 72–260、y 300–370。",
+          "en": "12 degrees, with enough scale to cover the corners on a 9:16 frame."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/036.txt"
+    },
+    {
+      "id": "cam2-barrel-roll",
+      "index": 110,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "barrel-roll",
+      "orig_num": 170,
+      "name": {
+        "zh": "滚转镜头（横滚一整圈）",
+        "en": "Barrel Roll"
+      },
+      "meaning": {
+        "zh": "整幅画面绕人脸转满一圈，放大到竖屏四角始终盖住。",
+        "en": "The frame rolls a full turn about the face. The scale keeps the corners covered."
+      },
+      "prompt": {
+        "zh": "思路一转，全片都活了！",
+        "en": "Roll a full turn. The whole idea turns over."
+      },
+      "timing": {
+        "zh": "从 0.4s 开始，3.0s 内以 cubic ease-in-out 顺时针转满 360°，落回正向后停到片尾。",
+        "en": "From 0.4s, ease through 3s, then hold upright."
+      },
+      "specs": [
+        {
+          "zh": "原作：相机位置固定，只绕光轴滚转 0→360°，整个画面绕中心转，转动中四角露出白色。竖屏改编：以人脸为旋转中心（约 (540,560)），画面绕该点滚转 360°。竖屏对角线约 2203px，滚到 90° 时要盖住四角需放大约 1.78 倍（1080→约 1920），所以全程预先放大到 180% 以上，四角才不会露边；如需保留原作'转动中露角'的感觉，可改用 120% 并让四角露出纯色底 #141418。整圈旋转会让人脸短暂倒置，适合放在兴奋的强调句上，不宜整段循环。",
+          "en": "Pivot near the eyes. Pre-scale about 2.76 so a 9:16 frame covers its corners through the turn."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/170.txt"
+    },
+    {
+      "id": "cam2-steadicam",
+      "index": 111,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "steadicam",
+      "orig_num": 173,
+      "name": {
+        "zh": "斯坦尼康稳定跟拍",
+        "en": "Steadicam"
+      },
+      "meaning": {
+        "zh": "低频起伏加缓慢推近，用来和手持的快抖分开。",
+        "en": "A slow bob and a gentle push. Not a handheld shake."
+      },
+      "prompt": {
+        "zh": "稳稳地，跟着你的节奏走",
+        "en": "Stay steady and follow the rhythm."
+      },
+      "timing": {
+        "zh": "全片 0–5s 持续，低频起伏不停；同时叠加一个很慢的推近 100%→106%。",
+        "en": "The whole 5s. Two vertical cycles, one sideways cycle, and a slow push."
+      },
+      "specs": [
+        {
+          "zh": "原作：相机匀速前进 1.7m/s，叠加低频正弦起伏：高度 ±3.5cm（每周期 2 次）、左右 ±5cm、偏航 ±0.012rad、滚转 ±0.006rad，区别于手持的快速不规则抖动。竖屏改编：画面放大到 108%，叠加低频正弦：上下 ±14px（5s 内约 2 个周期）、左右 ±10px（5s 内 1 个周期）、旋转 ±0.35°，外加缓慢推近到 106%，模拟平稳前移。人脸在中上部，起伏幅度要小，避免晕眩。不要用随机抖动，否则就成了手持。",
+          "en": "Start at 108%. About ±14px vertical, ±10px horizontal, ±0.35 degrees. Sine only."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/173.txt"
+    },
+    {
+      "id": "cam2-extreme-close-up",
+      "index": 113,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "extreme-close-up",
+      "orig_num": 184,
+      "name": {
+        "zh": "大特写（推到眼部）",
+        "en": "Extreme Close-up"
+      },
+      "meaning": {
+        "zh": "从中近景推到眼睛占满画面宽度的大部分。",
+        "en": "The frame pushes in until the eyes fill most of the width."
+      },
+      "prompt": {
+        "zh": "盯住这个细节",
+        "en": "Watch this detail."
+      },
+      "timing": {
+        "zh": "0.3s 起从中近景开始推，2.6s 内推到眼部大特写（cubic ease-in-out），之后停住到片尾。",
+        "en": "Push for 2.6s from 0.3s, then hold."
+      },
+      "specs": [
+        {
+          "zh": "原作：相机不动，焦距 610→2040px（约 3.3 倍，显示 44mm→148mm），从整张脸的近景推到只有眼睛填满画面，背景虚化。竖屏改编：以双眼中点为缩放中心（约 (540,520)），画面从 100% 放大到约 300%，让双眼横跨画面宽度的大部分。300% 放大会明显损失清晰度（源为 1080p），建议上限 260–300%，或对放大后的画面做轻锐化。推到最后嘴部会出画，口型展示随之消失，所以适合放在一句强调的结尾。可选右上安全区放 '中近景 → 大特写' 32px 小字。",
+          "en": "Anchor on the eyes. Scale to 280%. A small label sits in the upper safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/184.txt"
+    },
+    {
+      "id": "lp3-liquid-glass",
+      "index": 183,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "liquid-glass",
+      "orig_num": 257,
+      "name": {
+        "zh": "液态玻璃放大镜",
+        "en": "Liquid-glass lens"
+      },
+      "meaning": {
+        "zh": "一条玻璃在胸口下方左右扫，条里的画面被放大。",
+        "en": "A glass bar sweeps across the chest and magnifies the picture inside it."
+      },
+      "prompt": {
+        "zh": "注意看这一块",
+        "en": "Look at this part."
+      },
+      "timing": {
+        "zh": "全程按大约 4.7 秒来回。",
+        "en": "It sweeps for about 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "玻璃条 560×140，落在 y 1080 以下，不放大眼睛。",
+          "en": "The bar is 560 by 140 and stays below y 1080, off the eyes."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/257.txt"
+    },
+    {
+      "id": "sc-beat-cut-moves",
+      "index": 219,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "beat-cut-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "连闪定格三连切",
+        "en": "Beat Cut Moves"
+      },
+      "meaning": {
+        "zh": "一、二、三，重点来了",
+        "en": "The beat Cut Moves move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "一、二、三，重点来了",
+        "en": "Show Beat Cut Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 活素材；0.5s、1.0s、1.5s 三次白闪（每次 2–3 帧），各硬切同一画面的一个裁切（全景→中景→人脸特写）；1.5–2.2s 快门余韵沉降；之后停在特写到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-crane-rise-reveal",
+      "index": 238,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "crane-rise-reveal",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "升降拉升揭示（细节到全局）",
+        "en": "Crane Rise Reveal"
+      },
+      "meaning": {
+        "zh": "你看到的这一句，只是整期节目的一小格",
+        "en": "The crane Rise Reveal move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "你看到的这一句，只是整期节目的一小格",
+        "en": "Show Crane Rise Reveal on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.8s 近景特写停住并微微推近 1.5% 作预备；0.8–3.4s 用 cubic-bezier(0.2,0,0.25,1) 一条曲线同时完成缩放 1.6→1.0 和对准点由面部移到画面中心；3.4–5s 落定并停住。胸口区的色条从 1.2s 起自下而上逐条涌入，每条间隔 ",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-crash-zoom-punch",
+      "index": 239,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "crash-zoom-punch",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "急推砸到特写（回弹／撞停）",
+        "en": "Crash Zoom Punch"
+      },
+      "meaning": {
+        "zh": "注意！就是这一句！",
+        "en": "The crash Zoom Punch move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "注意！就是这一句！",
+        "en": "Show Crash Zoom Punch on the podcast frame."
+      },
+      "timing": {
+        "zh": "前 hold ≥1.0s；1.2s 起 6 帧（0.2s）急推到人脸特写（缩放 1.0→1.5）；落位二选一：A 过冲回弹（1.5→1.56→1.5，0.3s），B 撞停震屏（0.25s 衰减抖动 ±10px）；之后停到片尾，不回拉。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-rhythm-interrupt-moves",
+      "index": 287,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "rhythm-interrupt-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "三级跳切推近",
+        "en": "Rhythm Interrupt Moves (Jump Cut Punch-in)"
+      },
+      "meaning": {
+        "zh": "再近一点，再近一点，就是这里",
+        "en": "The rhythm Interrupt Moves (Jump Cut Punch-in) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "再近一点，再近一点，就是这里",
+        "en": "Show Rhythm Interrupt Moves (Jump Cut Punch-in) on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.0s 原构图 hold；1.0s 无补间硬跳到 1.4 倍；1.8s 再硬跳到 1.9 倍；2.6s 再硬跳到 2.4 倍封顶；之后停到片尾。三次跳切之间不做任何缓动。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-tension-camera-moves",
+      "index": 303,
+      "group": "camera",
+      "kind": "footage",
+      "orig_id": "tension-camera-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "情绪运镜（拉远孤立，冻结环绕不保留）",
+        "en": "Tension Camera Moves (Pull-back Isolation)"
+      },
+      "meaning": {
+        "zh": "最后，只剩这一件事。",
+        "en": "The tension Camera Moves (Pull-back Isolation) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "最后，只剩这一件事。",
+        "en": "Show Tension Camera Moves (Pull-back Isolation) on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 以 2.2 倍特写停住；0.6–4.0s 用 easeOutCubic 由 2.2→1.0 缓慢拉远，同步画面边缘由亮到沉黑；4.0–5.0s 真静止，孤立收束。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    }
+  ]
+}

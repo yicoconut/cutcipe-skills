@@ -1,0 +1,13 @@
+[
+  {"id": "caption", "order": 1, "name": {"zh": "字幕样式", "en": "Caption styles"}},
+  {"id": "keyword", "order": 2, "name": {"zh": "花字与关键词强调", "en": "Keyword emphasis"}},
+  {"id": "titlebar", "order": 3, "name": {"zh": "标题条与人名条", "en": "Title and name bars"}},
+  {"id": "transition", "order": 4, "name": {"zh": "转场", "en": "Transitions"}},
+  {"id": "camera", "order": 5, "name": {"zh": "推拉、缩放与运镜", "en": "Zoom and camera moves"}},
+  {"id": "sticker", "order": 6, "name": {"zh": "贴纸、箭头与指示", "en": "Stickers and pointers"}},
+  {"id": "data", "order": 7, "name": {"zh": "数据与图表", "en": "Data and charts"}},
+  {"id": "points", "order": 8, "name": {"zh": "要点卡与列表", "en": "Key-point cards and lists"}},
+  {"id": "layout", "order": 9, "name": {"zh": "画中画、分屏与画面框", "en": "PiP, split screen and frames"}},
+  {"id": "beat", "order": 10, "name": {"zh": "节奏与音效可视化", "en": "Beat and sound visuals"}},
+  {"id": "cta", "order": 11, "name": {"zh": "开场、结尾与关注引导", "en": "Intros, outros and follow CTAs"}}
+]

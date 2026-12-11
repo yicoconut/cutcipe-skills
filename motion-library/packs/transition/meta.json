@@ -1,0 +1,1834 @@
+{
+  "items": [
+    {
+      "id": "trans-hard",
+      "index": 11,
+      "kind": "footage",
+      "name": {
+        "zh": "硬切",
+        "en": "Smash cut"
+      },
+      "meaning": {
+        "zh": "在句与句之间突然换成更紧的景别，并闪一帧白，能量直接撞上来。",
+        "en": "At the line breaks the frame slams into a tighter crop and a white frame, with no dissolve."
+      },
+      "prompt": {
+        "zh": "用硬切。句点处直接跳到 1.14 倍景别，闪一帧白，不要加叠化。",
+        "en": "Use a smash cut. On the line breaks, jump straight to a 1.14 crop and flash one white frame. No dissolve."
+      },
+      "timing": {
+        "zh": "切点在 1.35、2.55、3.85 秒，白闪约 0.06 秒。",
+        "en": "Cut at 1.35, 2.55 and 3.85s. The white flash lasts about 0.06s."
+      },
+      "specs": [
+        {
+          "zh": "景别在 1.0 和 1.14 之间硬跳",
+          "en": "Framing hard-jumps between 1.0 and 1.14"
+        },
+        {
+          "zh": "同一条样片上用景别跳跃来预览，不是两条素材",
+          "en": "Previewed as a framing jump on this one clip, not two separate shots"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Smash_cut"
+    },
+    {
+      "id": "trans-jump",
+      "index": 12,
+      "kind": "footage",
+      "name": {
+        "zh": "跳切",
+        "en": "Jump cut"
+      },
+      "meaning": {
+        "zh": "同一个人、同一个机位，景别和位置在句点突然错开一截，像把气口剪掉了。",
+        "en": "Same person, same setup. At each line break the crop pops, the way a jump cut looks after a pause is removed."
+      },
+      "prompt": {
+        "zh": "做跳切。不要闪白，只在句点把画面平移大约 40px 并轻微改变缩放。",
+        "en": "Make a jump cut. No white flash. At each line break, shift the frame about 40px and nudge the scale."
+      },
+      "timing": {
+        "zh": "错位发生在 1.35、2.55、3.85 秒，并保持到下一刀。",
+        "en": "The pop happens at 1.35, 2.55 and 3.85s and holds until the next cut."
+      },
+      "specs": [
+        {
+          "zh": "位移大约 ±36px，缩放 1.04 到 1.1",
+          "en": "Shift about ±36px, scale between 1.04 and 1.1"
+        },
+        {
+          "zh": "循环起点回到原始景别",
+          "en": "The loop starts back on the original framing"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jump_cut"
+    },
+    {
+      "id": "trans-whip",
+      "index": 13,
+      "kind": "footage",
+      "name": {
+        "zh": "甩镜",
+        "en": "Whip pan"
+      },
+      "meaning": {
+        "zh": "画面横向快速甩出，带几层运动残影，再落回人脸。",
+        "en": "The frame whips sideways with a few motion ghosts, then settles back on the face."
+      },
+      "prompt": {
+        "zh": "加一次甩镜。0.28 秒内横向甩过并带回残影，结束时人脸回到原位。",
+        "en": "Add one whip pan. Sweep sideways in 0.28s with trailing ghosts and land back on the face."
+      },
+      "timing": {
+        "zh": "甩镜放在 2.40–2.68 秒，正对第三句之前的气口。",
+        "en": "The whip sits at 2.40–2.68s, in the gap before line three."
+      },
+      "specs": [
+        {
+          "zh": "最大位移约 220px，残影 5 层",
+          "en": "Peak travel about 220px, five ghost copies"
+        },
+        {
+          "zh": "接缝处位移为 0",
+          "en": "Travel is 0 at the loop seam"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Whip_pan"
+    },
+    {
+      "id": "trans-dissolve",
+      "index": 14,
+      "kind": "footage",
+      "name": {
+        "zh": "叠化",
+        "en": "Cross dissolve"
+      },
+      "meaning": {
+        "zh": "宽景和更紧的景别互相淡入，用来在一条样片上看见叠化，而不是假装有第二条素材。",
+        "en": "A wide framing and a tighter framing fade through each other. On one clip this is the honest way to preview a dissolve."
+      },
+      "prompt": {
+        "zh": "用叠化把当前景别过渡到更紧的景别，大约 0.7 秒，两层透明度交叉。",
+        "en": "Cross dissolve from the current framing into a tighter one over about 0.7s, with crossing opacity."
+      },
+      "timing": {
+        "zh": "2.20–2.90 秒完成交叉，之后保持紧景别到 4.2 秒再回到宽景。",
+        "en": "Cross from 2.20 to 2.90s, hold the tight frame until 4.2s, then return wide."
+      },
+      "specs": [
+        {
+          "zh": "紧景别 1.22 倍，对准脸部中心",
+          "en": "Tight framing is 1.22x, aimed at the face center"
+        },
+        {
+          "zh": "循环两端都是宽景别",
+          "en": "Both ends of the loop are the wide framing"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dissolve_(filmmaking)"
+    },
+    {
+      "id": "trans-fade",
+      "index": 15,
+      "kind": "footage",
+      "name": {
+        "zh": "淡入淡出",
+        "en": "Fade"
+      },
+      "meaning": {
+        "zh": "画面淡到黑再淡回来，标记一次段落切换。",
+        "en": "The picture fades to black and back, marking a section change."
+      },
+      "prompt": {
+        "zh": "做一次淡出到黑再淡入。黑场大约停 0.15 秒，两端都要回到全不透明。",
+        "en": "Fade to black and back in. Hold black for about 0.15s, and start and end at full opacity."
+      },
+      "timing": {
+        "zh": "2.15 秒开始淡出，2.55–2.70 秒全黑，3.15 秒回到全亮。",
+        "en": "Fade out from 2.15s, hold black 2.55–2.70s, and reach full opacity by 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "黑场颜色 #000",
+          "en": "Black is #000"
+        },
+        {
+          "zh": "曲线 smoothstep",
+          "en": "Curve is smoothstep"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fade_(filmmaking)"
+    },
+    {
+      "id": "trans-wipe",
+      "index": 16,
+      "kind": "footage",
+      "name": {
+        "zh": "擦除",
+        "en": "Wipe"
+      },
+      "meaning": {
+        "zh": "一条竖边从左往右擦过，擦开后的区域是更紧的景别。",
+        "en": "A vertical edge wipes left to right and reveals a tighter framing."
+      },
+      "prompt": {
+        "zh": "用从左到右的擦除。0.55 秒擦完，露出 1.18 倍的景别。",
+        "en": "Use a left-to-right wipe. Finish in 0.55s and reveal a 1.18 framing."
+      },
+      "timing": {
+        "zh": "擦除在 2.25–2.80 秒，4.3 秒之后退回。",
+        "en": "Wipe during 2.25–2.80s and release after 4.3s."
+      },
+      "specs": [
+        {
+          "zh": "边缘带 10px 浅色线，方便看见擦除边界",
+          "en": "10px light edge so the wipe boundary stays readable"
+        },
+        {
+          "zh": "循环起点没有擦除",
+          "en": "The loop starts with no wipe"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Wipe_(transition)"
+    },
+    {
+      "id": "trans-glitch",
+      "index": 17,
+      "kind": "footage",
+      "name": {
+        "zh": "故障转场",
+        "en": "Glitch"
+      },
+      "meaning": {
+        "zh": "画面被切成横条错位，红蓝通道分开，持续很短，然后恢复。",
+        "en": "The frame slices into offset bands with a red and blue split, then snaps back."
+      },
+      "prompt": {
+        "zh": "加一个短故障。横条位移大约 24px，红蓝分离，不超过 0.3 秒。",
+        "en": "Add a short glitch. Offset horizontal slices by about 24px, split red and blue, and keep it under 0.3s."
+      },
+      "timing": {
+        "zh": "放在 2.55–2.85 秒，第三句入口。",
+        "en": "Place it at 2.55–2.85s, as line three starts."
+      },
+      "specs": [
+        {
+          "zh": "8 条横条，位移用正弦，种子固定所以每圈一样",
+          "en": "Eight slices, sine offsets, fixed phase so every loop matches"
+        },
+        {
+          "zh": "故障之外是正常画面",
+          "en": "Outside the window the frame is clean"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Glitch_art"
+    },
+    {
+      "id": "motion-mask-transition",
+      "index": 64,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "mask-transition",
+      "orig_num": 17,
+      "name": {
+        "zh": "形状遮罩转场",
+        "en": "Shape Mask Transition"
+      },
+      "meaning": {
+        "zh": "单段样片内用同一段样片的两个时间点做前后画面，可以展示。",
+        "en": "A circle grows and reveals the later part of the clip."
+      },
+      "prompt": {
+        "zh": "从画面中的一个点扩散出下一画面：「剪辑前」→「剪辑后」",
+        "en": "Wipe through a growing circle from the early frame to the later frame."
+      },
+      "timing": {
+        "zh": "两句话之间的气口处，时长约 1.0–1.15s（cubic ease-in-out）：下一画面被裁在一个圆形（或五角星）里，从画面中某个物体中心扩大到盖满全屏；扩散过程中形状边缘有 7px 白色描边。",
+        "en": "About 1.3s, ease-in-out, with a white edge."
+      },
+      "specs": [
+        {
+          "zh": "原卡是昼/夜两个插画场景互切。竖屏 A/B 两段画面统一用同一段样片的两个时间点：A 段取约 0.0–2.0s，B 段取约 3.0–5.0s。圆形起点建议选胸口的麦克风或画面中心 (540, 1100)，不要从脸上开始以免脸被描边切开。星形起点同理。全屏遮罩转场不受安全区限制。",
+          "en": "A is the frame at about 2s. B is the live frame from 3s to 5s. The circle starts near (540, 1100)."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/017.txt"
+    },
+    {
+      "id": "motion-shape-transition",
+      "index": 65,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "shape-transition",
+      "orig_num": 18,
+      "name": {
+        "zh": "色带划像转场",
+        "en": "Color-band Wipe Transition"
+      },
+      "meaning": {
+        "zh": "图形覆盖型转场，单段内可展示。",
+        "en": "Color bands cover the frame, then leave the later shot."
+      },
+      "prompt": {
+        "zh": "色带扫过 →「第二步：AI 自动剪」",
+        "en": "Cover the frame with color bands, then reveal the later shot."
+      },
+      "timing": {
+        "zh": "气口处，总时长约 1.3s：4 条斜头色带依次（每条延迟 14%）从一侧扫入盖满画面（约 0.6s），全盖住时底下换成下一画面，再依次扫出（约 0.6s）；往返方向相反。",
+        "en": "Bands enter in sequence, then leave in sequence."
+      },
+      "specs": [
+        {
+          "zh": "原卡是横向 4 条带、每条高 52px（卡高 208）。竖屏改为 5–6 条横向色带，每条高约 320–384px，斜头偏移按比例放大到约 160px；也可改成竖向色带从上到下。色带全屏覆盖，不受安全区限制；若色带上放文字，文字放 x 72–900、y 288–1480。A/B 两段画面统一用同一段样片的两个时间点：A 段取约 0.0–2.0s，B 段取约 3.0–5.0s。",
+          "en": "A is the frame at about 2s. B is the live frame from 3s to 5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/018.txt"
+    },
+    {
+      "id": "motion-liquid-transition",
+      "index": 66,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "liquid-transition",
+      "orig_num": 19,
+      "name": {
+        "zh": "液态流淌转场",
+        "en": "Liquid Drip Transition"
+      },
+      "meaning": {
+        "zh": "全屏图形转场；实现依赖 goo 滤镜。",
+        "en": "Paint drips down and reveals the later part of the clip."
+      },
+      "prompt": {
+        "zh": "颜料从顶上流下 → 露出新画面",
+        "en": "Drip from the top into the later frame."
+      },
+      "timing": {
+        "zh": "气口处，总时长约 1.4s：第一层纯色液体 0.35–1.5s 从顶部落下，第二层（下一画面本身）晚 0.35s 跟随；液体前沿有双正弦波浪和 7 条垂滴，中途最明显。",
+        "en": "Two liquid layers, the second lagging the first."
+      },
+      "specs": [
+        {
+          "zh": "竖屏从上往下流动天然适合 9:16。液体前沿从 y=−200 流到 y=2100；垂滴宽 40–110px、长 60–220px。goo 融合按原代码实现：两层液体形状（带波浪前沿和 7 条垂滴）先画到离屏 canvas，模糊 7px，再对 alpha 做阈值（alpha < 112 置 0、> 144 置 255、中间线性过渡），第一层用 source-atop 填纯色，第二层用 source-atop 填 B 段画面。引擎在浏览器 canvas 里渲染，用 ctx.filter 或 SVG feGaussianBlur + feColorMatrix 即可完成。A/B 两段画面统一用同一段样片的两个时间点：A 段取样片约 0.0–2.0s，B 段取样片约 3.0–5.0s。",
+          "en": "Half-resolution buffer, blur equal to 7 stage pixels, alpha threshold 112 to 144. A at about 2s, B from 3s to 5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/019.txt"
+    },
+    {
+      "id": "motion-zoom-through",
+      "index": 67,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "zoom-through",
+      "orig_num": 20,
+      "name": {
+        "zh": "穿越缩放转场",
+        "en": "Zoom Through"
+      },
+      "meaning": {
+        "zh": "缩放穿越效果在单段内可用图形孔洞+下一画面展示。",
+        "en": "The view flies through a play-button hole into the later frame."
+      },
+      "prompt": {
+        "zh": "冲进「O」/ 播放键圆孔 →「AI 自动剪口播」",
+        "en": "Zoom through a play-button hole into the later frame."
+      },
+      "timing": {
+        "zh": "气口处，约 1.4s：镜头对准字母 O 的孔洞指数放大（看起来匀速），进度 = 0.8×加速 + 0.2×减速；孔内预先放好缩小的下一画面，放大结束时正好满屏。",
+        "en": "Mostly ease-in, then a short ease-out, about 1.4s."
+      },
+      "specs": [
+        {
+          "zh": "竖屏需要一个带孔的图形：可用大号「0」或自绘播放键圆环放在画面中央偏下 (540, 1150)，避开脸（脸在 y 300–900）。放大以孔心为锚点，最大约 14 倍。人物画面会被一起放大，注意放大后不要停在脸部局部太久。孔内预先放好的下一画面即 B 段。A/B 两段画面统一用同一段样片的两个时间点：A 段取约 0.0–2.0s，B 段取约 3.0–5.0s。",
+          "en": "Hole near (540, 1150), max scale about 14. A at about 2s, B from 3s to 5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/020.txt"
+    },
+    {
+      "id": "motion2-push-transition",
+      "index": 88,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "push-transition",
+      "orig_num": 137,
+      "name": {
+        "zh": "推入转场",
+        "en": "Push Transition"
+      },
+      "meaning": {
+        "zh": "单段样片在气口处用两个时间点（或两种裁切）自己推自己，就能展示推入效果。",
+        "en": "The next frame pushes the current frame off to the left."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Push from the 1s frame to the 3.5s frame."
+      },
+      "timing": {
+        "zh": "放在两句话之间的气口处，时长 0.4–0.6s（原版 1.15s 偏慢），三次缓入缓出。",
+        "en": "0.55s, cubic ease in-out, 6px seam."
+      },
+      "specs": [
+        {
+          "zh": "下一段画面从右侧推入，同时把当前画面向左推出，两段画面紧贴、一起移动整整一个画面宽度（竖屏横推 1080px，或竖推 1920px 从上往下），中间有 6px 深色接缝，不叠化。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "No type on the picture."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/137.txt"
+    },
+    {
+      "id": "motion2-blinds-transition",
+      "index": 89,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "blinds-transition",
+      "orig_num": 138,
+      "name": {
+        "zh": "百叶窗转场",
+        "en": "Blinds Transition"
+      },
+      "meaning": {
+        "zh": "百叶窗转场",
+        "en": "Horizontal blinds open onto the later frame."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Open 11 blinds from the 1s frame onto the 3.5s frame."
+      },
+      "timing": {
+        "zh": "两句话之间的气口处，时长 0.5–0.7s（原版 1.25s）。",
+        "en": "0.6s, quadratic ease in-out."
+      },
+      "specs": [
+        {
+          "zh": "画面横向分成若干条（原版 7 条，竖屏 1920 高建议 10–12 条，每条约 160–190px），每条同时从自己的上边缘往下打开下一段画面（canvas 里对每条建一个矩形 clip），二次缓入缓出；上一段画面留在底下不动。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "No type on the picture."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/138.txt"
+    },
+    {
+      "id": "motion2-cube-transition",
+      "index": 90,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "cube-transition",
+      "orig_num": 139,
+      "name": {
+        "zh": "立方体旋转转场",
+        "en": "Cube Spin Transition"
+      },
+      "meaning": {
+        "zh": "立方体旋转转场",
+        "en": "The frame turns 90 degrees as a cube face."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Spin the 1s frame away and bring in the 3.5s frame."
+      },
+      "timing": {
+        "zh": "气口处，时长 0.5–0.8s（原版 1.15s），绕竖轴转 90°。",
+        "en": "0.7s around the vertical axis."
+      },
+      "specs": [
+        {
+          "zh": "原版是一个立方体的两个面（250×146 横面）绕中心竖轴旋转，相机距离 820px。竖屏改编：把整个 1080×1920 画面当作立方体的一个面，绕画面竖直中轴转 90°。透视在 canvas 里实现：把每个面切成 2px 宽的竖条，逐条 drawImage 并按透视系数缩放高度和位置，相邻条重叠 0.7px 防止缝隙；转走的一面叠一层 rgba(8,14,40) 变暗最多 55%，转来的一面从 55% 暗变亮。转场期间人脸会随透视变形，时间要短。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "2px slices, darkened up to 55%. No type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/139.txt"
+    },
+    {
+      "id": "motion2-page-curl",
+      "index": 91,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "page-curl",
+      "orig_num": 140,
+      "name": {
+        "zh": "翻页转场",
+        "en": "Page Curl Transition"
+      },
+      "meaning": {
+        "zh": "翻页转场",
+        "en": "The page peels from the bottom right."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Curl from the 1s frame to the 3.5s frame."
+      },
+      "timing": {
+        "zh": "气口处，从右下角开始翻，时长 0.6–0.9s（原版 1.4s），二次缓入缓出。",
+        "en": "0.8s, quadratic ease in-out."
+      },
+      "specs": [
+        {
+          "zh": "折线从右下角沿方向 (−1, −0.42) 推进，折线另一侧的画面沿折线镜像成为翻起的纸背（浅灰），纸背用 canvas shadowBlur 14、shadowOffset 4,4 加投影和 2px 白边；折线下方露出下一页，沿折线用 50px 线性渐变画阴影。竖屏 1080×1920 翻页距离更长（原版 600px，竖屏约 2200px 才能翻完），按画面尺寸等比放大。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "Gray page back, soft shadow, no type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/140.txt"
+    },
+    {
+      "id": "motion2-pixelate",
+      "index": 92,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "pixelate",
+      "orig_num": 141,
+      "name": {
+        "zh": "像素化转场（马赛克转场）",
+        "en": "Pixelate Transition"
+      },
+      "meaning": {
+        "zh": "像素化转场（马赛克转场）",
+        "en": "Blocks grow coarse, the frame swaps, then the blocks shrink."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Pixelate from the 1s frame into the 3.5s frame."
+      },
+      "timing": {
+        "zh": "气口处，时长 0.5–0.8s（原版 1.7s）：前半段像素块逐级变粗，最粗处换画面，后半段逐级变细。",
+        "en": "0.7s. Coarsest block about 72px."
+      },
+      "specs": [
+        {
+          "zh": "像素块大小按 1,2,3,4,6,8,11,15,20,27,36px 逐级变化（原版按卡片像素；竖屏 1080 宽建议放大到最大 72px 左右，视觉粗细才一致）。做法（canvas）：把当前画面 drawImage 平滑缩小到一块 宽÷块大小 的离屏画布，再设 imageSmoothingEnabled=false 放大画回主画布；前半段用转场前画面，最粗处换成转场后画面。像素化会把人脸打成马赛克，只适合短转场。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "No type on the picture."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/141.txt"
+    },
+    {
+      "id": "motion2-shatter",
+      "index": 93,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "shatter",
+      "orig_num": 142,
+      "name": {
+        "zh": "玻璃碎裂转场",
+        "en": "Glass Shatter Transition"
+      },
+      "meaning": {
+        "zh": "玻璃碎裂转场",
+        "en": "Cracks spread, then 52 shards fly off the earlier frame."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Shatter the 1s frame to reveal the 3.5s frame."
+      },
+      "timing": {
+        "zh": "在一句有冲击力的话（『直接打破常规！』）的重音上：先 0.2–0.3s 裂纹从撞击点扩散，然后碎成 52 片飞散约 0.6–0.8s，露出下一段画面。总长约 1s。",
+        "en": "About 0.95s. Cracks first, then the shards."
+      },
+      "specs": [
+        {
+          "zh": "撞击点放在画面中上部偏一侧，比如 (700, 420) 附近的背景，避开脸的中心；裂纹为 13 条放射线加 3 圈环（半径按画面放大），按离中心距离依次出现，中心一个白色闪光星。碎裂后 52 片（13×4 圈）：每片在 canvas 里用多边形 clip 从转场前画面裁出来，以 400–900px/s 向外飞（竖向速度 ×0.7），重力约 2400px/s²，自转 ±4rad/s，1s 内缩小到 65%，0.55–1.0s 淡出，碎片带 2.5px 白边；转场后画面在底下。画面来源统一：转场前的画面 = 同一段 5s 数字人样片在时间点 A（如 1.0s）的帧，转场后的画面 = 同一段样片在时间点 B（如 3.5s）的帧，或同一帧的不同裁切（如 B 用放大 1.3 倍、以人脸为中心的裁切）。两路都在 canvas 里用 drawImage 把对应的 <video> 帧或裁切区域画到离屏画布，再做转场合成；画面上不叠加任何文字。",
+          "en": "Impact sits off the middle of the face. No type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/142.txt"
+    },
+    {
+      "id": "cam-jump-cut",
+      "index": 105,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "jump-cut",
+      "orig_num": 41,
+      "name": {
+        "zh": "跳切",
+        "en": "Jump Cut"
+      },
+      "meaning": {
+        "zh": "口播去气口的核心手法，单段样片即可演示。",
+        "en": "Hard cuts between timestamps, with a small zoom change."
+      },
+      "prompt": {
+        "zh": "右上角时间码：「00:02 → 00:17 → 00:41」",
+        "en": "Timecode jumps with each cut."
+      },
+      "timing": {
+        "zh": "在句子之间的停顿、气口处硬切，每段 0.6–1.0s，连续 3–4 次。",
+        "en": "Five cuts, each about 0.9s."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版同一机位同一构图，硬切无效果，5 个镜头每个 0.94s，人物左右位置和姿势（举手）跳变，右上角时钟 10:02→11:30 表示同一地点时间被跳过。竖屏改编：这是口播剪辑最典型的去停顿手法。把样片切成 4–5 段，删掉中间若干帧，让人物头部位置、嘴型突然跳一下。可在每次跳切时交替轻微放大 100%/108%，模拟剪映的「跳切放大」去重感。时间码放 x 600–900、y 300–370，等宽字体 36–40px。",
+          "en": "Alternate 100% and 108%. Timecode sits in the upper safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/041.txt"
+    },
+    {
+      "id": "cam-whip-pan",
+      "index": 106,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "whip-pan",
+      "orig_num": 43,
+      "name": {
+        "zh": "甩镜转场",
+        "en": "Whip Pan Transition"
+      },
+      "meaning": {
+        "zh": "用同一段样片的两个时间点做 A/B 即可演示甩镜。",
+        "en": "A fast horizontal blur swaps two timestamps at the midpoint."
+      },
+      "prompt": {
+        "zh": "字幕：「下一步：自动加字幕」",
+        "en": "Whip across to the next beat."
+      },
+      "timing": {
+        "zh": "在话题切换处，整段甩动 0.4–0.6s（竖屏比横版略短更利落），在模糊最强的中点换画面。",
+        "en": "About 0.5s. Swap when the blur peaks."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版 0.8s 转场：前 0.4s 前一镜向右甩（yaw 0→+26°，二次缓入缓出），后 0.4s 后一镜从左侧甩入停住，在 50% 处直接替换，用 9 帧平均做运动模糊（±1.6 帧）。竖屏改编：竖屏宽度窄，横向甩动的位移相对更大，建议甩动位移约画面宽度的 60–100%（650–1080px），水平方向运动模糊 40–80px。A/B 两段都取同一段样片的两个时间点（例如 0.5s 附近和 3.5s 附近），在浏览器 canvas 里按时间取帧绘制；如需区分前后两段，可以顺带改变景别。",
+          "en": "Travel about 80% of the width. Horizontal blur about 70px. A at 0.5s, B at 3.5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/043.txt"
+    },
+    {
+      "id": "cam-cross-dissolve",
+      "index": 107,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "cross-dissolve",
+      "orig_num": 44,
+      "name": {
+        "zh": "交叉叠化（叠化转场）",
+        "en": "Cross Dissolve"
+      },
+      "meaning": {
+        "zh": "透明度过渡即可，单段样片取两段做 A/B。",
+        "en": "The later frame fades over the earlier one."
+      },
+      "prompt": {
+        "zh": "字幕：「回忆一下手动剪辑的日子」",
+        "en": "Dissolve into the next beat."
+      },
+      "timing": {
+        "zh": "在语气放缓、过渡到下一个话题时，叠化 0.6–1.0s。",
+        "en": "About 0.8s."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版 1.5s 叠化（二次缓入缓出），前一镜保持完全不透明在下层，后一镜透明度 0→100% 叠在上面。竖屏改编：同样做法，时长缩短到 0.6–1.0s 更适合口播节奏。A/B 两段都取同一段样片的两个时间点，在 canvas 里用 globalAlpha 把后一段叠在前一段上。注意两个时间点人物位置差得多时叠化会出现「重影脸」，优先选头部位置相近的两个时间点；如需区分前后两段，可以顺带改变景别。",
+          "en": "globalAlpha on the incoming frame, plus a small zoom so the faces do not sit exactly on top of each other."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/044.txt"
+    },
+    {
+      "id": "cam-wipe",
+      "index": 108,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "wipe",
+      "orig_num": 45,
+      "name": {
+        "zh": "划像转场",
+        "en": "Wipe"
+      },
+      "meaning": {
+        "zh": "裁剪揭示即可，单段样片可做 A/B。",
+        "en": "A vertical edge reveals the next timestamp."
+      },
+      "prompt": {
+        "zh": "字幕：「手动剪辑 ➜ AI 剪辑」",
+        "en": "Wipe from the earlier cut to the later one."
+      },
+      "timing": {
+        "zh": "在对比「以前 / 现在」的两句话之间，划像 0.5–0.8s。",
+        "en": "About 0.7s."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版 1.1s，竖直分界线从左侧画外（x=-4）移到右侧画外（x=543），三次缓入缓出；分界线左侧露出后一镜，右侧保留前一镜，是裁剪揭示而非推动；分界线是 4px 蓝色竖线，只在移动时显示。竖屏改编：竖向分界线从左到右扫过 1080px 宽度，竖线加粗到 8–10px。也可以改成从上到下的横向划像，竖屏纵向行程长，更有冲击力，建议作为竖屏默认方向之一。A/B 两段都取同一段样片的两个时间点，在 canvas 里用 clip() 裁剪后一段来揭示；如需区分前后两段，可以顺带改变景别。",
+          "en": "clip() reveal and a 10px cobalt line. A at 0.5s, B at 3.5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/045.txt"
+    },
+    {
+      "id": "cam-smash-cut",
+      "index": 109,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "smash-cut",
+      "orig_num": 46,
+      "name": {
+        "zh": "突切（硬切反差）",
+        "en": "Smash Cut"
+      },
+      "meaning": {
+        "zh": "硬切加构图和色调反差即可表现，不依赖声音。",
+        "en": "A hard cut from a quiet, smaller frame to a tight tilted one."
+      },
+      "prompt": {
+        "zh": "前：「以前剪一条口播要 2 小时」→ 突切 → 后：「现在 3 分钟！」",
+        "en": "It took 2 hours. Then: now 3 minutes."
+      },
+      "timing": {
+        "zh": "在铺垫句结束的瞬间无预兆硬切，切点后画面立刻进入高能状态，持续 1–1.5s。",
+        "en": "Cut with no blend. The energetic side holds."
+      },
+      "specs": [
+        {
+          "zh": "底层是 5s 无声数字人样片（1080×1920，30fps）；样片里头顶约 y≈300，脸约在 x 300–800、y 350–950，胸口以下是毛衣。安全区 x 72–900、y 288–1480（底部留 440px、右侧留 180px）。 原版 2.4s 硬切，无转场效果，靠反差：前一镜安静，人物躺着睡觉，飘 z 字，左下音量条约 0–1/8；后一镜焦距 2.6 倍紧景、倾斜约 -7°，人物双手举起，18 条放射状蓝线，画面抖动（roll ±0.03rad），音量条接近满格。竖屏改编：A/B 两段都取同一段样片的两个时间点，A 取较平静的时间点（如闭眼或抿嘴的瞬间），并略缩小、降饱和；B 取兴奋张嘴的时间点，可以顺带改变景别，放大到 130–140% 成紧景，倾斜 -6~-8°，加轻微抖动和自绘放射线（从画面中心向外，避开脸部中央，放在脸周围）。音量条因为无声可以不放，或改成「能量条」装饰放在左侧 x 72–260、y 1250–1420。",
+          "en": "A is smaller and duller. B is about 136%, tilted about 7 degrees, with rays around the face and an energy bar."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/046.txt"
+    },
+    {
+      "id": "cam2-insert-shot",
+      "index": 114,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "insert-shot",
+      "orig_num": 185,
+      "name": {
+        "zh": "插入镜头（同场景细节）",
+        "en": "Insert Shot"
+      },
+      "meaning": {
+        "zh": "细节取自同一场景（领夹麦），符合插入镜头定义。",
+        "en": "A hard cut to the lav mic already in the shot, then back."
+      },
+      "prompt": {
+        "zh": "看这里：领夹麦",
+        "en": "Look: the lav mic."
+      },
+      "timing": {
+        "zh": "主画面 0–2.0s；2.0s 硬切到细节，持续 1.2s 到 3.2s；3.2s 硬切回主画面到 5.0s。",
+        "en": "Wide until 2.0s, the mic for 1.2s, then wide again."
+      },
+      "specs": [
+        {
+          "zh": "原作：主镜头 A 中人物站着，手腕上有表；1.6–2.9s 硬切到同一场景里手腕表的大特写（秒针转一圈），底部时间带分 A/细节/A 三段。竖屏改编：细节选样片里已有的领夹麦（胸口位置约 (470,1280)）。细节段把画面以领夹麦为中心放大约 280%，让领夹麦居中在 y≈900；同时在细节左上 x 72–420、y 300–370 放白色圆角标签 '看这里：领夹麦' 40px。底部时间带不搬（平台 UI 区）。细节段是放大裁切，口型不在画面内，1.2s 即可。",
+          "en": "A 280% crop centers the mic. The label sits in the upper left of the safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/185.txt"
+    },
+    {
+      "id": "cam2-morph-cut",
+      "index": 115,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "morph-cut",
+      "orig_num": 186,
+      "name": {
+        "zh": "变形剪切（无缝跳剪）",
+        "en": "Morph Cut"
+      },
+      "meaning": {
+        "zh": "同一段样片里剪掉一小段即可制造接缝，能演示无缝跳剪。",
+        "en": "A short crossfade and blur stands in for a morph across a cut pause."
+      },
+      "prompt": {
+        "zh": "停顿自动抹平，接缝看不见",
+        "en": "Smooth the pause so the join disappears."
+      },
+      "timing": {
+        "zh": "把样片 2.2–2.6s 这一小段当作被删掉的停顿：前段 0–2.2s 与后段 2.6–5.0s 相接，接缝处 0.4s（前后各 0.2s）做变形过渡。",
+        "en": "The join occupies 2.2s to 2.6s."
+      },
+      "specs": [
+        {
+          "zh": "原作：同一人物两段拍摄，位置和姿态不同（x -0.4m→+0.35m，手臂角度 -0.45→+0.55rad），在 2.0–2.45s（0.45s）内把位置插值并用二次 ease-in-out，两段姿态在同一插值位置交叉溶解，同时全画面加 sin(qπ)×2.2px 模糊柔化接缝，区别于位置直接跳的 Jump cut。竖屏改编：对人物画面在接缝前后 0.2s 做光流变形（或面部关键点网格变形）加交叉溶解，人物位置从上一段的位置平滑过渡到下一段的位置，过渡中整画面加 3–4px 模糊（1080p 下比原作 2.2px 略强）。可用于展示'去停顿'卖点。",
+          "en": "Two timestamps of this clip, a 4px blur, and a small slide. The canvas has no optical flow."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/186.txt"
+    },
+    {
+      "id": "cam2-fade-to-black",
+      "index": 116,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "fade-to-black",
+      "orig_num": 187,
+      "name": {
+        "zh": "淡出黑场",
+        "en": "Fade to Black"
+      },
+      "meaning": {
+        "zh": "A 淡到全黑，再从全黑淡入 B。黑场上不放字。",
+        "en": "Picture A dips to black, then picture B comes up. The black holds no type."
+      },
+      "prompt": {
+        "zh": "手动剪 2 小时？→ 现在 3 分钟搞定！",
+        "en": "Two hours by hand? Then: three minutes now."
+      },
+      "timing": {
+        "zh": "A 段：样片 0–2.0s。1.2–2.0s 画面 A 淡到全黑（二次 ease-in-out）；2.0–2.3s 全黑，在 2.1s 黑场中硬切换成 B；B 段：样片 3.0–5.0s（表情最兴奋的一段），2.3–3.1s 从黑场淡入 B；3.1–5.0s B 正常播放。",
+        "en": "Fade out from 1.2s to 2.0s, hold black to 2.3s, fade in by 3.1s."
+      },
+      "specs": [
+        {
+          "zh": "原作：1.4–2.6s 黑色 #141418 以 0→100% 盖住画面 A，2.6–3.1s 全黑并在黑中换到画面 B，3.1–4.3s 黑 100%→0 淡入 B；取景器角标仍叠在黑场上。竖屏改编：A/B 用同一段样片的两个时间点：A 取样片 0–2.0s，B 取样片 3.0–5.0s，B 可选放大 110% 让前后有区别。用一层全屏 1080×1920 的纯色 #141418 叠加层控制透明度，0→100%→0，canvas 里直接叠色即可，是可导出透明的叠加层。不用标题卡或黑场文字。字幕两句分别放在 A 段和 B 段的胸口区 y 1080–1260，居中于 x 72–900，字号 64–72px 白字黑描边。取景器角标不搬。",
+          "en": "A is near 1s. B is near 3.5s and slightly larger. Black is #141418. Type stays off the black."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/187.txt"
+    },
+    {
+      "id": "cam2-iris-out",
+      "index": 117,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "iris-out",
+      "orig_num": 188,
+      "name": {
+        "zh": "圈出（圆形收束）",
+        "en": "Iris Out"
+      },
+      "meaning": {
+        "zh": "圆窗收到脸上变成全黑，再从全黑圈入 B。黑场上不放字。",
+        "en": "A circle closes on the face to black, then opens on the later frame. The black holds no type."
+      },
+      "prompt": {
+        "zh": "关注我，下期继续！",
+        "en": "Follow for the next one."
+      },
+      "timing": {
+        "zh": "A 段：样片 0–2.4s。1.2–2.4s 圆形窗口从全屏收到 0（二次 ease-in-out），收在人物脸上；2.4–2.7s 全黑，在 2.5s 黑场中硬切换成 B；B 段：样片 3.0s 起，2.7–3.8s 圆形窗口从 0 张开到全屏（圈入）；3.8–5.0s B 正常播放。",
+        "en": "Close from 1.2s to 2.4s, hold black to 2.7s, open by 3.8s."
+      },
+      "specs": [
+        {
+          "zh": "原作：圆形窗口以当前画面主体为中心（A 为人物头部，B 为车），半径 340px→0，圆外黑色 #141418，圆边有 2px 蓝色描边；之后黑场中换画面再圈入。竖屏改编：A/B 用同一段样片的两个时间点：A 取样片 0–2.4s，B 取样片 3.0s 起，B 可选放大 110%。圆心放在人脸中心约 (540,560)。起始半径要盖住整个竖屏，从圆心到最远角 (1080,1920) 约 1463px，取 1500px。用 canvas 偶奇填充的全屏矩形减圆做遮罩，圆外 #141418，圆边 4px 描边（白色或品牌色）。圈出和圈入都做，构成一次完整的 A→B 转场。字幕放胸口区 y 1080–1260，居中于 x 72–900，字号 72px，在圈出前出现、圈入后保留。",
+          "en": "Center on the face. Radius from 1500px to 0 and back. A 4px light stroke. Type only while the circle is wide."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/188.txt"
+    },
+    {
+      "id": "lp-scroll-snap",
+      "index": 124,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "scroll-snap",
+      "orig_num": 78,
+      "name": {
+        "zh": "整屏上推切换",
+        "en": "Snap push-up transition"
+      },
+      "meaning": {
+        "zh": "先轻轻上抬，再把下一帧从底部整屏推上来。两帧都是同一条样片。",
+        "en": "A small lift, then the next frame pushes up to fill the screen. Both frames are the same clip."
+      },
+      "prompt": {
+        "zh": "切到下一个话题：说完工具，我们来看数据",
+        "en": "Push up into the next topic."
+      },
+      "timing": {
+        "zh": "2.05 秒先上抬 34px，2.4 秒起用约 0.75 秒把整屏推上去。",
+        "en": "A 34px lift at 2.05s, then a full-frame push from 2.4s."
+      },
+      "specs": [
+        {
+          "zh": "A 取约 1.0 秒，B 取约 3.5 秒。样片不到规格里的 0:19，所以用 5 秒内的两个时间点。",
+          "en": "Frame A is about 1.0s and frame B is about 3.5s of the same clip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/078.txt"
+    },
+    {
+      "id": "lp-page-transition",
+      "index": 138,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "page-transition",
+      "orig_num": 92,
+      "name": {
+        "zh": "色幕擦除转场",
+        "en": "Color-panel wipe transition"
+      },
+      "meaning": {
+        "zh": "橙色幕从左盖过来时人物缩在幕上，幕完全盖住时换成另一帧。",
+        "en": "An orange panel wipes in from the left with the presenter shrunk on top, and the frame swaps while it covers."
+      },
+      "prompt": {
+        "zh": "接下来，说说第二个坑",
+        "en": "Wipe into the next point."
+      },
+      "timing": {
+        "zh": "2.3 秒到 3.35 秒：幕从左进入，盖住时硬切，再向右离开。",
+        "en": "From 2.3s to 3.35s the panel enters from the left, the frame swaps under it, then it exits right."
+      },
+      "specs": [
+        {
+          "zh": "人物缩到约一半留在幕上，脸不被色块盖住。A 约 1.0 秒，B 约 3.5 秒。",
+          "en": "The presenter shrinks to about half size on the panel. Frame A is about 1.0s, frame B about 3.5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/092.txt"
+    },
+    {
+      "id": "lp2-background-color-change",
+      "index": 146,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "background-color-change",
+      "orig_num": 148,
+      "name": {
+        "zh": "章节换色底",
+        "en": "Section color-shift background"
+      },
+      "meaning": {
+        "zh": "章节切换时，左右细边和底部色带换颜色，脸保持原色。",
+        "en": "Side strips and the bottom band change color between chapters. The face stays untouched."
+      },
+      "prompt": {
+        "zh": "三个章节：开场、方法、行动",
+        "en": "Three chapters: open, method, action."
+      },
+      "timing": {
+        "zh": "0.25、1.7、3.15 秒各换一章，0.75 秒渐变。",
+        "en": "Chapters change at 0.25s, 1.7s and 3.15s, over 0.75s."
+      },
+      "specs": [
+        {
+          "zh": "色带只在 x 0–72、x 1008–1080 和 y 1520 以下，不透明度约 0.32。",
+          "en": "Color only on x 0 to 72, x 1008 to 1080, and below y 1520, at about 0.32 alpha."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/148.txt"
+    },
+    {
+      "id": "lp2-view-transition",
+      "index": 159,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "view-transition",
+      "orig_num": 161,
+      "name": {
+        "zh": "共享元素放大转场",
+        "en": "Shared-element expand transition"
+      },
+      "meaning": {
+        "zh": "封面从一张小卡放大成详情图，人留在画面里，大图不铺到脸上。",
+        "en": "A cover grows from a small card into the detail frame. The host stays visible, and the card does not cover the face."
+      },
+      "prompt": {
+        "zh": "点开这条案例——封面直接变成详情",
+        "en": "Open the case. The cover becomes the detail."
+      },
+      "timing": {
+        "zh": "0.55 秒到 1.2 秒放大，3.3 秒缩回。大图用约 3.5 秒的帧。",
+        "en": "Grows from 0.55s to 1.2s and returns at 3.3s. The large frame uses the clip at about 3.5s."
+      },
+      "specs": [
+        {
+          "zh": "小卡从 y 1080 放大到 y 1000，宽不超过 560。大图不铺到脸上。规格里的 0:07 和 0:22 超出 5 秒样片。",
+          "en": "The card grows at y 1000 and stays 560 wide, below the face. The 0:07 and 0:22 marks are outside this 5s clip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/161.txt"
+    },
+    {
+      "id": "lp3-fluid-simulation",
+      "index": 178,
+      "group": "transition",
+      "kind": "overlay",
+      "orig_id": "fluid-simulation",
+      "orig_num": 252,
+      "name": {
+        "zh": "流体烟雾转场",
+        "en": "Fluid smoke wipe"
+      },
+      "meaning": {
+        "zh": "蓝色烟雾从下往上盖住画面，盖住时切到同一条样片的另一帧。",
+        "en": "Blue smoke rises over the frame, and the cut underneath uses another moment of the same clip."
+      },
+      "prompt": {
+        "zh": "接下来说最关键的一点",
+        "en": "The next point is the important one."
+      },
+      "timing": {
+        "zh": "1.05 秒烟雾盖上，2.25 秒散开。",
+        "en": "Smoke covers from 1.05s and clears from 2.25s."
+      },
+      "specs": [
+        {
+          "zh": "A 用约 1 秒，B 用约 3.5 秒。规格里的 0:08 和 0:21 超出样片。",
+          "en": "A is about 1s and B is about 3.5s. The 0:08 and 0:21 marks are outside this clip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/252.txt"
+    },
+    {
+      "id": "lp3-fluted-glass",
+      "index": 184,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "fluted-glass",
+      "orig_num": 258,
+      "name": {
+        "zh": "长虹玻璃转场",
+        "en": "Fluted-glass transition"
+      },
+      "meaning": {
+        "zh": "竖条玻璃从左扫到右，盖住时换成同一条样片的另一帧。",
+        "en": "Fluted glass sweeps left to right and the covered frame swaps to another moment of the same clip."
+      },
+      "prompt": {
+        "zh": "从这里进入下一部分",
+        "en": "This is the next part."
+      },
+      "timing": {
+        "zh": "0.65 秒扫上，2.2 秒扫开。",
+        "en": "The sweep covers from 0.65s and leaves from 2.2s."
+      },
+      "specs": [
+        {
+          "zh": "肋条宽 24px。A、B 取约 1 秒和 3.5 秒。",
+          "en": "Ribs are 24px. A and B are about 1s and 3.5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/258.txt"
+    },
+    {
+      "id": "lp3-halftone",
+      "index": 189,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "halftone",
+      "orig_num": 263,
+      "name": {
+        "zh": "半色调网点转场",
+        "en": "Halftone dot transition"
+      },
+      "meaning": {
+        "zh": "画面收成网点，在网点最密时换成另一帧，再回到正常画面。",
+        "en": "The picture turns into dots, swaps frames at the densest moment, then returns."
+      },
+      "prompt": {
+        "zh": "从人物切到另一刻",
+        "en": "From this moment to the next."
+      },
+      "timing": {
+        "zh": "0.4 秒网点长出，2.15 秒缩回。",
+        "en": "Dots grow from 0.4s and shrink from 2.15s."
+      },
+      "specs": [
+        {
+          "zh": "网点半径不超过 5px。A、B 用约 1 秒和 3.5 秒。",
+          "en": "Dot radius stays within 5px. A and B are about 1s and 3.5s."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/263.txt"
+    },
+    {
+      "id": "sc-bottom-push-stack-wipe",
+      "index": 224,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "bottom-push-stack-wipe",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "底边上推换章",
+        "en": "Bottom Push Stack Wipe"
+      },
+      "meaning": {
+        "zh": "下一章",
+        "en": "The bottom Push Stack Wipe move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "下一章",
+        "en": "Show Bottom Push Stack Wipe on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–2.45s（约 13 帧）B 段（取样片 3–5s）连整屏从底边向上推入，同速同向把 A 顶出画外；之后 B 停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-card-flip-reveal",
+      "index": 229,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "card-flip-reveal",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "整屏翻面转场",
+        "en": "Card Flip Reveal"
+      },
+      "meaning": {
+        "zh": "翻过去，才是答案",
+        "en": "The card Flip Reveal move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "翻过去，才是答案",
+        "en": "Show Card Flip Reveal on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–2.6s 画面沿竖轴翻 180°，翻到侧棱最薄处掠过一道随角度移动的受光；背面是 B 段（取样片 3–5s）；之后 B 停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-circle-match-iris",
+      "index": 234,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "circle-match-iris",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "圆心匹配光圈切",
+        "en": "Circle Match Iris"
+      },
+      "meaning": {
+        "zh": "圈出重点，直接带你进去",
+        "en": "The circle Match Iris move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "圈出重点，直接带你进去",
+        "en": "Show Circle Match Iris on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）胸口区出现一个圆环进度徽章，1.4–2.0s 蓄力收缩；2.0–2.9s 光圈从徽章圆心炸开；圈内是 B 段（取样片 3–5s），同位置有一个同样大小的圆环徽章接在同一个圆上；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-fracture",
+      "index": 246,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "fracture",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "碎片聚合与炸开",
+        "en": "Fracture"
+      },
+      "meaning": {
+        "zh": "先拆开，再拼回来，这才是剪辑的乐趣",
+        "en": "The fracture move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "先拆开，再拼回来，这才是剪辑的乐趣",
+        "en": "Show Fracture on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）在 1.6s 起 5×5 瓦片从中心向外逐圈炸飞，到 2.4s 全部出画；B 段（取样片 3–5s）在 2.2–3.4s 由 25 块碎片从 3D 散态按中心波纹逐圈飞回原位拼成整面，之后静止到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-line-carry-transition",
+      "index": 263,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "line-carry-transition",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "线条接力横移转场",
+        "en": "Line Carry Transition"
+      },
+      "meaning": {
+        "zh": "先到这里，再往下走",
+        "en": "The line Carry Transition move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "先到这里，再往下走",
+        "en": "Show Line Carry Transition on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）胸口区一条进度条在 1.2–2.0s 走满；2.0–2.3s 末端延伸成长线冲出右缘；2.3–3.3s 画面跟线整体向左横移，线在移动中拐直角围出 B 段的画框；3.3–3.8s 框落定，B 段（取样片 3–5s）显示在框里；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-page-turn-transitions",
+      "index": 275,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "page-turn-transitions",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "对开门裂幕转场",
+        "en": "Page Turn Transitions (Barn Door Split)"
+      },
+      "meaning": {
+        "zh": "翻篇，进入下一段",
+        "en": "The page Turn Transitions (Barn Door Split) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "翻篇，进入下一段",
+        "en": "Show Page Turn Transitions (Barn Door Split) on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–2.8s 画面从中缝裂成上下两半（竖屏用水平中缝）向两侧滑出，新页迎上；2.8–3.2s B 段（取样片 3–5s）落定；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-print-texture-transitions",
+      "index": 281,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "print-texture-transitions",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "墨渗揭示转场",
+        "en": "Print Texture Transitions (Ink Bleed)"
+      },
+      "meaning": {
+        "zh": "墨染开来，换一页",
+        "en": "The print Texture Transitions (Ink Bleed) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "墨染开来，换一页",
+        "en": "Show Print Texture Transitions (Ink Bleed) on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–3.0s 从一点出发，B 段（取样片 3–5s）以须状渗边洇开吃掉 A；3.0–3.5s 静止收尾；停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-shot-transitions",
+      "index": 296,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "shot-transitions",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "镜头交棒三式（推进流白／甩镜／穿窗）",
+        "en": "Shot Transitions"
+      },
+      "meaning": {
+        "zh": "快进到下一幕",
+        "en": "The shot Transitions move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "快进到下一幕",
+        "en": "Show Shot Transitions on the podcast frame."
+      },
+      "timing": {
+        "zh": "主推 B 式甩镜：A 段（取样片 0–2s）停到 1.8s；1.8–2.2s 机位横甩，中段运动模糊糊到不可辨并借糊帧换景；2.2–2.6s 急刹，B 段（取样片 3–5s）长尾滑入；A 式推进流白：1.8–2.2s 推近并叠白闪；C 式穿窗见 adapt。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-tear-streak-transitions",
+      "index": 302,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "tear-streak-transitions",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "条带撕裂转场",
+        "en": "Tear Streak Transitions"
+      },
+      "meaning": {
+        "zh": "错位一下，切过去",
+        "en": "The tear Streak Transitions move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "错位一下，切过去",
+        "en": "Show Tear Streak Transitions on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–2.7s（16–24 帧）画面被切成 16 条横条高速错位抖动，在中段硬切到 B 段（取样片 3–5s）；2.7–3.1s 条带归位；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-text-as-mask",
+      "index": 304,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "text-as-mask",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "文字视频遮罩冲入",
+        "en": "Text As Mask"
+      },
+      "meaning": {
+        "zh": "进入正题",
+        "en": "The text As Mask move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "进入正题",
+        "en": "Show Text As Mask on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）正常播放；2.0–2.5s 冷白舞台从底边擦起并出现镂空大字，字内透出 B 段画面；2.5–3.6s 字内画面缓慢平移；3.6–3.8s 吸气收缩 0.965；3.8–4.4s 字形指数放大至溢出，B 段（取样片 3–5s 的画面）接管全屏；4.4–5s",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-theme-switch-moves",
+      "index": 306,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "theme-switch-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "主题切换（斜向扫场就地换肤）",
+        "en": "Theme Switch Moves"
+      },
+      "meaning": {
+        "zh": "同一个画面，换一种心情",
+        "en": "The theme Switch Moves move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "同一个画面，换一种心情",
+        "en": "Show Theme Switch Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）原画；2.0–3.0s 15° 斜向边界带亮线由右向左扫过，边界经过处就地换肤；B 段（取样片 3–5s）整体变为换肤后的版本，停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-transition-hidden-cut",
+      "index": 310,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "transition-hidden-cut",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "藏切点转场三式（遮挡隐形切／对撞开屏／暖色漏光）",
+        "en": "Transition Hidden Cut"
+      },
+      "meaning": {
+        "zh": "下一秒，已经是另一个画面",
+        "en": "The transition Hidden Cut move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "下一秒，已经是另一个画面",
+        "en": "Show Transition Hidden Cut on the podcast frame."
+      },
+      "timing": {
+        "zh": "C 式漏光：A 段（取样片 0–2s）停到 1.9s；2.0–3.0s 暖色漏光沿对角线斜扫，光峰帧（2.5s 前后）吞掉七成以上画面时硬切到 B 段（取样片 3–5s），光退散时 B 已就位；A 式遮挡与 B 式对撞见 adapt。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-transition-travel",
+      "index": 311,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "transition-travel",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "字腔穿越转场",
+        "en": "Transition Travel"
+      },
+      "meaning": {
+        "zh": "穿过去，就是新的一段",
+        "en": "The transition Travel move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "穿过去，就是新的一段",
+        "en": "Show Transition Travel on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 1.4s；1.4–2.0s 在画面上浮现超大章节字；2.0–3.2s 镜头钻进字形笔画，字腔里已经是 B 段（取样片 3–5s）；3.2–3.6s 字形溢出、B 接管全屏；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-wipe-transitions",
+      "index": 324,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "wipe-transitions",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "百叶窗切条擦除转场",
+        "en": "Wipe Transitions (Blinds Slice)"
+      },
+      "meaning": {
+        "zh": "换一页，往下看",
+        "en": "The wipe Transitions (Blinds Slice) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "换一页，往下看",
+        "en": "Show Wipe Transitions (Blinds Slice) on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 段（取样片 0–2s）停到 2.0s；2.0–2.9s 12 根叶片错峰翻面成波，波扫过后整页由 A 换成 B（取样片 3–5s）；2.9–3.4s 叶片摘除；之后停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-037",
+      "index": 331,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "037",
+      "orig_num": 37,
+      "scene": "竖屏",
+      "name": {
+        "zh": "十种材质，一个构图（连续转场）",
+        "en": "Ten materials, one composition"
+      },
+      "meaning": {
+        "zh": "十种材质，一个构图（连续转场），叠在这条竖屏口播上。",
+        "en": "The ten materials, one composition treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样口播，B 段套用风格滤镜，角标「02·沙画」）",
+        "en": "Show Ten materials, one composition on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样片；2.0–3.0s 以不同方式扫过画面切到风格版；3–5s 保持风格版口播。角标淡入。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-038",
+      "index": 332,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "038",
+      "orig_num": 38,
+      "scene": "竖屏",
+      "name": {
+        "zh": "八种材质，一次跳跃（连续转场）",
+        "en": "Eight materials, one leap"
+      },
+      "meaning": {
+        "zh": "八种材质，一次跳跃（连续转场），叠在这条竖屏口播上。",
+        "en": "The eight materials, one leap treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样口播，B 段是另一种材质风格，结尾标语「就是现在！」）",
+        "en": "Show Eight materials, one leap on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样片；2.0–3.0s 以逐格散开的方式变成风格版；3–5s 风格版，4.2s 起结尾双行标语淡入。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-045",
+      "index": 336,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "045",
+      "orig_num": 45,
+      "scene": "竖屏",
+      "name": {
+        "zh": "黑白漫画网点页",
+        "en": "Black-and-white halftone manga page"
+      },
+      "meaning": {
+        "zh": "黑白漫画网点页，叠在这条竖屏口播上。",
+        "en": "The black-and-white halftone manga page treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变漫画；速度线与拟声词「！！」）",
+        "en": "Show Black-and-white halftone manga page on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–3.0s 以一道斜向白闪带把画面切到黑白网点版；3–4s 中心速度线炸开；4–5s 红色横幅（唯一第三色）滑入。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-046",
+      "index": 337,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "046",
+      "orig_num": 46,
+      "scene": "竖屏",
+      "name": {
+        "zh": "水彩速写上色（转场）",
+        "en": "Watercolor sketch"
+      },
+      "meaning": {
+        "zh": "水彩速写上色（转场），叠在这条竖屏口播上。",
+        "en": "The watercolor sketch treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变水彩速写，结尾落款「写生」）",
+        "en": "Show Watercolor sketch on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–3.0s 墨线先画出人物轮廓再被水彩色块洇开；3–5s 水彩版继续口播。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-062",
+      "index": 341,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "062",
+      "orig_num": 62,
+      "scene": "竖屏",
+      "name": {
+        "zh": "三色套印海报",
+        "en": "3-color risograph poster"
+      },
+      "meaning": {
+        "zh": "三色套印海报，叠在这条竖屏口播上。",
+        "en": "The 3-color risograph poster treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变三色套印，标题错位印刷）",
+        "en": "Show 3-color risograph poster on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–3.0s 三个色版依次错位叠印出现（橙→蓝→黄）；3–5s 套印版口播，保留 1–2px 错位。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-066",
+      "index": 342,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "066",
+      "orig_num": 66,
+      "scene": "竖屏",
+      "name": {
+        "zh": "冰霜融化转场",
+        "en": "Melting frosted glass revealing warm light"
+      },
+      "meaning": {
+        "zh": "冰霜融化转场，叠在这条竖屏口播上。",
+        "en": "The melting frosted glass revealing warm light treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段先被冰霜盖住，融开后露出温暖的口播画面）",
+        "en": "Show Melting frosted glass revealing warm light on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 冰晶从画面四边向中心生长（A 段被盖住）；1–2s 画面几乎全白蓝；2.0–3.0s 冰霜融化露出 B；3–5s B 清晰。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-076",
+      "index": 344,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "076",
+      "orig_num": 76,
+      "scene": "竖屏",
+      "name": {
+        "zh": "铅笔速写滑开露出真菜（转场）",
+        "en": "Pencil sketch slides away to reveal the real dish"
+      },
+      "meaning": {
+        "zh": "铅笔速写滑开露出真菜（转场），叠在这条竖屏口播上。",
+        "en": "The pencil sketch slides away to reveal the real dish treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段是铅笔线稿，B 段是真实口播）",
+        "en": "Show Pencil sketch slides away to reveal the real dish on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 铅笔线稿逐笔画出（对样片边缘检测）；2.0–3.0s 线稿向右滑走，露出真实口播画面；3–5s 真实画面。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-089",
+      "index": 345,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "089",
+      "orig_num": 89,
+      "scene": "竖屏",
+      "name": {
+        "zh": "印象派笔触画（转场）",
+        "en": "Living brushstroke impressionist painting"
+      },
+      "meaning": {
+        "zh": "印象派笔触画（转场），叠在这条竖屏口播上。",
+        "en": "The living brushstroke impressionist painting treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变成印象派笔触，笔触每秒 12 次重画）",
+        "en": "Show Living brushstroke impressionist painting on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–3.0s 画面被短笔触逐块覆盖；3–5s 笔触版持续轻颤。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-092",
+      "index": 346,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "092",
+      "orig_num": 92,
+      "scene": "竖屏",
+      "name": {
+        "zh": "氰版蓝晒版画（转场）",
+        "en": "Cyanotype print with brushed edges"
+      },
+      "meaning": {
+        "zh": "氰版蓝晒版画（转场），叠在这条竖屏口播上。",
+        "en": "The cyanotype print with brushed edges treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变成普鲁士蓝单色并带刷边相纸边框）",
+        "en": "Show Cyanotype print with brushed edges on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–3.0s 画面变为蓝色单色并出现不规则刷边；3–5s 蓝晒版口播。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-100",
+      "index": 347,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "100",
+      "orig_num": 100,
+      "scene": "竖屏",
+      "name": {
+        "zh": "激光点云扫描（转场）",
+        "en": "LiDAR scan point cloud"
+      },
+      "meaning": {
+        "zh": "激光点云扫描（转场），叠在这条竖屏口播上。",
+        "en": "The liDAR scan point cloud treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段原样，B 段变成点云，一道斜线扫过）",
+        "en": "Show LiDAR scan point cloud on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–2s 原样；2.0–2.5s 一道斜向扫描线从右到左扫过，线后画面变点云；2.5–3s 点向镜头拉出放射条纹；3–5s 点云版口播。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-112",
+      "index": 352,
+      "group": "transition",
+      "kind": "footage",
+      "orig_id": "112",
+      "orig_num": 112,
+      "scene": "竖屏",
+      "name": {
+        "zh": "故障漆画",
+        "en": "Glitch lacquer"
+      },
+      "meaning": {
+        "zh": "故障漆画，叠在这条竖屏口播上。",
+        "en": "The glitch lacquer treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（A 段黑屏噪点，B 段通过 RGB 分离故障切入口播）",
+        "en": "Show Glitch lacquer on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 黑屏上一条噪点带扫过，标题 RGB 三色分离从 ±30px 收到 ±5px；0.4–2s 漆面光泽斜扫；2.0–3.0s 画面故障撕裂切到口播；3–5s 口播带轻微 RGB 分离。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    }
+  ]
+}
