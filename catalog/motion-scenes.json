@@ -21,52 +21,14 @@
     {
       "id": "gaming",
       "label": { "zh": "游戏模板", "en": "Gaming templates" },
-      "skills": ["motion-prompt", "rhythm-rough-cut", "title-package", "space-tunnel", "neon-video-hud"],
-      "effects": [
-        "trans-glitch",
-        "trans-whip",
-        "sticker-arrow",
-        "move-ramp",
-        "data-gauge-chart",
-        "motion-glitch",
-        "motion-impact-shake",
-        "motion-motion-trail",
-        "motion-zoom-through",
-        "motion2-pixelate",
-        "motion2-shatter",
-        "cam-speed-ramp",
-        "cam-freeze-frame",
-        "cam2-pov-shot",
-        "cam2-montage",
-        "lp3-holographic-card",
-        "lp3-crt-effect",
-        "ui-toast"
-      ]
+      "skills": ["neon-video-hud"],
+      "effects": []
     },
     {
       "id": "podcast",
       "label": { "zh": "播客", "en": "Podcast" },
       "skills": ["motion-prompt", "ktv-captions", "title-package", "rhythm-rough-cut"],
-      "effects": [
-        "caption-popin",
-        "caption-karaoke",
-        "caption-bilingual",
-        "caption-typeon",
-        "title-hook",
-        "title-lower",
-        "trans-jump",
-        "trans-dissolve",
-        "frame-split",
-        "beat-bars",
-        "motion2-split-screen",
-        "cam2-morph-cut",
-        "lp-sticky-header",
-        "lp-scroll-progress-bar",
-        "lp2-background-color-change",
-        "lp2-scrollspy",
-        "lp3-shrinking-header",
-        "ui-breadcrumbs"
-      ]
+      "effects": []
     },
     {
       "id": "rough-cut",
