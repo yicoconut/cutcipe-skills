@@ -1,0 +1,44 @@
+{
+  "template": "phonecall",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "title": "联系人名称",
+  "status": "邀请您视频中。。。",
+  "avatar": {
+    "top": 416,
+    "right": 24,
+    "width": 172,
+    "height": 174,
+    "radius": 20
+  },
+  "label": {
+    "width": 402,
+    "height": 116,
+    "gap": 32,
+    "top_offset": 13
+  },
+  "accent": "#FFD34F",
+  "text": "#FAFCFF",
+  "surface": "#111820",
+  "font_path": "/System/Library/Fonts/PingFang.ttc",
+  "font_index": 8,
+  "entry_seconds": 0.3,
+  "entry_distance_px": 48,
+  "rim": {
+    "width_px": 30,
+    "feather_px": 22,
+    "lift_px": 12,
+    "draw_seconds": 1.0,
+    "bloom_seconds": 0.35,
+    "fillet_radius_px": 28,
+    "dash_px": 68,
+    "gap_px": 48,
+    "dash_speed_px_s": 104
+  },
+  "broll": {
+    "fit": "width",
+    "preserve_source_color": true
+  }
+}
