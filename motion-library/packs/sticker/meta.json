@@ -1,0 +1,1133 @@
+{
+  "items": [
+    {
+      "id": "sticker-arrow",
+      "index": 20,
+      "kind": "overlay",
+      "name": {
+        "zh": "箭头指示",
+        "en": "Arrow pointer"
+      },
+      "meaning": {
+        "zh": "一支粗箭头从安全区下方向上指到胸口，旁边贴着短标签，箭头停在下巴下面。",
+        "en": "A thick arrow points up from the lower safe zone toward the chest, with a short label. The tip stops below the chin."
+      },
+      "prompt": {
+        "zh": "加一个箭头贴纸。箭头不要伸进脸部，标签用样片里的短句，轻轻上下浮动。",
+        "en": "Add an arrow sticker. Keep the tip off the face, use the short label from the sample script, and let it bob slightly."
+      },
+      "timing": {
+        "zh": "0.3 秒弹入，全程浮动，4.7 秒淡出。",
+        "en": "Pop in at 0.3s, bob for the rest, and fade out by 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "浮动幅度 10px，周期约 0.8 秒",
+          "en": "Bob is 10px over about 0.8s"
+        },
+        {
+          "zh": "箭头尖端不高于 y 1188",
+          "en": "The tip stays at or below y 1188"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "motion-pop-in",
+      "index": 49,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "pop-in",
+      "orig_num": 1,
+      "name": {
+        "zh": "弹跳入场",
+        "en": "Pop-in"
+      },
+      "meaning": {
+        "zh": "入场方式通用，贴纸/角标都能用。",
+        "en": "A sticker springs in, then a badge pops."
+      },
+      "prompt": {
+        "zh": "贴纸「AI自动剪」+ 角标「NEW」",
+        "en": "Pop in an AI CUT sticker with a NEW badge, on the chest and off the face."
+      },
+      "timing": {
+        "zh": "说到「AI 自动帮你剪」时贴纸从 0 弹到 1（约 0.4s，弹簧 1−e^(−6.5t)·cos(15t)，最大约 1.26 倍，同时从 −20° 回正）；0.35s 后角标再弹一次；停留到句末，退场 0.26s（先微胀再缩到 0）。",
+        "en": "Spring in over about 0.4s, badge 0.35s later, then shrink out."
+      },
+      "specs": [
+        {
+          "zh": "原卡是 539×208 横版，图标 116px 居中。竖屏改成直径约 200–240px 的圆角方贴纸，放胸口区：左下 x 72–320、y 1040–1300，或右下 x 640–880、y 1040–1300（右边界 ≤900，避开右侧 180px 平台按钮）。角标在贴纸右上角外凸约 40px。不要放 y 300–900 的脸部；顶部 y 288–330 空间太窄也不放。地面投影可以省略。",
+          "en": "Rounded sticker about 220px, badge on the top-right."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/001.txt"
+    },
+    {
+      "id": "motion-squash-and-stretch",
+      "index": 59,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "squash-and-stretch",
+      "orig_num": 11,
+      "name": {
+        "zh": "挤压拉伸",
+        "en": "Squash & Stretch"
+      },
+      "meaning": {
+        "zh": "动画十二原则之一，适合贴纸增添活力。",
+        "en": "A ball squashes on the landing and stretches in the air."
+      },
+      "prompt": {
+        "zh": "弹跳小球贴纸 +「节奏感拉满！」",
+        "en": "Bounce a sticker with squash and stretch."
+      },
+      "timing": {
+        "zh": "每 1.175s 弹一次；接地的前后 10% 时间竖向在 0.52（着地）到 1.28（离地）之间变化，空中按速度拉伸；横向始终 = 1/竖向（体积不变），以底部为锚点；每次落地左右飞出两道黄色短线。",
+        "en": "A bounce every 1.175s. Width is the inverse of height."
+      },
+      "specs": [
+        {
+          "zh": "原卡是一个带眼睛的圆形角色在底部弹跳并左右漂移 ±150px。竖屏做成弹跳贴纸（直径约 140px），落在胸口下方的“地面”上：地面线 y≈1400，贴纸区 x 200–780，左右漂移缩小到 ±100px。不要让贴纸跳到脸部（y 300–900）。",
+          "en": "Ground line near y 1400. Drift about 100px. Off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/011.txt"
+    },
+    {
+      "id": "motion-shape-morph",
+      "index": 60,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "shape-morph",
+      "orig_num": 12,
+      "name": {
+        "zh": "形状变形",
+        "en": "Shape Morph"
+      },
+      "meaning": {
+        "zh": "纯矢量变形，无外部素材。",
+        "en": "A play icon morphs into a star, then a heart."
+      },
+      "prompt": {
+        "zh": "▶ 播放 → ★ 爆款 → ♥ 点赞",
+        "en": "Morph a play icon into a star, then a heart."
+      },
+      "timing": {
+        "zh": "每个形状停留约 0.55s，在每段最后 0.58s 变形到下一个（backOut s=1.6 略过冲），颜色同步渐变，变形中整体膨胀最多 7%。口播里可对齐「从普通视频，变成爆款」。",
+        "en": "Hold, then morph with a small overshoot. The shape swells up to 7%."
+      },
+      "specs": [
+        {
+          "zh": "竖屏放胸口下方居中，形状直径约 260–320px，中心约 (486, 1220)。底部 4 个指示圆点可省略。形状建议换成和口播相关的图标：播放键、星星、爱心，全部自绘矢量路径。",
+          "en": "About 260px across, centered near (486, 1220). Vector only."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/012.txt"
+    },
+    {
+      "id": "motion-liquid-motion",
+      "index": 61,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "liquid-motion",
+      "orig_num": 13,
+      "name": {
+        "zh": "液态融合",
+        "en": "Liquid Motion"
+      },
+      "meaning": {
+        "zh": "纯图形动效，可透明叠加；goo 效果在浏览器 canvas 中用模糊 + 透明度阈值实现。",
+        "en": "Droplets stretch, split, and merge."
+      },
+      "prompt": {
+        "zh": "液滴汇聚成「AI」图标",
+        "en": "Merge droplets with a blur and an alpha threshold."
+      },
+      "timing": {
+        "zh": "主液滴 0.35–1.45s 向右移动 300px（cubic-bezier(.7,0,.2,1)）并上浮 34px，2.7–3.8s 同样方式返回；后面 7 个小液滴各延迟 0.065s 跟随，移动中被拉成串、停下时融合成一团；周围 3 个小液滴不断进出。",
+        "en": "The lead drop travels, followers lag by 0.065s, then they fuse."
+      },
+      "specs": [
+        {
+          "zh": "原卡用 goo 处理做融合：先把所有圆画到离屏 canvas，再模糊 9px，然后对 alpha 做阈值（alpha < 112 置 0、> 144 置 255、中间线性过渡），最后用 source-atop 上色（薄荷→蓝→紫渐变）。引擎在浏览器 canvas 里渲染，直接按同样步骤实现：离屏 canvas 绘制 → ctx.filter = \"blur(9px)\" → getImageData 遍历 alpha 做阈值 → source-atop 填渐变；也可在 canvas 上用 SVG goo 滤镜（feGaussianBlur + feColorMatrix 阈值）。竖屏做成液态贴纸，放胸口区 x 120–860、y 1080–1380；移动距离按比例缩到约 400px。建议作为装饰贴纸，不承担文字信息。",
+          "en": "Offscreen blur 9px, alpha under 112 cleared and over 144 solid. On the chest."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/013.txt"
+    },
+    {
+      "id": "motion-motion-trail",
+      "index": 62,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "motion-trail",
+      "orig_num": 14,
+      "name": {
+        "zh": "运动拖尾",
+        "en": "Motion Trail"
+      },
+      "meaning": {
+        "zh": "纯图形残影效果。",
+        "en": "A ball crosses the chest and leaves ghosts."
+      },
+      "prompt": {
+        "zh": "拖尾小球沿着「素材 → 成片」路线飞过",
+        "en": "Fly a ball across the chest with a trail."
+      },
+      "timing": {
+        "zh": "小球沿 8 字轨迹 4.7s 一圈；身后 15 个残影，每个间隔约 0.079s，越旧越小（半径 22→6）越透明。口播中配合「嗖一下就剪好了」做一次快速飞过（0.6–0.8s）。",
+        "en": "The trail is a chain of fading copies."
+      },
+      "specs": [
+        {
+          "zh": "原卡横版 8 字宽 392px。竖屏改为从左下到右上或横向飞过胸口区的一次轨迹，区域 x 96–876、y 1040–1440，小球直径约 60px，拖尾长度约 300px。不要穿过脸部。",
+          "en": "Path stays in x 96-876, y 1040-1440. Off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/014.txt"
+    },
+    {
+      "id": "motion2-follow-through",
+      "index": 73,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "follow-through",
+      "orig_num": 122,
+      "name": {
+        "zh": "跟随摆动（次级动作）",
+        "en": "Follow-through (Secondary Motion)"
+      },
+      "meaning": {
+        "zh": "跟随动作属于叠加贴纸的动画原理，无声也能看出来。",
+        "en": "A sticker stops, and the flag and tail keep swinging."
+      },
+      "prompt": {
+        "zh": "全自动！",
+        "en": "Slide in Auto! and let the flag follow through."
+      },
+      "timing": {
+        "zh": "主贴纸在一句话开头『刷』地滑入（0.3–0.5s）并急停，停住后附属的小尾巴/小旗继续摆 0.4–0.6s 再收住；停稳后保持到这句说完，句末 0.25s 淡出。",
+        "en": "Slide 0.45s, then the tail settles."
+      },
+      "specs": [
+        {
+          "zh": "做一个『全自动！』标签贴纸（约 360×140px），上方插一面小旗（旗杆约 90px），下方或侧边挂一串 5–7 节的小尾巴。放在左下安全区：贴纸中心约 (300, 1220)，从左侧 x<72 滑入，急停在 x≈300。旗子和尾巴用弹簧跟着主体加速度摆（原版旗子固有频率 11rad/s，尾巴更慢，每节延迟约 0.037s），预计算成表后按帧取值。位置在人脸（y 300–900）下方，不挡嘴。原版的地面线和速度线可以省掉。",
+          "en": "Flag and a six-part tail. No ground line."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/122.txt"
+    },
+    {
+      "id": "motion2-wiggle",
+      "index": 75,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "wiggle",
+      "orig_num": 124,
+      "name": {
+        "zh": "不规则抖动（铃铛抖动）",
+        "en": "Wiggle (Random Jitter)"
+      },
+      "meaning": {
+        "zh": "不规则抖动（铃铛抖动）",
+        "en": "A bell jitters through the follow line."
+      },
+      "prompt": {
+        "zh": "🔔 关注不迷路",
+        "en": "Jitter a bell beside Follow along."
+      },
+      "timing": {
+        "zh": "在结尾引导句『记得关注』说出时出现，持续不规则抖动 1.2–1.8s，到 5s 片尾前淡出。不需要卡某个字，整句期间一直抖。",
+        "en": "About 1.6s of layered sine wobble, then fade."
+      },
+      "specs": [
+        {
+          "zh": "自绘一个黄色铃铛贴纸（约 180×200px，带珊瑚色铃舌），放在左下安全区 (260, 1180)，旁边配小字『关注不迷路』。抖动 = 4 个不同频率的正弦叠加（原版约 4.9/6.6/9.1/12.6Hz），最大角度约 13.5°，位置再叠 ±4px 左右、±2px 上下；铃舌反向摆。两侧的白色振动弧保留。频率取整数周期，保证循环无缝。不放在脸上。",
+          "en": "Integer-cycle frequencies so the loop meets."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/124.txt"
+    },
+    {
+      "id": "motion2-motion-path",
+      "index": 77,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "motion-path",
+      "orig_num": 126,
+      "name": {
+        "zh": "路径动画（沿路径飞行）",
+        "en": "Motion Path"
+      },
+      "meaning": {
+        "zh": "路径动画（沿路径飞行）",
+        "en": "A paper plane follows a dashed path with one loop."
+      },
+      "prompt": {
+        "zh": "原片 ➜ 成片",
+        "en": "Fly a plane from Raw to Cut."
+      },
+      "timing": {
+        "zh": "说到『丢进去，它自己剪』这类过程句时，小飞机从左下沿虚线路径飞到右下，中途绕一个圈，全程约 1.5–2s；飞到终点时终点标签『成片』弹一下。",
+        "en": "The flight takes about 1.8s. Cut pops at the end."
+      },
+      "specs": [
+        {
+          "zh": "自绘白色纸飞机（约 90px）沿一条预先画好的虚线路径（宽 8px，点划 3/20）飞，身后留 20 段左右由粗到细、由实到淡的薄荷色拖尾，机头始终朝向路径切线方向。路径放在胸前到腹部之间的横带 y 1050–1420，x 80–880，中间在 (480, 1150) 附近绕一个小圈，不穿过人脸（y 300–900），也不进底部 440px。起点标『原片』，终点标『成片』。原版横版路径横跨整张 539px 卡片，竖屏改成在下半部横向走。",
+          "en": "Path stays on the chest. Mint trail, no face crossing."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/126.txt"
+    },
+    {
+      "id": "motion2-ping-pong-loop",
+      "index": 78,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "ping-pong-loop",
+      "orig_num": 127,
+      "name": {
+        "zh": "往返循环（正放倒放）",
+        "en": "Ping-pong Loop"
+      },
+      "meaning": {
+        "zh": "去掉原版的播放条 UI 后，往返运动本身可以当贴纸循环展示。",
+        "en": "A tile hops across three arches and comes back."
+      },
+      "prompt": {
+        "zh": "剪辑 ⇄ 修改",
+        "en": "Ping-pong between Edit and Revise."
+      },
+      "timing": {
+        "zh": "在讲『反复修改』时出现，一个来回约 1.6–2s（去 0.8–1s、回 0.8–1s），循环 2 次后淡出。",
+        "en": "One round trip is 1.8s. Two trips, then fade."
+      },
+      "specs": [
+        {
+          "zh": "一个薄荷色圆角方块贴纸（约 90px）沿三个小拱（拱高约 90px）从左端跳到右端再原路倒回，同时自转一圈；保留 4 个残影（间隔 0.045s，透明度 0.1–0.4）。轨迹放在 y 1150–1350、x 160–820，两端立小柱子标转折点。原版底部的『▶ 再生 / ◀ 逆再生』播放条和进度条是演示用的播放器 UI，竖屏口播里删掉，改成两端的文字标签『剪辑』『修改』。",
+          "en": "No playbar. End posts carry the labels."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/127.txt"
+    },
+    {
+      "id": "motion2-repeater",
+      "index": 85,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "repeater",
+      "orig_num": 134,
+      "name": {
+        "zh": "重复器（环形复制阵列）",
+        "en": "Repeater (Radial Duplicates)"
+      },
+      "meaning": {
+        "zh": "重复器（环形复制阵列）",
+        "en": "One bar copies itself into a ring of twelve."
+      },
+      "prompt": {
+        "zh": "×12 批量出片",
+        "en": "Build a ring of 12 bars, then pull them back."
+      },
+      "timing": {
+        "zh": "说到『批量』『一次出好几条』时，从一个形状开始逐个复制，0.8–1.2s 内长到 12 个围成一圈，整体缓慢旋转；句末 0.6s 收回成 1 个。",
+        "en": "Copies arrive over about 1.1s and retract in 0.6s."
+      },
+      "specs": [
+        {
+          "zh": "一个圆角长条（约 36×90px）复制最多 12 份，沿半径约 110px 的圆排列，每份朝外；新复制的一份从上一格滑到自己的位置（30°）。整圈每 4–5s 转一圈，每份大小 1±0.22 脉动，相位依次错开 0.55rad，形成绕圈的波。颜色蓝、珊瑚、黄、薄荷绿轮换，原件加白描边。放在左下安全区，中心约 (300, 1200)，旁边标『×12 批量出片』。整体直径约 400px，不碰人脸和右边 180px。",
+          "en": "Center on the lower left. Label stays inside x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/134.txt"
+    },
+    {
+      "id": "motion2-line-boil",
+      "index": 87,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "line-boil",
+      "orig_num": 136,
+      "name": {
+        "zh": "手绘线条抖动（线条沸腾）",
+        "en": "Line Boil"
+      },
+      "meaning": {
+        "zh": "手绘线条抖动（线条沸腾）",
+        "en": "A hand-drawn arrow and circle keep shivering."
+      },
+      "prompt": {
+        "zh": "手绘风标注",
+        "en": "Draw a boiled arrow and circle on the chest."
+      },
+      "timing": {
+        "zh": "手绘箭头/圈注在说到某个要点时画出（0.3s 描边），之后一直保持线条抖动直到这句结束，约 1.5–2.5s。",
+        "en": "Stroke on in 0.3s, then boil for about 2.1s."
+      },
+      "specs": [
+        {
+          "zh": "把原版的星星、云朵线稿换成手绘风的箭头、圈圈或下划线，用来圈出口播关键词或指向人物。线条先按每 8–16px 拆成点，再过相邻中点画二次曲线；每约 0.1s（原版 4.7s 47 次）所有点加固定随机偏移（±3.5px，竖屏放大到 ±5–6px），图形本身不动。线宽 8–10px，圆头。标注放在胸前 y 1000–1400，或人脸两侧的空白（人脸左右 x<300 或 x>780 的区域很窄，优先放下方）。随机数用帧号哈希，保证可复现。",
+          "en": "Point jitter is hashed from the frame. The shape stays put."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/136.txt"
+    },
+    {
+      "id": "lp-cursor-follower",
+      "index": 129,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "cursor-follower",
+      "orig_num": 83,
+      "name": {
+        "zh": "跟手光圈指示",
+        "en": "Pointer with trailing ring"
+      },
+      "meaning": {
+        "zh": "手指贴纸在要点之间移动，橙色光圈慢半拍跟着。",
+        "en": "A finger sticker moves between points. An orange ring follows a beat behind."
+      },
+      "prompt": {
+        "zh": "看这里——数据在这一栏，再往右看转化率",
+        "en": "Look here, then further right."
+      },
+      "timing": {
+        "zh": "每次移动约 0.5 秒以上，光圈每帧追 12%，说完淡出。",
+        "en": "Each move eases. The ring closes 12% of the gap every frame, then fades."
+      },
+      "specs": [
+        {
+          "zh": "手指约 56px，光圈 64px。路径在 y 1160–1360、x 180–760，不盖脸。",
+          "en": "A finger near 56px and a 64px ring. The path stays at y 1160 to 1360, off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/083.txt"
+    },
+    {
+      "id": "lp-magnetic-button",
+      "index": 130,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "magnetic-button",
+      "orig_num": 84,
+      "name": {
+        "zh": "吸附弹回按钮",
+        "en": "Magnetic snap-back button"
+      },
+      "meaning": {
+        "zh": "手指靠近时按钮被吸过去，离开后按弹性公式弹回。",
+        "en": "The button leans toward the finger, then springs back when the finger leaves."
+      },
+      "prompt": {
+        "zh": "点一下关注——按钮自己都想被你点",
+        "en": "Tap follow. The button leans in."
+      },
+      "timing": {
+        "zh": "手指进入 110px 后按钮每帧偏移 18%，上限是距离的 35%。离开后约 1.1 秒弹回。",
+        "en": "Inside 110px the button eases 18% per frame, capped at 35% of the offset, then springs back over about 1.1s."
+      },
+      "specs": [
+        {
+          "zh": "按钮 360×96，x 72、y 1280。手指贴纸从左侧进入再向右离开。",
+          "en": "A 360 by 96 button at y 1280. The finger enters from the left and leaves to the right."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/084.txt"
+    },
+    {
+      "id": "lp-ripple-effect",
+      "index": 131,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "ripple-effect",
+      "orig_num": 85,
+      "name": {
+        "zh": "点击涟漪提示",
+        "en": "Tap ripple indicator"
+      },
+      "meaning": {
+        "zh": "点在「关注」上，按钮里溅开一圈白涟漪。",
+        "en": "A white ripple spreads inside the follow button on the tap."
+      },
+      "prompt": {
+        "zh": "来，点一下关注，下期更精彩",
+        "en": "Tap follow for the next one."
+      },
+      "timing": {
+        "zh": "约 1.05 秒和 2.85 秒各点一次。涟漪 0.6 秒扩到按钮边缘，透明度从 0.4 收到 0。",
+        "en": "Taps near 1.05s and 2.85s. The ripple reaches the button edge in 0.6s and fades from 0.4."
+      },
+      "specs": [
+        {
+          "zh": "按钮 360×96，x 72、y 1280，文字 44px。涟漪裁在按钮里，旁边有手指贴纸。",
+          "en": "A 360 by 96 button at y 1280, 44px type. The ripple is clipped to the button, with a finger sticker."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/085.txt"
+    },
+    {
+      "id": "lp-floating-animation",
+      "index": 142,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "floating-animation",
+      "orig_num": 96,
+      "name": {
+        "zh": "悬浮贴纸晃动",
+        "en": "Floating sticker bob"
+      },
+      "meaning": {
+        "zh": "笑脸和评分条在脸的左侧轻轻浮动，小心贴在右下。",
+        "en": "A smiley and a rating chip bob to the left of the face, with a small heart lower right."
+      },
+      "prompt": {
+        "zh": "给你 5 星好评的工作流",
+        "en": "A five-star workflow."
+      },
+      "timing": {
+        "zh": "主贴纸每 2.4 秒上下 8px，小徽章每 1.6 秒 6px，阴影跟着变扁，段末淡出。",
+        "en": "The main sticker bobs 8px over 2.4s, the chip 6px over 1.6s. The shadow flattens with the height."
+      },
+      "specs": [
+        {
+          "zh": "笑脸和评分条在 x 300 以左。小心在 x 830、y 1120 一带，不进脸，也不做手机外壳。",
+          "en": "The smiley and the rating stay left of x 300. The heart sits near x 830, y 1120. No phone bezel."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/096.txt"
+    },
+    {
+      "id": "lp2-back-to-top-button",
+      "index": 149,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "back-to-top-button",
+      "orig_num": 151,
+      "name": {
+        "zh": "回到开头圆按钮",
+        "en": "Round back-to-start button"
+      },
+      "meaning": {
+        "zh": "左下角的圆按钮点下去以后，上面的步骤卡往回走。",
+        "en": "A round button at the lower left sends the step cards back to the start."
+      },
+      "prompt": {
+        "zh": "忘了前面讲的？点这个圆按钮回到第一步",
+        "en": "Tap the round button to go back to step one."
+      },
+      "timing": {
+        "zh": "0.9 秒出现，2.15 秒变深，2.3 秒步骤卡回滚。",
+        "en": "Appears at 0.9s, darkens at 2.15s, and the cards roll back at 2.3s."
+      },
+      "specs": [
+        {
+          "zh": "按钮直径 96px，x 72、y 1384。步骤卡在其上方。",
+          "en": "A 96px button at x 72, y 1384. The step cards sit above it."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/151.txt"
+    },
+    {
+      "id": "lp2-loading-button",
+      "index": 158,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "loading-button",
+      "orig_num": 160,
+      "name": {
+        "zh": "状态按钮：生成中→完成",
+        "en": "Loading-to-done button"
+      },
+      "meaning": {
+        "zh": "橙色按钮收成圆圈转一会儿，再变成绿色的完成。",
+        "en": "An orange button shrinks into a spinner, then opens into a green done state."
+      },
+      "prompt": {
+        "zh": "点一下，AI 开始剪",
+        "en": "Tap once and the cut starts."
+      },
+      "timing": {
+        "zh": "0.5 秒按下并收圆，转到 2.15 秒变绿，再展开成完成。",
+        "en": "Press at 0.5s, turn green at 2.15s, then open into Done."
+      },
+      "specs": [
+        {
+          "zh": "按钮在 x 72、y 1260，高 96px。右侧 180px 留空。",
+          "en": "The button is at x 72, y 1260, 96px tall. The right 180px stays empty."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/160.txt"
+    },
+    {
+      "id": "lp2-hotspots",
+      "index": 161,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "hotspots",
+      "orig_num": 163,
+      "name": {
+        "zh": "热点标注点",
+        "en": "Pulsing hotspot callout"
+      },
+      "meaning": {
+        "zh": "自制背包上两个橙点轮流脉冲，说到时弹出说明。",
+        "en": "Two orange dots pulse on a drawn backpack, and a label pops for the one being named."
+      },
+      "prompt": {
+        "zh": "一个是防水拉链，一个是隐藏口袋",
+        "en": "A waterproof zip, and a hidden pocket."
+      },
+      "timing": {
+        "zh": "0.7 秒弹出第一个说明，2.25 秒换到第二个。脉冲约 1.57 秒一圈。",
+        "en": "The first label pops at 0.7s, the second at 2.25s. The ring loops about every 1.57s."
+      },
+      "specs": [
+        {
+          "zh": "背包在 y 1000 以下。气泡文字 32px，不超出画面。",
+          "en": "The backpack sits below y 1000. Labels are 32px and stay on screen."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/163.txt"
+    },
+    {
+      "id": "lp2-scroll-down-cue",
+      "index": 165,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "scroll-down-cue",
+      "orig_num": 167,
+      "name": {
+        "zh": "向下滑动提示",
+        "en": "Scroll-down cue"
+      },
+      "meaning": {
+        "zh": "底部一道箭头循环下移，提示去看评论区。",
+        "en": "An arrow at the bottom loops downward, pointing at the comments."
+      },
+      "prompt": {
+        "zh": "详细教程我放在评论区，往下滑就能看到",
+        "en": "The longer notes are in the comments."
+      },
+      "timing": {
+        "zh": "0.8 秒起每 1.57 秒一拍，直到 4 秒后淡出。",
+        "en": "From 0.8s, one beat every 1.57s, fading after 4s."
+      },
+      "specs": [
+        {
+          "zh": "箭头在 x 500–580、y 1410 一带。文案 36px，不进右侧 180px。",
+          "en": "The arrow sits around y 1410. The label is 36px and stays out of the right 180px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/167.txt"
+    },
+    {
+      "id": "ui-tooltip",
+      "index": 196,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "tooltip",
+      "orig_num": 54,
+      "name": {
+        "zh": "气泡注释",
+        "en": "Tooltip callout"
+      },
+      "meaning": {
+        "zh": "问号旁边升起一句解释，说明抽帧间隔是什么。",
+        "en": "A bubble rises beside the question mark and explains the frame step."
+      },
+      "prompt": {
+        "zh": "这个参数叫抽帧间隔。",
+        "en": "This setting is the frame step."
+      },
+      "timing": {
+        "zh": "问号 0.3 秒出现，气泡 1.05 秒淡入，3.85 秒离开。",
+        "en": "The mark appears at 0.3s, the bubble fades in at 1.05s, and it leaves at 3.85s."
+      },
+      "specs": [
+        {
+          "zh": "问号在 x 72、y 1100。气泡 520×96，字是白色。",
+          "en": "The mark sits at x 72, y 1100. The bubble is 520 by 96 with white type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/054.txt"
+    },
+    {
+      "id": "ui-toast",
+      "index": 198,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "toast",
+      "orig_num": 56,
+      "name": {
+        "zh": "轻提示条",
+        "en": "Toast notification"
+      },
+      "meaning": {
+        "zh": "一条深色提示从左边滑入，底部倒计时线缩短后再滑走。",
+        "en": "A dark toast slides in from the left, the countdown line shrinks, then it slides away."
+      },
+      "prompt": {
+        "zh": "已保存，模板进了素材库。",
+        "en": "Saved. The template is in the library."
+      },
+      "timing": {
+        "zh": "0.42 秒滑入，1.4 到 3.2 秒倒计时，3.2 秒滑出。",
+        "en": "It slides in at 0.42s, the line runs from 1.4s to 3.2s, then it leaves."
+      },
+      "specs": [
+        {
+          "zh": "提示条 600×90，x 72、y 1370。从左滑入。",
+          "en": "The toast is 600 by 90 at x 72, y 1370, and it enters from the left."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/056.txt"
+    },
+    {
+      "id": "ui-toggle-switch",
+      "index": 201,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "toggle-switch",
+      "orig_num": 59,
+      "name": {
+        "zh": "开关切换",
+        "en": "Toggle switch"
+      },
+      "meaning": {
+        "zh": "自动字幕和降噪先后打开，背景音乐这一行一直关着。",
+        "en": "Auto captions and denoise turn on in turn. The music row stays off."
+      },
+      "prompt": {
+        "zh": "打开自动字幕，打开降噪，关掉背景音乐。",
+        "en": "Turn on auto captions and denoise. Leave the music off."
+      },
+      "timing": {
+        "zh": "0.7 秒和 1.55 秒打开，2.85 秒和 3.4 秒关掉。每次 0.2 秒。",
+        "en": "Rows turn on at 0.7s and 1.55s, then off at 2.85s and 3.4s. Each move is 0.2s."
+      },
+      "specs": [
+        {
+          "zh": "三行 760×90，y 1000 起。开关 128×68，右端停在 x 832。",
+          "en": "Three rows are 760 by 90 from y 1000. Each switch is 128 by 68 and ends at x 832."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/059.txt"
+    },
+    {
+      "id": "ui-spinner",
+      "index": 212,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "spinner",
+      "orig_num": 70,
+      "name": {
+        "zh": "加载转圈变对勾",
+        "en": "Spinner to checkmark"
+      },
+      "meaning": {
+        "zh": "点发送后，小胶囊里的蓝弧转几圈，再弹出对勾。",
+        "en": "After send, a blue arc spins inside a small capsule, then a check pops in."
+      },
+      "prompt": {
+        "zh": "点发送，转一下，搞定。",
+        "en": "Tap send, let it spin, then it is done."
+      },
+      "timing": {
+        "zh": "0.7 秒开始转，2.7 秒变成对勾，3.7 秒淡出。",
+        "en": "The arc starts at 0.7s, the check lands at 2.7s, and it fades at 3.7s."
+      },
+      "specs": [
+        {
+          "zh": "胶囊 300×200，x 390、y 1100。不做全屏遮罩。",
+          "en": "The capsule is 300 by 200 at x 390, y 1100. There is no full-frame veil."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/070.txt"
+    },
+    {
+      "id": "sc-collab-cursor-moves",
+      "index": 236,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "collab-cursor-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "协作光标群演",
+        "en": "Collab Cursor Moves"
+      },
+      "meaning": {
+        "zh": "这一期，大家都在场",
+        "en": "The collab Cursor Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期，大家都在场",
+        "en": "Show Collab Cursor Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.4s 五枚光标错峰飞入，之后正弦漂移；2.0–3.2s 其中一枚停下来在名牌旁打字（cameo）；3.2–3.8s 其余光标聚拢围观；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-fui-hud-moves",
+      "index": 247,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "fui-hud-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "取景框准星咬合锁定",
+        "en": "FUI HUD Moves"
+      },
+      "meaning": {
+        "zh": "就是这位：本期嘉宾",
+        "en": "The fUI HUD Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "就是这位：本期嘉宾",
+        "en": "Show FUI HUD Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–0.9s 四个 L 形角标从画外飞入；0.9–1.2s 超调回弹；1.2s 咬合锁定到目标四角，同时弹出标签；停到 4.4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-glow-flyline-moves",
+      "index": 251,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "glow-flyline-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "光斑底噪与飞线连接",
+        "en": "Glow Flyline Moves"
+      },
+      "meaning": {
+        "zh": "想法，从这里飞到那里",
+        "en": "The glow Flyline Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "想法，从这里飞到那里",
+        "en": "Show Glow Flyline Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 光斑底噪：0–5s 三团柔焦光斑有机漂移；B 飞线：0.5–2.0s 飞线沿弧线从起点节点飞到终点节点，头部发光、尾部渐隐；C 共振：2.0–2.6s 终点节点同帧泛光并让背景光斑共振；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-integration-hub-map",
+      "index": 259,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "integration-hub-map",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "翻页进入集成中枢",
+        "en": "Integration Hub Map"
+      },
+      "meaning": {
+        "zh": "一个入口，连起五个平台",
+        "en": "The integration Hub Map move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一个入口，连起五个平台",
+        "en": "Show Integration Hub Map on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.6s 前摇；0.6–1.4s 占位卡快翻 180°（侧棱亮闪）；1.4s 五个圆标同帧弹现；1.6s 五条光管同帧齐连，光管内脉冲持续流动；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-scan-bracket-sweep",
+      "index": 291,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "scan-bracket-sweep",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "取景括号加扫描光带往复扫读",
+        "en": "Scan Bracket Sweep"
+      },
+      "meaning": {
+        "zh": "正在逐行读一遍这份提纲",
+        "en": "The scan Bracket Sweep move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "正在逐行读一遍这份提纲",
+        "en": "Show Scan Bracket Sweep on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.7s 占位文档弹到胸口区；0.7–1.1s 四角落下 L 形取景括号；1.1–4.4s 一条扫描光带拖着渐变尾迹在文档上往复扫 5 趟（文档全程静止）；4.4–4.8s 淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-scanline-annotate-focus",
+      "index": 292,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "scanline-annotate-focus",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "扫描线逐块框住并命名",
+        "en": "Scanline Annotate Focus"
+      },
+      "meaning": {
+        "zh": "正在读取：标题、要点、结论、引用",
+        "en": "The scanline Annotate Focus move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "正在读取：标题、要点、结论、引用",
+        "en": "Show Scanline Annotate Focus on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–3.3s 一条扫描线自上而下匀速掠过胸口区的页面；每越过一个区块下缘，该区块被四角取景框从外扩处弹簧收拢对准（一次过冲），随后贴出逐字打出的机器标签；顶部状态行同步计数 00/04→04/04；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-segmented-thumb-hero",
+      "index": 295,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "segmented-thumb-hero",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "分段控件滑块特写",
+        "en": "Segmented Thumb Hero"
+      },
+      "meaning": {
+        "zh": "从「对话」切到「剪辑」",
+        "en": "The segmented Thumb Hero move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "从「对话」切到「剪辑」",
+        "en": "Show Segmented Thumb Hero on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 超大胶囊分段控件弹簧浮入；0.6–1.2s 描边箭头光标从画外滑入并按下；1.2s 起白色 thumb 用 8 帧 ease-out 滑到另一段；到位瞬间新图标 spring 弹出、旧图标收起；停到 4.4s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-speed-ramp-freeze",
+      "index": 298,
+      "group": "sticker",
+      "kind": "footage",
+      "orig_id": "speed-ramp-freeze",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "定格圈注（流动→定格→解冻）",
+        "en": "Speed Ramp Freeze"
+      },
+      "meaning": {
+        "zh": "停一下，请看这里",
+        "en": "The speed Ramp Freeze move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "停一下，请看这里",
+        "en": "Show Speed Ramp Freeze on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.6s 正常播放；1.6–1.9s 帧号 remap 快速减速；1.9–3.4s 画面定格，一支马克笔圈出重点并写一个关键词；3.4–3.7s 解冻加速追回；3.7–5.0s 正常播放。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-043",
+      "index": 335,
+      "group": "sticker",
+      "kind": "footage",
+      "orig_id": "043",
+      "orig_num": 43,
+      "scene": "竖屏",
+      "name": {
+        "zh": "热成像 HUD",
+        "en": "Ironbow thermal-camera HUD"
+      },
+      "meaning": {
+        "zh": "十字准星锁在胸口，标注「SPOT 36.9°C」，口播里的疑问句高亮",
+        "en": "The ironbow thermal-camera HUD treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "十字准星锁在胸口，标注「SPOT 36.9°C」，口播里的疑问句高亮",
+        "en": "Show Ironbow thermal-camera HUD on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0s 完整 HUD；0.3–1.4s 疑问句最后一个词由淡白变深黄；1.4–3s 准星缓慢游移并读数跳动；3–5s 色标条「HEAT」读数升高。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-113",
+      "index": 353,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "113",
+      "orig_num": 113,
+      "scene": "竖屏",
+      "name": {
+        "zh": "物流盖章进度条",
+        "en": "Logistics stamp"
+      },
+      "meaning": {
+        "zh": "「第 1 步 ✓」黑色章砸下，包裹传送带，进度节点逐个打钩",
+        "en": "The logistics stamp card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「第 1 步 ✓」黑色章砸下，包裹传送带，进度节点逐个打钩",
+        "en": "Show Logistics stamp on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 印章从上砸下盖出「第 1 步」，抖动，墨点飞溅；0.5–1.5s 黄色包裹沿传送带匀速上行；1.5–4s 进度节点 2、3 依次打钩；4–5s 红章「已完成」。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-136",
+      "index": 359,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "136",
+      "orig_num": 136,
+      "scene": "竖屏",
+      "name": {
+        "zh": "贴纸炸弹快讯",
+        "en": "Sticker-bomb breaking news"
+      },
+      "meaning": {
+        "zh": "一连串贴纸「拍」在画面里：「爆！」「重磅」「新品」",
+        "en": "The sticker-bomb breaking news card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "一连串贴纸「拍」在画面里：「爆！」「重磅」「新品」",
+        "en": "Show Sticker-bomb breaking news on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.3s 第一张黄色圆形贴纸拍下；0.3–1s 蓝药丸与粉闪电贴纸依次拍下，边缘白色速度条一闪；1–2.6s 更多贴纸，加一张标题贴；2.6–5s 轻微抖动，稳定。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-141",
+      "index": 362,
+      "group": "sticker",
+      "kind": "overlay",
+      "orig_id": "141",
+      "orig_num": 141,
+      "scene": "竖屏",
+      "name": {
+        "zh": "彩色玻璃截面扫描",
+        "en": "Stained-glass cross-section"
+      },
+      "meaning": {
+        "zh": "扫描线扫过，标注「放大 ×12」，分层标签随之出现",
+        "en": "The stained-glass cross-section card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "扫描线扫过，标注「放大 ×12」，分层标签随之出现",
+        "en": "Show Stained-glass cross-section on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 暗色 UI 框，白色扫描线从上到下；0.4–1s 扫过处外壳向两侧滑开，露出亮截面；1–4s 标注线与引出标签逐个出现；4–5s 读数「×12」闪现。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    }
+  ]
+}

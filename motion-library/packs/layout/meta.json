@@ -1,0 +1,1135 @@
+{
+  "items": [
+    {
+      "id": "frame-split",
+      "index": 22,
+      "kind": "footage",
+      "name": {
+        "zh": "上下分屏",
+        "en": "Split screen"
+      },
+      "meaning": {
+        "zh": "上半留人脸，下半在安全区里放当前这句，平台按钮那一截不放字。",
+        "en": "The face stays in the top half. The current line sits in the lower safe zone. The platform strip gets no type."
+      },
+      "prompt": {
+        "zh": "做竖屏上下分屏。人保持在上半，字幕卡片放在 y 1216 以下、1480 以上。",
+        "en": "Split the vertical frame. Keep the person on top and put the caption card between y 1216 and 1480."
+      },
+      "timing": {
+        "zh": "卡片跟随四句台词出现，气口时卡片收起。",
+        "en": "The card follows the four lines and collapses during the gaps."
+      },
+      "specs": [
+        {
+          "zh": "人物区域用 1.12 倍推向眼睛",
+          "en": "The person pane is a 1.12 punch toward the eyes"
+        },
+        {
+          "zh": "y 1480 以下只压暗，不放信息",
+          "en": "Below y 1480, dim the picture and add no information"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Split_screen_(video_production)"
+    },
+    {
+      "id": "motion2-split-screen",
+      "index": 95,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "split-screen",
+      "orig_num": 144,
+      "name": {
+        "zh": "分屏（一分为三）",
+        "en": "Split Screen"
+      },
+      "meaning": {
+        "zh": "只有一段样片，用同段画面的不同时间点或不同裁切填三格即可展示分屏。",
+        "en": "One frame becomes two bands, then three."
+      },
+      "prompt": {
+        "zh": "（无文字，只用画面）",
+        "en": "Split the same clip into three stacked times."
+      },
+      "timing": {
+        "zh": "讲『三种方式对比』时：全屏在 0.4s 内分成两格，再 0.4s 分成三格，三格保持 2–3s，句末 0.5s 合回一格；三次缓入缓出。",
+        "en": "0.4s to two, 0.4s to three, hold, then 0.5s back."
+      },
+      "specs": [
+        {
+          "zh": "原版横版是左右分格（海、城市、野原三个场景），竖屏改为上下分格：1080×1920 先上下两格（分界线 y=960），再上中下三格（分界 y=640、1280），白色分隔线宽 8px。三格画面来源统一用同一段 5s 数字人样片：上格取时间点 0.5s 的帧原尺寸，中格取时间点 2.5s 的帧并以人脸为中心放大 1.3 倍裁切，下格取时间点 4.5s 的帧原尺寸（也可以只用裁切不同、时间点相同）。canvas 里每格先 clip 出格子矩形，再 drawImage 对应帧的对应裁切区域，格子内画面保持居中。画面上不叠加任何文字。底部一格有一部分落在 y 1480 以下的平台 UI 区，属正常画面延伸，不在那里放重要内容。",
+          "en": "Top 0.5s, middle 2.5s zoomed on the face, bottom 4.5s. No type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/144.txt"
+    },
+    {
+      "id": "cam2-pov-shot",
+      "index": 112,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "pov-shot",
+      "orig_num": 179,
+      "name": {
+        "zh": "主观镜头（POV）",
+        "en": "POV Shot"
+      },
+      "meaning": {
+        "zh": "用走路起伏加 'POV：' 字幕表达'以观众视角看'，不是真正的第一人称画面。",
+        "en": "A light walking bob plus a POV line. No viewfinder and no REC mark."
+      },
+      "prompt": {
+        "zh": "POV：你第一次用 AI 剪口播",
+        "en": "POV: your first AI edit."
+      },
+      "timing": {
+        "zh": "第一帧起顶部出现 'POV：' 字幕，全片保持；人物表情兴奋的地方（约 2.5–3.5s）叠加轻微走路起伏。",
+        "en": "The line stays up. The bob runs the whole time."
+      },
+      "specs": [
+        {
+          "zh": "原作：以角色眼睛高度前进，带走路上下起伏（±3cm，6 次/周期）和轻微滚转；画面下方两个角伸进一双蓝色的手，右手拿白色手机；前方人物在 1.6–3.4s 挥手。每格外圈的四角取景框、REC 点和右上读数是画廊演示框。竖屏改编：不画手（原作的手是蓝色几何造型，风格不搭，而且会压住底部平台 UI 区），也不搬取景框四角和 REC。第一人称感靠两点：底层画面加轻微走路起伏，上下 ±8px、旋转 ±0.4°，频率约每秒 1.3 次；顶部安全区内 y 300–380、居中于 x 72–900 放字幕 'POV：你第一次用 AI 剪口播'，字号 60px 粗体白字加黑色描边 4px。",
+          "en": "About ±8px and ±0.4 degrees at 1.3 Hz. Caption in the top safe band. No hands."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/179.txt"
+    },
+    {
+      "id": "lp-image-zoom-on-hover",
+      "index": 128,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "image-zoom-on-hover",
+      "orig_num": 82,
+      "name": {
+        "zh": "画框内缓推",
+        "en": "In-frame slow push-in"
+      },
+      "meaning": {
+        "zh": "画框不动，框里的画面慢慢推近并停住。",
+        "en": "The frame stays put. The picture inside eases closer and holds."
+      },
+      "prompt": {
+        "zh": "看这张素材图——细节都在这里",
+        "en": "Look at this frame. The detail is here."
+      },
+      "timing": {
+        "zh": "0.2 秒入场，0.5 秒内从 1 推到 1.15，之后保持，话题结束淡出。",
+        "en": "Enters at 0.2s, pushes from 1 to 1.15 over 0.5s, holds, then fades."
+      },
+      "specs": [
+        {
+          "zh": "560×420 圆角框，x 72、y 1040。框内是这条样片的裁切，不用第三方照片。",
+          "en": "A 560 by 420 frame at y 1040. The picture is a crop of this clip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/082.txt"
+    },
+    {
+      "id": "lp-before-after-slider",
+      "index": 133,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "before-after-slider",
+      "orig_num": 87,
+      "name": {
+        "zh": "前后对比擦除",
+        "en": "Before/after wipe slider"
+      },
+      "meaning": {
+        "zh": "同一帧左边去色、右边保留颜色，分割线来回拖。",
+        "en": "The same frame is grey on the left and in color on the right. The divider travels back and forth."
+      },
+      "prompt": {
+        "zh": "看看调色前后的差别——左边是原片，右边是调完以后",
+        "en": "Before on the left, after on the right."
+      },
+      "timing": {
+        "zh": "0.55 秒起到 20%，再到 82%，然后回到中间，段末淡出。",
+        "en": "Moves to 20%, then to 82%, then back to the center, and fades."
+      },
+      "specs": [
+        {
+          "zh": "对比框 828×460，y 1000，x 72–900。分割线 4px，手柄 64px。左半边是同一帧去色。",
+          "en": "An 828 by 460 frame at y 1000. A 4px divider and a 64px handle. The left half is the same frame in grey."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/087.txt"
+    },
+    {
+      "id": "lp-animated-gradient",
+      "index": 141,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "animated-gradient",
+      "orig_num": 95,
+      "name": {
+        "zh": "动态渐变光晕底",
+        "en": "Animated gradient glow"
+      },
+      "meaning": {
+        "zh": "色团只在两侧和底部游动，不染到脸上。",
+        "en": "Color blobs drift in the side margins and along the bottom, away from the face."
+      },
+      "prompt": {
+        "zh": "背景光晕，不压人物。",
+        "en": "A glow in the margins. The face stays clear."
+      },
+      "timing": {
+        "zh": "淡入后四个色团以约 4.8 秒一圈循环。",
+        "en": "After the fade-in, four blobs loop about every 4.8s."
+      },
+      "specs": [
+        {
+          "zh": "只画 x 0–180、x 900–1080 和 y 1500 以下。不透明度约 0.35，用 screen。脸部区域不铺。",
+          "en": "Only x 0 to 180, x 900 to 1080, and below y 1500. About 0.35 alpha, screen blend. Nothing on the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/095.txt"
+    },
+    {
+      "id": "lp2-zoom-on-scroll",
+      "index": 150,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "zoom-on-scroll",
+      "orig_num": 152,
+      "name": {
+        "zh": "小图扩展全屏",
+        "en": "Frame expand to full screen"
+      },
+      "meaning": {
+        "zh": "色块先从小框铺开，人物同时收进左下角的小窗，脸留在小窗里。",
+        "en": "A panel grows to fill the frame while the presenter shrinks into a window at the lower left."
+      },
+      "prompt": {
+        "zh": "把这张图放大——这就是最终效果",
+        "en": "Make it big. This is the final look."
+      },
+      "timing": {
+        "zh": "0.35 秒先出小窗，0.45 到 1.4 秒铺开，3.3 秒收回。",
+        "en": "The window appears at 0.35s, the panel grows until 1.4s, and it returns at 3.3s."
+      },
+      "specs": [
+        {
+          "zh": "铺开时小窗在 x 72、y 1080。标题放在色块上，不盖住小窗里的脸。",
+          "en": "The small window stays at x 72, y 1080 while the panel grows."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/152.txt"
+    },
+    {
+      "id": "lp2-3d-tilt",
+      "index": 151,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "3d-tilt",
+      "orig_num": 153,
+      "name": {
+        "zh": "3D 卡片倾斜",
+        "en": "3D tilt card"
+      },
+      "meaning": {
+        "zh": "封面卡按 2.4 秒一圈自己左右倾斜，高光跟着动。",
+        "en": "A cover card tilts on its own over 2.4s, and the highlight follows."
+      },
+      "prompt": {
+        "zh": "这是我做的封面模板，你看它的立体感",
+        "en": "A cover template with a bit of depth."
+      },
+      "timing": {
+        "zh": "0.25 秒后持续摆动，幅度大约 12 度。",
+        "en": "It keeps tilting after 0.25s, about 12 degrees."
+      },
+      "specs": [
+        {
+          "zh": "卡片 500×420，x 280、y 1020。不用光标。",
+          "en": "A 500 by 420 card at x 280, y 1020. No cursor."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/153.txt"
+    },
+    {
+      "id": "lp2-image-swap-on-hover",
+      "index": 153,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "image-swap-on-hover",
+      "orig_num": 155,
+      "name": {
+        "zh": "素材正反面溶解",
+        "en": "Cross-dissolve image swap"
+      },
+      "meaning": {
+        "zh": "自制的卫衣正面和背面在框里交叉溶解。",
+        "en": "A drawn sweater cross-dissolves from the front to the back."
+      },
+      "prompt": {
+        "zh": "正面简洁，背面才是亮点",
+        "en": "The front is plain. The back is the point."
+      },
+      "timing": {
+        "zh": "1.15 秒溶到背面，2.85 秒溶回正面。",
+        "en": "Dissolves to the back at 1.15s and returns at 2.85s."
+      },
+      "specs": [
+        {
+          "zh": "图框 600×420，x 72、y 1000。没有第三方照片。",
+          "en": "A 600 by 420 frame at y 1000. No third-party photo."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/155.txt"
+    },
+    {
+      "id": "lp2-lightbox",
+      "index": 160,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "lightbox",
+      "orig_num": 162,
+      "name": {
+        "zh": "灯箱放大查看",
+        "en": "Lightbox zoom"
+      },
+      "meaning": {
+        "zh": "四张缩略图里的第三张放大，暗层只压下巴以下。",
+        "en": "The third thumbnail grows large. The dim starts below the chin."
+      },
+      "prompt": {
+        "zh": "第三张图最有代表性，我们放大看",
+        "en": "The third frame is the one to look at."
+      },
+      "timing": {
+        "zh": "1.15 秒放大，3.5 秒收回。页码 3 / 4。",
+        "en": "Opens at 1.15s and closes at 3.5s. The counter reads 3 / 4."
+      },
+      "specs": [
+        {
+          "zh": "缩略图在 y 1320。大图落到 y 1020。暗层从 y 1040 起。",
+          "en": "Thumbnails at y 1320. The large frame lands at y 1020. The dim starts at y 1040."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/162.txt"
+    },
+    {
+      "id": "lp2-animated-shape-divider",
+      "index": 163,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "animated-shape-divider",
+      "orig_num": 165,
+      "name": {
+        "zh": "波浪分隔线",
+        "en": "Animated wave divider"
+      },
+      "meaning": {
+        "zh": "两层波浪在下巴下方来回摆，把下半屏收成资料区。",
+        "en": "Two waves bob below the chin and turn the lower half into a notes area."
+      },
+      "prompt": {
+        "zh": "上半屏是我，下半屏是资料",
+        "en": "The host stays up top. Notes sit below."
+      },
+      "timing": {
+        "zh": "全程循环，约 4 秒量级，段末淡出。",
+        "en": "It loops for the clip and fades at the end."
+      },
+      "specs": [
+        {
+          "zh": "波峰在 y 980 上下，不盖到 y 900 以上的脸。",
+          "en": "The crests sit around y 980, below the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/165.txt"
+    },
+    {
+      "id": "lp2-background-video",
+      "index": 166,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "background-video",
+      "orig_num": 168,
+      "name": {
+        "zh": "动态氛围底条",
+        "en": "Looping ambient strip"
+      },
+      "meaning": {
+        "zh": "底部 440px 里用自制的云和浪循环，不遮脸，也不用实拍。",
+        "en": "Clouds and waves loop in the bottom 440px. The face stays clear. No stock footage."
+      },
+      "prompt": {
+        "zh": "氛围底，不需要文案",
+        "en": "An ambient strip. No caption."
+      },
+      "timing": {
+        "zh": "全程循环。云层平移，浪往返。",
+        "en": "Clouds drift and the wave rocks for the whole clip."
+      },
+      "specs": [
+        {
+          "zh": "只画 y 1480–1920。上面保持透明。",
+          "en": "Drawn only from y 1480 to 1920. Everything above stays clear."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/168.txt"
+    },
+    {
+      "id": "lp3-image-sequence-on-scroll",
+      "index": 168,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "image-sequence-on-scroll",
+      "orig_num": 242,
+      "name": {
+        "zh": "360° 产品旋转序列帧",
+        "en": "Frame-sequence product spin"
+      },
+      "meaning": {
+        "zh": "没有序列照片，改成一只自制易拉罐按 36 帧一格一格转。",
+        "en": "With no photo sequence, a drawn can steps through 36 frames."
+      },
+      "prompt": {
+        "zh": "这款包装，转一圈给你看",
+        "en": "One full turn of the can."
+      },
+      "timing": {
+        "zh": "0.25 秒起 2 秒转完，再 1.5 秒转回来。",
+        "en": "One turn from 0.25s over 2s, then back over 1.5s."
+      },
+      "specs": [
+        {
+          "zh": "罐子在 x 330、y 980 的窗口里。左侧是帧进度。",
+          "en": "The can sits in the window at y 980, with a frame meter on the left."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/242.txt"
+    },
+    {
+      "id": "lp3-velocity-skew",
+      "index": 169,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "velocity-skew",
+      "orig_num": 243,
+      "name": {
+        "zh": "速度倾斜素材墙",
+        "en": "Velocity-skew media wall"
+      },
+      "meaning": {
+        "zh": "三列色块上滚时按速度倾斜，停下就回正。",
+        "en": "Three columns of swatches tilt with their speed, then stand straight."
+      },
+      "prompt": {
+        "zh": "最近的案例，快速扫一眼",
+        "en": "A fast pass over recent pieces."
+      },
+      "timing": {
+        "zh": "0.25、1.7、3.15 秒各滚一次，每次 1 秒。",
+        "en": "Rolls at 0.25s, 1.7s and 3.15s, one second each."
+      },
+      "specs": [
+        {
+          "zh": "裁在 x 72–800、y 960–1460。倾斜不超过 9 度。",
+          "en": "Clipped to y 960–1460. Tilt stays within 9 degrees."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/243.txt"
+    },
+    {
+      "id": "lp3-multi-scroll",
+      "index": 170,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "multi-scroll",
+      "orig_num": 244,
+      "name": {
+        "zh": "左右反向分屏滚动",
+        "en": "Multi-scroll split"
+      },
+      "meaning": {
+        "zh": "左栏文字向上、右栏图形向下，一次对齐一对。",
+        "en": "Words move up on the left and shapes move down on the right."
+      },
+      "prompt": {
+        "zh": "颜色、形状、动效，一次对齐",
+        "en": "Color, shape, and motion, paired."
+      },
+      "timing": {
+        "zh": "0.3、1.7、3.1 秒各换一对，每次 0.8 秒。",
+        "en": "A new pair at 0.3s, 1.7s and 3.1s, over 0.8s."
+      },
+      "specs": [
+        {
+          "zh": "窗口 y 960–1440。左文右图，不进右侧 180px。",
+          "en": "The window is y 960–1440. Words left, shapes right."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/244.txt"
+    },
+    {
+      "id": "lp3-infinite-canvas",
+      "index": 174,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "infinite-canvas",
+      "orig_num": 248,
+      "name": {
+        "zh": "无限素材墙漫游",
+        "en": "Infinite canvas pan"
+      },
+      "meaning": {
+        "zh": "色块墙无缝平移，一根手指贴纸跟着走。",
+        "en": "A wall of swatches pans without a seam, and a finger sticker follows."
+      },
+      "prompt": {
+        "zh": "作品都在这面墙上",
+        "en": "The work is all on this wall."
+      },
+      "timing": {
+        "zh": "约 4.7 秒走完一个来回。",
+        "en": "One pass takes about 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "窗口 x 72–900、y 960–1440。方块 150×120。",
+          "en": "Window y 960–1440. Tiles are 150 by 120."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/248.txt"
+    },
+    {
+      "id": "lp3-holographic-card",
+      "index": 176,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "holographic-card",
+      "orig_num": 250,
+      "name": {
+        "zh": "全息收藏卡",
+        "en": "Holographic foil card"
+      },
+      "meaning": {
+        "zh": "限量卡上的箔面色带按 8 字节奏流动，卡片轻轻倾斜。",
+        "en": "Foil on a limited card flows in a figure eight while the card tilts."
+      },
+      "prompt": {
+        "zh": "这张是限量封面",
+        "en": "This cover is the limited one."
+      },
+      "timing": {
+        "zh": "入场后按 4.7 秒循环。",
+        "en": "It loops over 4.7s after it appears."
+      },
+      "specs": [
+        {
+          "zh": "卡片 360×460，x 120、y 980。颜色用品牌色。",
+          "en": "A 360 by 460 card at x 120, y 980, in brand colors."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/250.txt"
+    },
+    {
+      "id": "lp3-caustics",
+      "index": 186,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "caustics",
+      "orig_num": 260,
+      "name": {
+        "zh": "焦散水光",
+        "en": "Caustics water light"
+      },
+      "meaning": {
+        "zh": "底部预留区里有一层循环的水光，不碰到脸。",
+        "en": "Water light loops in the bottom reserve and never touches the face."
+      },
+      "prompt": {
+        "zh": "夏日的清爽底",
+        "en": "A cool summer strip."
+      },
+      "timing": {
+        "zh": "全程循环，开头和结尾各淡 0.4 秒。",
+        "en": "It loops, fading in and out over about 0.4s."
+      },
+      "specs": [
+        {
+          "zh": "只画 y 1480–1920。",
+          "en": "Drawn only from y 1480 to 1920."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/260.txt"
+    },
+    {
+      "id": "lp3-dappled-light",
+      "index": 187,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "dappled-light",
+      "orig_num": 261,
+      "name": {
+        "zh": "树影光斑",
+        "en": "Dappled leaf light"
+      },
+      "meaning": {
+        "zh": "窗光和叶影落在脸框外面的墙上，脸上保持原色。",
+        "en": "Window light and leaves fall on the wall outside the face box. The face stays clear."
+      },
+      "prompt": {
+        "zh": "午后的光，慢下来听",
+        "en": "Afternoon light, then a slower beat."
+      },
+      "timing": {
+        "zh": "叶影按大约 4.7 秒摆动。",
+        "en": "The leaves sway over about 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "不画进 x 300–780、y 400–900。",
+          "en": "Nothing is painted inside x 300–780, y 400–900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/261.txt"
+    },
+    {
+      "id": "lp3-topographic-contour-lines",
+      "index": 188,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "topographic-contour-lines",
+      "orig_num": 262,
+      "name": {
+        "zh": "等高线纹理背景",
+        "en": "Topographic contour backdrop"
+      },
+      "meaning": {
+        "zh": "下巴以下铺一层会移动的等高线，上面压一张标题卡。",
+        "en": "Moving contour lines sit below the chin, with a title card on top."
+      },
+      "prompt": {
+        "zh": "趋势就在这里",
+        "en": "The trend is here."
+      },
+      "timing": {
+        "zh": "山头按大约 4.7 秒转一小圈。",
+        "en": "The peaks drift over about 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "线只在 y 980–1460。标题卡 760×180。",
+          "en": "Lines stay between y 980 and 1460. The card is 760 by 180."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/262.txt"
+    },
+    {
+      "id": "lp3-crt-effect",
+      "index": 190,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "crt-effect",
+      "orig_num": 264,
+      "name": {
+        "zh": "CRT 复古屏框",
+        "en": "CRT screen frame"
+      },
+      "meaning": {
+        "zh": "整幅画面收进圆角屏，加上扫描线、色偏和滚动亮带。",
+        "en": "The whole frame sits in a rounded screen with scanlines, a color fringe, and a rolling bar."
+      },
+      "prompt": {
+        "zh": "回忆段，十年前就是这样剪",
+        "en": "A memory look from ten years ago."
+      },
+      "timing": {
+        "zh": "0.15 秒淡入，4.4 秒淡出。亮带一直向下滚。",
+        "en": "Fades in at 0.15s and out at 4.4s. The bar keeps rolling."
+      },
+      "specs": [
+        {
+          "zh": "外框圆角 48px。PLAY 用等宽字体，左右各偏约 2px。",
+          "en": "The bezel radius is 48px. PLAY is mono, offset by about 2px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/264.txt"
+    },
+    {
+      "id": "ui-carousel",
+      "index": 200,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "carousel",
+      "orig_num": 58,
+      "name": {
+        "zh": "轮播图卡片",
+        "en": "Image carousel"
+      },
+      "meaning": {
+        "zh": "三张自制色卡依次左移，圆点跟着当前这一张。",
+        "en": "Three drawn color cards step left, and the dots follow the current card."
+      },
+      "prompt": {
+        "zh": "往右翻：第一款、第二款、第三款。",
+        "en": "Flip right: cut one, cut two, cut three."
+      },
+      "timing": {
+        "zh": "0.6 秒和 1.75 秒各移一格，每次 0.4 秒。",
+        "en": "The row steps at 0.6s and 1.75s, each move lasting 0.4s."
+      },
+      "specs": [
+        {
+          "zh": "窗口 x 200、y 1000，每张 600×360，步距 624px。",
+          "en": "The window is at x 200, y 1000. Each card is 600 by 360 and the step is 624px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/058.txt"
+    },
+    {
+      "id": "sc-avatar-bracket-carousel",
+      "index": 218,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "avatar-bracket-carousel",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "四角对焦框＋角色头像轮换",
+        "en": "Avatar Bracket Carousel"
+      },
+      "meaning": {
+        "zh": "这一期的嘉宾，可以是：导演、剪辑师、配音师",
+        "en": "The avatar Bracket Carousel move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期的嘉宾，可以是：导演、剪辑师、配音师",
+        "en": "Show Avatar Bracket Carousel on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 对焦框与句干入场；三次轮换在 0.8s、2.0s、3.2s，每次 0.5s（spring）；每次切换瞬间对焦框呼吸 7%；4.4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-before-after-slider-scrub",
+      "index": 221,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "before-after-slider-scrub",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "前后对比拉杆揭示",
+        "en": "Before After Slider Scrub"
+      },
+      "meaning": {
+        "zh": "用之前，用之后，一眼看出差别",
+        "en": "The before After Slider Scrub move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "用之前，用之后，一眼看出差别",
+        "en": "Show Before After Slider Scrub on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–0.8s 圆手柄的分割杆从左端猛甩到 70% 并回弹；0.8–1.4s 停一拍；1.4–4.0s 以约 1/5 速度慢扫回左端；杆过处新版「显影」揭出；4.0s 起落定到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-brand-frame-snap",
+      "index": 226,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "brand-frame-snap",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "品牌色画框包裹与同帧翻色",
+        "en": "Brand Frame Snap"
+      },
+      "meaning": {
+        "zh": "模式 A：对话　→　模式 B：剪辑",
+        "en": "The brand Frame Snap move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "模式 A：对话　→　模式 B：剪辑",
+        "en": "Show Brand Frame Snap on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 一圈粗纯色画框先于内容从四边长出；0.6–1.2s 画面缩到框内；2.6s 画框整圈同帧硬翻色，框内标签同帧换字；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-cloner-depth-echo",
+      "index": 235,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "cloner-depth-echo",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "克隆纵队分身排开",
+        "en": "Cloner Depth Echo"
+      },
+      "meaning": {
+        "zh": "一个人，一期节目，十个平台",
+        "en": "The cloner Depth Echo move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "一个人，一期节目，十个平台",
+        "en": "Show Cloner Depth Echo on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.5s 主画面缩成卡片并\"啪\"地复印出 7 个分身；0.5–1.5s 错峰弹出沿斜向纵深排开成队；停约 1s；2.6–3.4s 全体加速吸回本体合一，并弹跳一次；落定到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-draw-svg-trace",
+      "index": 243,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "draw-svg-trace",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "描边生长圈注",
+        "en": "Draw SVG Trace"
+      },
+      "meaning": {
+        "zh": "就这一句，最关键",
+        "en": "The draw SVG Trace move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "就这一句，最关键",
+        "en": "Show Draw SVG Trace on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.5s 预告（笔头亮点出现）；0.5–1.8s 带笔头的墨线沿要点卡轮廓跑一圈；1.8s 闭合瞬间轻闪一下（0.1s）；1.9–2.6s 内容淡入；2.6–3.3s 为标题画下划线；停到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-mosaic-reframe",
+      "index": 269,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "mosaic-reframe",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "十二瓦片三种布局连续变形",
+        "en": "Mosaic Reframe"
+      },
+      "meaning": {
+        "zh": "同一批画面，三种看法",
+        "en": "The mosaic Reframe move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "同一批画面，三种看法",
+        "en": "Show Mosaic Reframe on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.8s 瓦片浮现；0.8–1.6s 保持网格；1.6–2.4s 变形为 feature mosaic；2.4–3.0s hold；3.0–4.0s 变形为对角瀑布；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-neon-frame-forerun",
+      "index": 270,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "neon-frame-forerun",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "霓虹线框先行＋内容贴落",
+        "en": "Neon Frame Forerun"
+      },
+      "meaning": {
+        "zh": "请看这一块",
+        "en": "The neon Frame Forerun move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "请看这一块",
+        "en": "Show Neon Frame Forerun on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.7s 霓虹直角框自左缘两头奔画先行成型；0.7–3.4s 框内由暗转亮，同时卡内文字与小组件带软影错峰贴落并随点亮同步完成；3.4–4.4s 背景霓虹群熄灭让位；停到 4.8s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-panel-grid-moves",
+      "index": 276,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "panel-grid-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "漫画斜格三机位定格",
+        "en": "Panel Grid Moves"
+      },
+      "meaning": {
+        "zh": "三个角度，一个重点",
+        "en": "The panel Grid Moves move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "三个角度，一个重点",
+        "en": "Show Panel Grid Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3s、0.8s、1.3s 三刀斜缝咔咔劈开，三格各自定格同一时刻的不同裁切；1.3–2.6s 并列停留；2.6–3.2s 末格斜边吃屏，成为全屏「海报」；停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-quad-split-parallel-scenes",
+      "index": 283,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "quad-split-parallel-scenes",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "四宫格并行微场景",
+        "en": "Quad Split Parallel Scenes"
+      },
+      "meaning": {
+        "zh": "四件事，同时发生",
+        "en": "The quad Split Parallel Scenes move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "四件事，同时发生",
+        "en": "Show Quad Split Parallel Scenes on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–3.0s 硬切 2×2 四宫格，四个象限各自并行跑微场景（原画、急推、逐词字幕、点击涟漪）；关键节拍在各象限之间错开 3–6 帧；3.0–5.0s 终态 hold。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-radial-ripple-phone-chips",
+      "index": 284,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "radial-ripple-phone-chips",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "同心圆呼吸＋手机框内容滚动＋两侧功能胶囊",
+        "en": "Radial Ripple Phone Chips"
+      },
+      "meaning": {
+        "zh": "在手机上，也能一键搞定",
+        "en": "The radial Ripple Phone Chips move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "在手机上，也能一键搞定",
+        "en": "Show Radial Ripple Phone Chips on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–5s 同心圆水波式错相呼吸；0.3–1.0s 手机框弹入；屏内占位 feed 自动缓滚；1.0s、1.4s 两侧胶囊先后 spring pop 并悬浮；停到 4.8s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-word-relay-filmstrip",
+      "index": 325,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "word-relay-filmstrip",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "胶片步进＋大词接力",
+        "en": "Word Relay Filmstrip"
+      },
+      "meaning": {
+        "zh": "一个人，会剪、会写、会讲",
+        "en": "The word Relay Filmstrip move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一个人，会剪、会写、会讲",
+        "en": "Show Word Relay Filmstrip on the podcast frame."
+      },
+      "timing": {
+        "zh": "三个词各 1.5s：0.3–1.8s、1.8–3.3s、3.3–4.8s；每次切词瞬间左列滚动一格（0.35s），其余时间完全静止。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-022",
+      "index": 330,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "022",
+      "orig_num": 22,
+      "scene": "竖屏",
+      "name": {
+        "zh": "老式摄像机夜视取景框",
+        "en": "Midnight VHS tape"
+      },
+      "meaning": {
+        "zh": "老式摄像机夜视取景框，叠在这条竖屏口播上。",
+        "en": "The midnight VHS tape treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（原口播不变，取景框里 REC ● 与 2:47:10 时钟走字）",
+        "en": "Show Midnight VHS tape on the vertical presenter."
+      },
+      "timing": {
+        "zh": "整段 5 秒持续：REC 红点 1Hz 闪烁；时钟每秒跳字；0–1.2s 一条水平噪点带自上而下滚过；2–3s 数码变焦框「D.ZOOM ×2」出现并轻推画面；4–5s 画面抖动一下。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-051",
+      "index": 339,
+      "group": "layout",
+      "kind": "footage",
+      "orig_id": "051",
+      "orig_num": 51,
+      "scene": "竖屏",
+      "name": {
+        "zh": "金色装饰艺术拱形窗",
+        "en": "Gold Art Deco poster"
+      },
+      "meaning": {
+        "zh": "金色装饰艺术拱形窗，叠在这条竖屏口播上。",
+        "en": "The gold Art Deco poster treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "（口播画面被装进拱形金框，下方价格表「9.9 / 29 / 99」）",
+        "en": "Show Gold Art Deco poster on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0s 完整拱形框；0–1.5s 金色射线缓转；1.5–3s 价格表从底部滑入；3–5s 金色按钮微微发光。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-108",
+      "index": 349,
+      "group": "layout",
+      "kind": "overlay",
+      "orig_id": "108",
+      "orig_num": 108,
+      "scene": "竖屏",
+      "name": {
+        "zh": "邮票开箱贴",
+        "en": "Postage stamp unboxing"
+      },
+      "meaning": {
+        "zh": "邮票角标「今日开箱」，邮戳圈「已签收」",
+        "en": "The postage stamp unboxing card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "邮票角标「今日开箱」，邮戳圈「已签收」",
+        "en": "Show Postage stamp unboxing on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 邮票从放大 1.3 倍落下并转到 −3°；0.5–1.2s 标题逐行盖章，牛皮纸胶带从右侧滑入；1.2–3s 邮票里简笔线图描出；3–5s 邮戳盖下。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    }
+  ]
+}

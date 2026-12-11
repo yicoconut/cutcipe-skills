@@ -1,0 +1,1444 @@
+{
+  "items": [
+    {
+      "id": "data-venn-diagram",
+      "index": 25,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "venn-diagram",
+      "name": {
+        "zh": "维恩图",
+        "en": "Venn diagram"
+      },
+      "meaning": {
+        "zh": "用重叠的圆表示共同点",
+        "en": "Overlapping circles that show what is shared"
+      },
+      "prompt": {
+        "zh": "用维恩图比较口播和图文：两个圆，重叠处是钩子。",
+        "en": "Compare a talking-head and a post in a Venn diagram. The overlap is the hook."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/217.txt",
+      "orig_num": 217
+    },
+    {
+      "id": "data-2x2-matrix",
+      "index": 26,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "2x2-matrix",
+      "name": {
+        "zh": "四象限矩阵（2×2）",
+        "en": "2x2 matrix"
+      },
+      "meaning": {
+        "zh": "用纵横两条轴分成四块",
+        "en": "Two axes that split items into four quadrants"
+      },
+      "prompt": {
+        "zh": "把选题放进四象限，右上角是又好拍又留人的。",
+        "en": "Plot topic ideas on a 2x2. Highlight the top-right: easy to shoot, and hard to skip."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/218.txt",
+      "orig_num": 218
+    },
+    {
+      "id": "data-logic-tree",
+      "index": 27,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "logic-tree",
+      "name": {
+        "zh": "逻辑树",
+        "en": "Logic tree (issue tree)"
+      },
+      "meaning": {
+        "zh": "把一个问题按分支拆解",
+        "en": "One question broken down into branches"
+      },
+      "prompt": {
+        "zh": "用逻辑树从左往右拆「为什么看不完」，一层分出两层。",
+        "en": "Break down why people leave, as a logic tree growing from left to right."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/219.txt",
+      "orig_num": 219
+    },
+    {
+      "id": "data-pyramid-diagram",
+      "index": 28,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "pyramid-diagram",
+      "name": {
+        "zh": "金字塔图",
+        "en": "Pyramid diagram"
+      },
+      "meaning": {
+        "zh": "由下往上叠起的层级",
+        "en": "Layers stacked from the base to the top"
+      },
+      "prompt": {
+        "zh": "用金字塔从下往上叠四层：停留、看完、互动、关注。",
+        "en": "Stack four layers from the bottom: stay, finish, reply, follow."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/220.txt",
+      "orig_num": 220
+    },
+    {
+      "id": "data-mind-map",
+      "index": 29,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "mind-map",
+      "name": {
+        "zh": "思维导图",
+        "en": "Mind map"
+      },
+      "meaning": {
+        "zh": "从中心向四周发散联想",
+        "en": "Ideas branching out from a central topic"
+      },
+      "prompt": {
+        "zh": "中心写「钩子」，两边伸出分支。",
+        "en": "Put Hook in the center and branch ideas to both sides."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/221.txt",
+      "orig_num": 221
+    },
+    {
+      "id": "data-flowchart",
+      "index": 30,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "flowchart",
+      "name": {
+        "zh": "流程图",
+        "en": "Flowchart"
+      },
+      "meaning": {
+        "zh": "用菱形分支一步步走完流程",
+        "en": "Steps you follow, with diamond-shaped decisions"
+      },
+      "prompt": {
+        "zh": "画剪辑流程：菱形问还拖吗，否就绕回去再剪一刀。",
+        "en": "Flow the edit. A diamond asks if it still drags, and No loops back for another cut."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/222.txt",
+      "orig_num": 222
+    },
+    {
+      "id": "data-cycle-diagram",
+      "index": 31,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "cycle-diagram",
+      "name": {
+        "zh": "循环图",
+        "en": "Cycle diagram"
+      },
+      "meaning": {
+        "zh": "箭头连成一圈，循环往复",
+        "en": "Arrows in a ring that keeps going round"
+      },
+      "prompt": {
+        "zh": "四步转一圈：写、拍、剪、发。",
+        "en": "A four-step cycle: write, shoot, cut, post."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/223.txt",
+      "orig_num": 223
+    },
+    {
+      "id": "data-fishbone-diagram",
+      "index": 32,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "fishbone-diagram",
+      "name": {
+        "zh": "鱼骨图",
+        "en": "Fishbone diagram"
+      },
+      "meaning": {
+        "zh": "以鱼骨的形状列出原因",
+        "en": "Causes laid out like the bones of a fish"
+      },
+      "prompt": {
+        "zh": "鱼骨图，鱼头写「掉粉」，骨上是原因。",
+        "en": "A fishbone with Drop at the head and causes along the bones."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/224.txt",
+      "orig_num": 224
+    },
+    {
+      "id": "data-scatter-plot",
+      "index": 33,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "scatter-plot",
+      "name": {
+        "zh": "散点图",
+        "en": "Scatter plot"
+      },
+      "meaning": {
+        "zh": "用点的分布看两个数字的关系",
+        "en": "Dots that show how two numbers relate"
+      },
+      "prompt": {
+        "zh": "横轴是时长，纵轴是完播，点出一条往上的趋势。",
+        "en": "Duration across, completion up, with a rising trend line."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/225.txt",
+      "orig_num": 225
+    },
+    {
+      "id": "data-bubble-chart",
+      "index": 34,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "bubble-chart",
+      "name": {
+        "zh": "气泡图",
+        "en": "Bubble chart"
+      },
+      "meaning": {
+        "zh": "用圆的大小表示第三个数字",
+        "en": "Circle size shows a third number"
+      },
+      "prompt": {
+        "zh": "五个选题：横轴难度，纵轴留人，泡泡大小是播放。",
+        "en": "Five topics. Difficulty across, retention up, bubble size for views."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/226.txt",
+      "orig_num": 226
+    },
+    {
+      "id": "data-heatmap",
+      "index": 35,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "heatmap",
+      "name": {
+        "zh": "热力图",
+        "en": "Heatmap"
+      },
+      "meaning": {
+        "zh": "用颜色深浅填充表格的格子",
+        "en": "Table cells shaded by their value"
+      },
+      "prompt": {
+        "zh": "七天、十二个时段的完播热力，深色是留得住的时候。",
+        "en": "Completion by weekday and hour. Darker cells are when people stay."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/227.txt",
+      "orig_num": 227
+    },
+    {
+      "id": "data-radar-chart",
+      "index": 36,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "radar-chart",
+      "name": {
+        "zh": "雷达图",
+        "en": "Radar chart"
+      },
+      "meaning": {
+        "zh": "用蛛网的形状比较多个项目",
+        "en": "A spider web that compares several items"
+      },
+      "prompt": {
+        "zh": "六项对比：钩子、节奏、字幕、声音、封面、结尾。自己的一块用蓝色。",
+        "en": "Six spokes: hook, pace, captions, sound, cover, ending. Ours is the blue shape."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/228.txt",
+      "orig_num": 228
+    },
+    {
+      "id": "data-gauge-chart",
+      "index": 37,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "gauge-chart",
+      "name": {
+        "zh": "仪表图",
+        "en": "Gauge chart"
+      },
+      "meaning": {
+        "zh": "用半圆表盘和指针显示达成率",
+        "en": "A half-circle dial and needle that show progress"
+      },
+      "prompt": {
+        "zh": "本周完播目标，指针摆过去，停在 72%。",
+        "en": "This week's completion target. The needle swings past and settles at 72%."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/229.txt",
+      "orig_num": 229
+    },
+    {
+      "id": "data-combo-chart",
+      "index": 38,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "combo-chart",
+      "name": {
+        "zh": "组合图（柱形图＋折线图）",
+        "en": "Combo chart (bar + line)"
+      },
+      "meaning": {
+        "zh": "柱形和折线叠在一张图里（左右两个刻度）",
+        "en": "Bars and a line on one chart, with two scales"
+      },
+      "prompt": {
+        "zh": "柱是播放，线是完播率，两套刻度。",
+        "en": "Bars for views, a line for completion rate, each with its own scale."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/230.txt",
+      "orig_num": 230
+    },
+    {
+      "id": "data-pictogram-chart",
+      "index": 39,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "pictogram-chart",
+      "name": {
+        "zh": "象形图（图标阵列）",
+        "en": "Pictogram chart (icon array)"
+      },
+      "meaning": {
+        "zh": "用人或物的图标数量表示比例",
+        "en": "A count of people or icons that shows a share"
+      },
+      "prompt": {
+        "zh": "十个人里三个人看完，这三个人变成蓝色。",
+        "en": "Ten people, three finish. Those three turn blue."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/231.txt",
+      "orig_num": 231
+    },
+    {
+      "id": "data-100-stacked-bar-chart",
+      "index": 40,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "100-stacked-bar-chart",
+      "name": {
+        "zh": "百分比堆积条形图",
+        "en": "100% stacked bar chart"
+      },
+      "meaning": {
+        "zh": "把条按比例分段，比较构成",
+        "en": "Bars split by percentage to compare the breakdown"
+      },
+      "prompt": {
+        "zh": "四个年龄段的完播构成，每条都铺满 100%。",
+        "en": "Completion mix for four age groups. Each bar totals 100%."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/232.txt",
+      "orig_num": 232
+    },
+    {
+      "id": "data-gantt-chart",
+      "index": 41,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "gantt-chart",
+      "name": {
+        "zh": "甘特图",
+        "en": "Gantt chart"
+      },
+      "meaning": {
+        "zh": "在日期刻度上用横条排出工作期间",
+        "en": "Bars on a date scale that show when each task runs"
+      },
+      "prompt": {
+        "zh": "八周做一条系列，五条任务横着排开。",
+        "en": "An eight-week series. Five tasks grow as bars."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/233.txt",
+      "orig_num": 233
+    },
+    {
+      "id": "data-timeline",
+      "index": 42,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "timeline",
+      "name": {
+        "zh": "时间轴",
+        "en": "Timeline"
+      },
+      "meaning": {
+        "zh": "在一条线上按时间顺序排列事件",
+        "en": "Events in order along one line"
+      },
+      "prompt": {
+        "zh": "一条口播的五拍：开场、钩子、干货、放大、关注。",
+        "en": "Five beats on one line: open, hook, tip, pop, follow."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/234.txt",
+      "orig_num": 234
+    },
+    {
+      "id": "data-funnel-chart",
+      "index": 43,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "funnel-chart",
+      "name": {
+        "zh": "漏斗图",
+        "en": "Funnel chart"
+      },
+      "meaning": {
+        "zh": "人数逐级减少的漏斗",
+        "en": "Numbers narrowing stage by stage"
+      },
+      "prompt": {
+        "zh": "从看到到关注，四层一条比一条短。",
+        "en": "From a view to a follow. Four stages, each shorter than the one above."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/235.txt",
+      "orig_num": 235
+    },
+    {
+      "id": "data-customer-journey-map",
+      "index": 44,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "customer-journey-map",
+      "name": {
+        "zh": "客户旅程地图",
+        "en": "Customer journey map"
+      },
+      "meaning": {
+        "zh": "并列各阶段的行为和心情起伏",
+        "en": "Actions and feelings at each stage"
+      },
+      "prompt": {
+        "zh": "观众从划到关注的五步，下面一条心情线。",
+        "en": "Five steps from the swipe to the follow, with a feeling line underneath."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/236.txt",
+      "orig_num": 236
+    },
+    {
+      "id": "data-treemap",
+      "index": 45,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "treemap",
+      "name": {
+        "zh": "矩形树图",
+        "en": "Treemap"
+      },
+      "meaning": {
+        "zh": "用方块大小表示整体的构成",
+        "en": "Rectangle sizes show the parts of a whole"
+      },
+      "prompt": {
+        "zh": "播放按选题切块，最大的一块颜色最深。",
+        "en": "Views split by topic. The biggest rectangle is the darkest."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/237.txt",
+      "orig_num": 237
+    },
+    {
+      "id": "data-swimlane-diagram",
+      "index": 46,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "swimlane-diagram",
+      "name": {
+        "zh": "泳道图",
+        "en": "Swimlane diagram"
+      },
+      "meaning": {
+        "zh": "按负责人分泳道排列步骤",
+        "en": "Lanes for each person or team split the steps"
+      },
+      "prompt": {
+        "zh": "观众、口播、剪辑三条泳道，从提问到成片。",
+        "en": "Lanes for the viewer, the host, and the edit, from the question to the cut."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/238.txt",
+      "orig_num": 238
+    },
+    {
+      "id": "data-chevron-process",
+      "index": 47,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "chevron-process",
+      "name": {
+        "zh": "V 形流程图",
+        "en": "Chevron process"
+      },
+      "meaning": {
+        "zh": "横向排列箭头形状的步骤",
+        "en": "Arrow-shaped steps in a row"
+      },
+      "prompt": {
+        "zh": "五天训练，五个箭头从左排到右。",
+        "en": "A five-day drill, five chevrons from left to right."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/239.txt",
+      "orig_num": 239
+    },
+    {
+      "id": "data-concentric-circle-diagram",
+      "index": 48,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "concentric-circle-diagram",
+      "name": {
+        "zh": "同心圆图",
+        "en": "Concentric circle diagram"
+      },
+      "meaning": {
+        "zh": "用嵌套的圆逐层缩小市场范围",
+        "en": "Nested circles that narrow down a market"
+      },
+      "prompt": {
+        "zh": "从外到里三层：所有观众、目标观众、会关注的人。",
+        "en": "Three rings, outside in: all viewers, the target viewers, the ones who follow."
+      },
+      "timing": {
+        "zh": "图在循环前半段组起来，大约 4.4 秒后淡出，5 秒回到空。",
+        "en": "The figure assembles in the first half of the loop, fades after about 4.4s, and is empty again at 5s."
+      },
+      "specs": [
+        {
+          "zh": "画在下巴以下的卡片里，大约 x 120–880、y 1168–1448，不挡脸。",
+          "en": "Drawn on a card below the chin, about x 120-880 and y 1168-1448, off the face."
+        },
+        {
+          "zh": "动作沿用 motion-prompt 的 diagram 原图，4.7 秒拉到 5 秒，配色改成钴蓝和米色。",
+          "en": "Motion follows the motion-prompt diagram original. The 4.7s cycle is stretched to 5s, in cobalt and cream."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/240.txt",
+      "orig_num": 240
+    },
+    {
+      "id": "motion-line-draw",
+      "index": 52,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "line-draw",
+      "orig_num": 4,
+      "name": {
+        "zh": "线条描绘",
+        "en": "Line Draw"
+      },
+      "meaning": {
+        "zh": "Trim Path 式描线，数据上涨和手绘圈都能表达。",
+        "en": "A rising line draws on, then a circle marks the peak."
+      },
+      "prompt": {
+        "zh": "播放量一路上涨 ↗  圈出：爆款点",
+        "en": "Draw a rising line and circle the hit."
+      },
+      "timing": {
+        "zh": "说到「一路上涨」时坐标轴先画（0.6s），折线紧接着从左往右画（约 1.2–1.5s，cubic ease-in-out），笔尖带一个黄色圆点；线画完箭头弹出（backOut）；之后在高点画一个手绘圈（0.6s）。退场时从起点一端反向擦除。",
+        "en": "Axes first, then the line, then the arrow and the circle. Erase from the start."
+      },
+      "specs": [
+        {
+          "zh": "原卡是横向折线图。竖屏放在胸口下方：图表区 x 96–860、y 1040–1440（约 760×400px），线宽按比例加粗到 14–16px。若要叠加在人物上做手绘下划线/圈关键词，放在字幕关键词下方 y 1180–1300。人脸区域（y 300–900）不画。",
+          "en": "Chart box about x 96-860, y 1040-1440. Off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/004.txt"
+    },
+    {
+      "id": "motion-count-up",
+      "index": 55,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "count-up",
+      "orig_num": 7,
+      "name": {
+        "zh": "数字滚动",
+        "en": "Count-up"
+      },
+      "meaning": {
+        "zh": "数据强调的经典手法。",
+        "en": "A number counts up and lands with a small bounce."
+      },
+      "prompt": {
+        "zh": "↑ 2,480 条口播 已自动剪完",
+        "en": "Count up to 2,480 talks cut."
+      },
+      "timing": {
+        "zh": "说到数字时开始：0→目标值，约 1.5–2.5s，先快后慢（1−(1−p)^4）；到位瞬间颜色由白变黄并轻微弹一下（1+0.07·e^(−7t)·cos(15t)）；左侧上升箭头从 0.35s 弹入，滚动期间上下抖动；底部进度条同步填充。",
+        "en": "Fast then slow, about 2.3s. The number shifts color and bounces when it lands."
+      },
+      "specs": [
+        {
+          "zh": "竖屏放胸口下方居中：数字字号 140–200px，区域 x 120–860、y 1040–1300；箭头圆标直径约 90px 放数字左侧；进度条约 560×16px 放数字下方 y 1320–1360。数字用等宽数字、右对齐，防止位数变化时左右跳动。",
+          "en": "Tabular digits, right aligned, with an arrow and a bar below the chin."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/007.txt"
+    },
+    {
+      "id": "motion-overshoot",
+      "index": 58,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "overshoot",
+      "orig_num": 10,
+      "name": {
+        "zh": "过冲回弹",
+        "en": "Overshoot"
+      },
+      "meaning": {
+        "zh": "仪表本身是图形；过冲曲线也可复用到其他入场。",
+        "en": "A gauge needle shoots past the mark, then settles."
+      },
+      "prompt": {
+        "zh": "完成度 100%！指针冲过头再弹回",
+        "en": "Overshoot a 100% gauge, then settle."
+      },
+      "timing": {
+        "zh": "说到「100%」或「拉满」时指针从 0 出发，约 0.3s 后冲过目标约 25%，再振荡回到目标；超出部分弧线涂成珊瑚色，目标位置有黄色刻度。退场时指针回 0 并略微越过 0。",
+        "en": "The needle passes the target by about a quarter, then oscillates home."
+      },
+      "specs": [
+        {
+          "zh": "原卡是半圆仪表（半径 128）。竖屏放胸口下方：仪表直径约 520px，圆心在 (486, 1400)，弧顶约 y 1140，底边 ≤1460，整体 x 220–760。也可用在标题/贴纸入场的位移或缩放上（冲过头再回弹），此时不需要仪表图形。",
+          "en": "Gauge centered near (486, 1400), below the chin."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/010.txt"
+    },
+    {
+      "id": "lp3-split-flap-display",
+      "index": 181,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "split-flap-display",
+      "orig_num": 255,
+      "name": {
+        "zh": "翻牌显示",
+        "en": "Split-flap board"
+      },
+      "meaning": {
+        "zh": "价格字牌从 399 翻到 299、199，再翻到 99。",
+        "en": "Price flaps step from 399 to 299, 199, then 99."
+      },
+      "prompt": {
+        "zh": "价格一路翻下来",
+        "en": "The price flaps down."
+      },
+      "timing": {
+        "zh": "0.45、1.9、3.4 秒各翻一次，字与字错开 0.045 秒。",
+        "en": "Flips at 0.45s, 1.9s and 3.4s. Characters are 0.045s apart."
+      },
+      "specs": [
+        {
+          "zh": "6 块 90×130 的字牌，x 72、y 1088。数字用 Noto Sans Mono。",
+          "en": "Six 90 by 130 flaps at y 1088. Digits use Noto Sans Mono."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/255.txt"
+    },
+    {
+      "id": "ui-segmented-control",
+      "index": 202,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "segmented-control",
+      "orig_num": 60,
+      "name": {
+        "zh": "分段切换＋柱状图",
+        "en": "Segmented control with bars"
+      },
+      "meaning": {
+        "zh": "日、周、月来回切，下面七根柱子跟着变高。",
+        "en": "Day, week and month trade places, and the seven bars change height with them."
+      },
+      "prompt": {
+        "zh": "按日、按周、按月，趋势不一样。",
+        "en": "By day, by week, by month, the shape changes."
+      },
+      "timing": {
+        "zh": "0.65 秒到周，1.9 秒到月，3.15 秒回到日。",
+        "en": "Week lands at 0.65s, month at 1.9s, and day returns at 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "分段条 600×80，x 72、y 980。柱宽 60，最高约 300px。数字是自拟的。",
+          "en": "The bar is 600 by 80 at y 980. Columns are 60 wide and about 300px tall. The numbers are made up."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/060.txt"
+    },
+    {
+      "id": "ui-range-slider",
+      "index": 204,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "range-slider",
+      "orig_num": 62,
+      "name": {
+        "zh": "范围滑块",
+        "en": "Range slider"
+      },
+      "meaning": {
+        "zh": "两头把手把预算收到建议的区间，数字跟着变。",
+        "en": "Two handles pull the budget into the suggested span, and the numbers update."
+      },
+      "prompt": {
+        "zh": "预算从 1000 收到 3000，再到 8000。",
+        "en": "The budget moves from 1000 toward 3000 and 8000."
+      },
+      "timing": {
+        "zh": "左手 0.65 秒拉到 0.3，右手 1.9 秒拉到 0.8，3.4 秒起回。",
+        "en": "The left handle reaches 0.3 at 0.65s, the right reaches 0.8 at 1.9s, and both return at 3.4s."
+      },
+      "specs": [
+        {
+          "zh": "轨道 x 120–860、y 1208。单位在中文里用元。",
+          "en": "The track runs from x 120 to 860 at y 1208. Chinese copy uses yuan."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/062.txt"
+    },
+    {
+      "id": "ui-stepper",
+      "index": 205,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "stepper",
+      "orig_num": 63,
+      "name": {
+        "zh": "数字步进器",
+        "en": "Number stepper"
+      },
+      "meaning": {
+        "zh": "加号连点三次，数字从 1 弹到 4，再减回 1。",
+        "en": "Three taps on plus pop the number from 1 to 4, then minus brings it back to 1."
+      },
+      "prompt": {
+        "zh": "数量从 1 加到 4，再减回去。",
+        "en": "The count goes from 1 to 4, then back to 1."
+      },
+      "timing": {
+        "zh": "0.65、1.15、1.65 秒加，2.6、3.1、3.55 秒减。",
+        "en": "Plus lands at 0.65, 1.15 and 1.65s. Minus lands at 2.6, 3.1 and 3.55s."
+      },
+      "specs": [
+        {
+          "zh": "盒子 480×120，x 300、y 1100。数字 72px。",
+          "en": "The box is 480 by 120 at x 300, y 1100. The digit is 72px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/063.txt"
+    },
+    {
+      "id": "ui-step-indicator",
+      "index": 210,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "step-indicator",
+      "orig_num": 68,
+      "name": {
+        "zh": "步骤进度条",
+        "en": "Step indicator"
+      },
+      "meaning": {
+        "zh": "四步从填信息走到完成，蓝线一步一步长出来。",
+        "en": "Four steps move from info to done, and the blue line grows with each tap."
+      },
+      "prompt": {
+        "zh": "填信息、检查、付款、完成。已经走到后面几步。",
+        "en": "Info, check, pay, done. The line is already a few steps in."
+      },
+      "timing": {
+        "zh": "0.65、1.5、2.35 秒各进一步，蓝线 0.3 秒长一截。",
+        "en": "Taps land at 0.65, 1.5 and 2.35s. The line grows for 0.3s each time."
+      },
+      "specs": [
+        {
+          "zh": "四个圆半径 28，y 1080，间距约 253px。按钮在 y 1380。",
+          "en": "Four circles of radius 28 sit at y 1080, about 253px apart. The button is at y 1380."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/068.txt"
+    },
+    {
+      "id": "sc-bezier-source-converge-merge",
+      "index": 222,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "bezier-source-converge-merge",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "多源曲线汇聚吞并",
+        "en": "Bezier Source Converge Merge"
+      },
+      "meaning": {
+        "zh": "四个来源，合成同一期节目",
+        "en": "The bezier Source Converge Merge move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "四个来源，合成同一期节目",
+        "en": "Show Bezier Source Converge Merge on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.3s 四条贝塞尔曲线错峰由左向右 draw-on；1.3–3.0s 节点沿自己的曲线滑向汇聚点并三段式加速缩小到消失，强调色数据包全程沿路径滑行；3.0–3.6s 曲线从左端反向擦除，只留汇聚点标志；停留到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-chart-live-moves",
+      "index": 232,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "chart-live-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "活体图表三式（示波流／点阵重组／轴爆表）",
+        "en": "Chart Live Moves"
+      },
+      "meaning": {
+        "zh": "本期播放量，已经冲到 3.8 万",
+        "en": "The chart Live Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "本期播放量，已经冲到 3.8 万",
+        "en": "Show Chart Live Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 示波流：0.3–4.4s 曲线在右端实时写入，2.2s 一次突发尖峰；B 点阵重组：0.3–3.6s 点群三幕迁徙聚成数字；C 轴爆表：0.3–3.8s 新值冲出画框逼 y 轴重标；选一式使用，停到 4.8s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-countdown-arc-scatter",
+      "index": 237,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "countdown-arc-scatter",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "倒计时弧形表盘落成标题",
+        "en": "Countdown Arc Scatter"
+      },
+      "meaning": {
+        "zh": "5 分钟，学会一个新剪法",
+        "en": "The countdown Arc Scatter move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "5 分钟，学会一个新剪法",
+        "en": "Show Countdown Arc Scatter on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.5s 九个数字沿弧线整盘扫过约 96°，1.5s 后减速急停，“5”停在弧顶；1.5–2.0s “5”平移落位成标题首字，其余数字带模糊原地散去；2.0–3.2s 标题余下的词逐词模糊淡入，末词转强调色；停留到 4.5s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-gauge-readout-moves",
+      "index": 248,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "gauge-readout-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "仪表读数两式（满弧扫针／滚带定针）",
+        "en": "Gauge Readout Moves"
+      },
+      "meaning": {
+        "zh": "热度指数 87",
+        "en": "The gauge Readout Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "热度指数 87",
+        "en": "Show Gauge Readout Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 满弧扫针：0.3–1.0s 三个表盘指针甩满 270°，扫过刻度点亮，1.0–2.2s 弹簧回落到真值，错峰成波浪；2.2s 同帧弹出数值；B 滚带定针：0.3–3.4s 刻度带从右滚过固定指针并冲刺刹车；选一式；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-timeline-travel",
+      "index": 307,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "timeline-travel",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "时间轴横移掠过刻度",
+        "en": "Timeline Travel"
+      },
+      "meaning": {
+        "zh": "2023 起步，2024 增长，2026 到今天",
+        "en": "The timeline Travel move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "2023 起步，2024 增长，2026 到今天",
+        "en": "Show Timeline Travel on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.0s 缓起；1.0–2.6s 冲刺，刻度依次掠过，每过一格对应卡片从刻度线上 spring 弹立并短停（约 0.2s）；2.6–3.6s 急刹；3.6–4.6s 末刻度推近 1.1 倍并停住。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-009",
+      "index": 328,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "009",
+      "orig_num": 9,
+      "scene": "竖屏",
+      "name": {
+        "zh": "绿屏终端复利曲线",
+        "en": "Green terminal board, compound interest"
+      },
+      "meaning": {
+        "zh": "「每月存 1000，十年后是多少？」曲线涨到「¥16 万」，对比条「只存不投：12 万」",
+        "en": "The green terminal board, compound interest card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「每月存 1000，十年后是多少？」曲线涨到「¥16 万」，对比条「只存不投：12 万」",
+        "en": "Show Green terminal board, compound interest on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 空图表卡与闪烁光标；0.4–1.3s 坐标轴画出，竖向光条从左扫到右；1.3–4s 绿色曲线沿时间向右生长，曲线下方深绿填充，顶端数字用计数滚动；4–5s 对比条出现并停住。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-109",
+      "index": 350,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "109",
+      "orig_num": 109,
+      "scene": "竖屏",
+      "name": {
+        "zh": "漫画格＋K 线图",
+        "en": "Manga chart"
+      },
+      "meaning": {
+        "zh": "「三天涨了 40%」→ 大阴线、大阳线，数字「+40%」砸出",
+        "en": "The manga chart card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「三天涨了 40%」→ 大阴线、大阳线，数字「+40%」砸出",
+        "en": "Show Manga chart on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 四格边框极快画出，速度线放射，标题砸入；0.4–1s 网点从角落铺开，坐标轴出现；1–2.6s 小蜡烛逐根长出；2.6–4s 最后一根绿色大阳线冲出格外；4–5s 数字弹跳。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-124",
+      "index": 356,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "124",
+      "orig_num": 124,
+      "scene": "竖屏",
+      "name": {
+        "zh": "水墨记分牌",
+        "en": "Ink scoreboard"
+      },
+      "meaning": {
+        "zh": "电视比分牌样式：「A 队 3 : 2 B 队」，角标「LIVE」，计时 02:41",
+        "en": "The ink scoreboard card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "电视比分牌样式：「A 队 3 : 2 B 队」，角标「LIVE」，计时 02:41",
+        "en": "Show Ink scoreboard on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 比分牌自左滑入，计时每秒跳字；1–2s 队名逐字盖章；2–3s 比分数字砸下并溅出墨线；3–5s 角标 LIVE 红点闪烁。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-127",
+      "index": 357,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "127",
+      "orig_num": 127,
+      "scene": "竖屏",
+      "name": {
+        "zh": "年画风血条任务",
+        "en": "Dong Ho prints with a health bar"
+      },
+      "meaning": {
+        "zh": "血条「HP」和「EXP 20%」，「任务：学会三个技巧」，金币掉进槽里",
+        "en": "The dong Ho prints with a health bar card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "血条「HP」和「EXP 20%」，「任务：学会三个技巧」，金币掉进槽里",
+        "en": "Show Dong Ho prints with a health bar on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 标题像木版一样压下，血条满，EXP 20%；1–1.6s 第二行标题压下；1.6–3.2s 三枚金币依次落入槽中，每次 EXP 条涨一段；3.2–5s 任务清单打钩。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-thong-tin-do-hoa",
+      "index": 366,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "thong-tin-do-hoa",
+      "orig_num": 3,
+      "scene": "竖屏",
+      "name": {
+        "zh": "信息图表型口播",
+        "en": "Info graphics heavy"
+      },
+      "meaning": {
+        "zh": "「价格 3999，比去年便宜 500，性能涨 30%」",
+        "en": "The info graphics heavy card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「价格 3999，比去年便宜 500，性能涨 30%」",
+        "en": "Show Info graphics heavy on the vertical presenter."
+      },
+      "timing": {
+        "zh": "数字出现时对应图表立即长出：0.8s 计数器，2s 柱状图，3.5s 对比条。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-review-san-pham",
+      "index": 370,
+      "group": "data",
+      "kind": "overlay",
+      "orig_id": "review-san-pham",
+      "orig_num": 7,
+      "scene": "竖屏",
+      "name": {
+        "zh": "产品测评（价签＋参数表）",
+        "en": "Product review"
+      },
+      "meaning": {
+        "zh": "「这台 3999，电池 5000 毫安，值得买」",
+        "en": "The product review card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「这台 3999，电池 5000 毫安，值得买」",
+        "en": "Show Product review on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0.5s 价签弹出；2s 参数表一行行出现；4s 结论贴纸「值得买」砸下。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    }
+  ]
+}

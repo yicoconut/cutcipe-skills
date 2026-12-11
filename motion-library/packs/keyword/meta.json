@@ -1,0 +1,1014 @@
+{
+  "items": [
+    {
+      "id": "keyword-burst",
+      "index": 6,
+      "kind": "overlay",
+      "name": {
+        "zh": "关键词爆发",
+        "en": "Keyword burst"
+      },
+      "meaning": {
+        "zh": "平时是普通字幕，说到关键词时那个词在字幕条里放大，背后短促迸出几道射线。",
+        "en": "A normal caption until the keyword. That word then scales up inside the bar and throws a short burst of rays."
+      },
+      "prompt": {
+        "zh": "关键词用爆发强调。只放大样片里的关键词，射线落在字幕条附近，不要盖到脸上。",
+        "en": "Emphasize the keyword with a burst. Scale only that word and keep the rays next to the caption bar, off the face."
+      },
+      "timing": {
+        "zh": "爆发落在第三句，大约 2.7–3.85 秒，关键词在这句后段。",
+        "en": "The burst sits on line three, about 2.7–3.85s, with the keyword in the back half of that line."
+      },
+      "specs": [
+        {
+          "zh": "关键词峰值 1.45 倍，射线 0.35 秒内消退",
+          "en": "Keyword peaks at 1.45x, rays fade within 0.35s"
+        },
+        {
+          "zh": "其余时间显示当前句的普通字幕",
+          "en": "Other moments show the current line as a plain caption"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "keyword-underline",
+      "index": 7,
+      "kind": "overlay",
+      "name": {
+        "zh": "下划线强调",
+        "en": "Underline emphasis"
+      },
+      "meaning": {
+        "zh": "一句字幕坐下之后，一条黄色下划线从左扫到右。扫到关键词那句时线更粗。",
+        "en": "After a line lands, a yellow underline sweeps left to right. The keyword line gets a thicker stroke."
+      },
+      "prompt": {
+        "zh": "用下划线强调。0.35 秒从左扫到右，关键词那句线宽加倍。",
+        "en": "Use an underline sweep. 0.35s left to right, and double the weight on the keyword line."
+      },
+      "timing": {
+        "zh": "每句开始后 0.12 秒起扫，第三句用粗线。",
+        "en": "Start the sweep 0.12s into each line. Use the thick stroke on line three."
+      },
+      "specs": [
+        {
+          "zh": "普通线宽 8px，强调线宽 16px，颜色 #FFE55C",
+          "en": "8px normally, 16px on the keyword line, color #FFE55C"
+        },
+        {
+          "zh": "线在字的下方，仍在安全区内",
+          "en": "The stroke sits under the words and inside the safe zone"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "keyword-tracking",
+      "index": 8,
+      "kind": "overlay",
+      "name": {
+        "zh": "字距展开",
+        "en": "Tracking emphasis"
+      },
+      "meaning": {
+        "zh": "当前句从挤在一起的字距展开到正常字距，关键词那句展开得更明显。",
+        "en": "The current line opens from tight tracking to normal tracking. The keyword line opens further."
+      },
+      "prompt": {
+        "zh": "用字距展开做强调。入场 0.4 秒从负字距回到 0，不要换字号去假装字距。",
+        "en": "Emphasize with tracking. Over 0.4s, open from negative tracking back to 0. Do not fake it by only changing the font size."
+      },
+      "timing": {
+        "zh": "每句开头 0.4 秒完成展开。",
+        "en": "Finish the open in the first 0.4s of each line."
+      },
+      "specs": [
+        {
+          "zh": "起始字距约 -18px，结束 0",
+          "en": "Start near -18px tracking and end at 0"
+        },
+        {
+          "zh": "展开曲线 easeOut",
+          "en": "Ease with easeOut"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Letter-spacing"
+    },
+    {
+      "id": "motion-burst",
+      "index": 51,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "burst",
+      "orig_num": 3,
+      "name": {
+        "zh": "放射爆发",
+        "en": "Burst"
+      },
+      "meaning": {
+        "zh": "强调触发瞬间，适合兴奋口播的情绪点。",
+        "en": "A keyword bursts with a ring and sparks."
+      },
+      "prompt": {
+        "zh": "❤️ 太香了！",
+        "en": "Burst the words So good! with a yellow ring and short rays."
+      },
+      "timing": {
+        "zh": "关键词出口前 0.2s 先做预备（主体缩到 0.7）；说到关键词的瞬间触发：主体弹簧回到 1，黄色圆环 0.6s 内半径扩大并变细，10 根放射短线和 10 个圆点向外飞出，0.7s 内全部消失。",
+        "en": "Anticipation for 0.2s, then the burst clears within 0.7s."
+      },
+      "specs": [
+        {
+          "zh": "原卡中心是爱心。竖屏把爆发中心放在关键词花字或爱心贴纸的中心，建议胸口下方 y 1050–1300、x 300–680（居中偏左，避免右侧按钮）。爆发半径最大约 220px，要保证不越出 x 72/900 和 y 1480。主体换成关键词「太香了！」（字号 80–110px）或爱心图标。",
+          "en": "Center near (486, 1200). Rays stay inside x 72-900 and above y 1480."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/003.txt"
+    },
+    {
+      "id": "motion-kinetic-typography",
+      "index": 56,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "kinetic-typography",
+      "orig_num": 8,
+      "name": {
+        "zh": "动态文字",
+        "en": "Kinetic Typography"
+      },
+      "meaning": {
+        "zh": "按词义做动作，适合兴奋口播的关键词。",
+        "en": "One keyword at a time: stretch, bounce, spin, slam."
+      },
+      "prompt": {
+        "zh": "「拉满」「弹起来」「转一圈」「咚！」",
+        "en": "Play four keyword moves: stretch, bounce, spin, slam."
+      },
+      "timing": {
+        "zh": "每个词跟着口播重音出现，每个约 1.0–1.2s：拉伸词横向 0.3→1 弹簧；弹跳词逐字错开 0.1s 跳起 78px 并在落地压扁 16%；旋转词逐字错开 0.12s 从 −360° 转正；砸落词从 3.4 倍在 0.18s 内砸到 1 倍，随后左右抖 10px、竖向压扁 20%，放射 8 根线。每个词退场 0.2s 上移淡出。",
+        "en": "Each word lasts about 1.15s and leaves upward."
+      },
+      "specs": [
+        {
+          "zh": "原卡四个日文词轮播。竖屏一次只显示一个关键词，放胸口区居中 x 120–860、y 1080–1320，字号 110–160px 粗体。砸落词的放射线半径控制在 260px 内，不越出 x 72/900。兴奋语气下优先用“砸落”和“弹跳”。",
+          "en": "One word at a time on the chest. Rays stay inside the safe zone."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/008.txt"
+    },
+    {
+      "id": "motion-easing",
+      "index": 57,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "easing",
+      "orig_num": 9,
+      "name": {
+        "zh": "关键词飞入",
+        "en": "Keyword Fly-in (Ease-in-out)"
+      },
+      "meaning": {
+        "zh": "按项目经理意见改为单一的关键词飞入效果，直接复用原缓动曲线和速度拉伸/残影表现。",
+        "en": "A keyword flies in on a steep ease-in-out, with speed lines."
+      },
+      "prompt": {
+        "zh": "「3 秒出片！」从画面左侧飞入",
+        "en": "Fly in the words 3 seconds! on cubic-bezier(.86, 0, .14, 1)."
+      },
+      "timing": {
+        "zh": "说到关键词「3 秒」的同时开始飞入：0.6s 内从左侧画面外飞到停留位，cubic-bezier(.86, 0, .14, 1)（慢起—中间很快—慢停到位，无过冲）；停留约 1.2s；句末 0.3s 用同一条曲线反向飞出左侧，或原地 0.25s 淡出。",
+        "en": "Fly 0.6s, hold 1.2s, then fly back out in 0.3s."
+      },
+      "specs": [
+        {
+          "zh": "去掉原卡的双轨道教学对比（「一定」「緩急」标签和匀速方块都不要），只保留下轨那条缓动曲线，用来做关键词花字的飞入。缓动曲线：cubic-bezier(.86, 0, .14, 1)，原代码为 EZ = bez(.86, 0, .14, 1)。时长：飞入 0.6s（原卡单程 1.55s，竖屏口播节奏更快，可在 0.5–0.8s 内调）。位移量：从画面左侧外 x = −文字宽度 飞到停留位，停留位中心约 (486, 1200)，位于胸口区；横向位移约 700–900px。速度表现（沿用原卡下轨）：按当前速度比例做横向拉伸，最多 1.5 倍、竖向压到 0.8 倍（原式 sx = 1 + 0.5·vn，sy = 1 − 0.2·vn，vn = 速度/3.6 截到 0–1）；身后 3 条速度线（最长约 150px，黄/珊瑚/黄）和 4 个残影，每个残影滞后 0.035s，透明度约 0.06–0.22。字号 110–150px 粗体，加描边保证在米色毛衣上可读；飞入过程中文字右边缘不超过 x 900，底部不超过 y 1480，不进入 y 300–900 的脸部。",
+          "en": "Travel about 760px. Stretch with speed, three speed lines, four ghosts. Stay off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/009.txt"
+    },
+    {
+      "id": "motion-glitch",
+      "index": 70,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "glitch",
+      "orig_num": 23,
+      "name": {
+        "zh": "故障风",
+        "en": "Glitch"
+      },
+      "meaning": {
+        "zh": "文字故障可透明叠加；避免全屏亮度闪烁。",
+        "en": "The keyword slices and splits color, without a full-frame flash."
+      },
+      "prompt": {
+        "zh": "「卡？不存在的！」",
+        "en": "Glitch the words No lag! in steps."
+      },
+      "timing": {
+        "zh": "说到「卡」或转折词时触发 0.6–0.8s 的故障：每 0.14s 换一个固定的错位状态（阶梯式，非平滑）；珊瑚色副本左移 7–16px、青色副本右移，2–4 条横切片左右错位 18–64px，3 条彩色小横条随机出现。背景亮度不变，不做全屏闪烁。",
+        "en": "A new offset every 0.14s for under a second. No full-frame flash."
+      },
+      "specs": [
+        {
+          "zh": "原卡只对文字做故障。竖屏把故障用在关键词花字上，放胸口区 x 120–860、y 1080–1320，字号 110–150px。切片错位最大 64px（卡尺寸），竖屏可放大到 100px，但要保证文字不越出 x 72/900。若对人物画面整体做故障则为 footage，会破坏口型观感，不建议。",
+          "en": "Text on the chest. Slice shift stays inside x 72-900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/023.txt"
+    },
+    {
+      "id": "motion-impact-shake",
+      "index": 71,
+      "group": "keyword",
+      "kind": "footage",
+      "orig_id": "impact-shake",
+      "orig_num": 24,
+      "name": {
+        "zh": "砸落震屏",
+        "en": "Impact Shake"
+      },
+      "meaning": {
+        "zh": "重音强调，兴奋口播适用；震屏会变换人物画面，故 kind=footage。",
+        "en": "A title board drops and the whole frame shakes."
+      },
+      "prompt": {
+        "zh": "「重磅！」标题板从天而降",
+        "en": "Drop a title board and shake the frame."
+      },
+      "timing": {
+        "zh": "说到重音词时标题板从画面上方加速落下（cubic ease-in，约 0.3s，下落中竖向拉伸 1.12），落地瞬间整幅画面震动 1.1s（x 15px、y 11px、旋转约 1.1°，指数衰减），板子被压扁最多 22% 后回弹，地面溅起冲击线和灰尘。",
+        "en": "Fall in about 0.3s, then shake for about 1.1s while the board squashes."
+      },
+      "specs": [
+        {
+          "zh": "原卡标题板 250×100。竖屏标题板约 640×240px，落点在胸口下方 y 1100–1360 居中（x 166–806），文字 120–150px。震屏作用于整幅人物画面：幅度按比例放大到 x≈30px、y≈22px，画面需预先放大约 4% 防止露出边缘。冲击线和灰尘画在板子落点两侧，控制在安全区内。",
+          "en": "Board about 640x240 on the chest. Frame scale about 1.04 so the shake stays filled."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/024.txt"
+    },
+    {
+      "id": "motion2-anticipation",
+      "index": 72,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "anticipation",
+      "orig_num": 121,
+      "name": {
+        "zh": "蓄力预备（反向蓄力）",
+        "en": "Anticipation (Wind-up)"
+      },
+      "meaning": {
+        "zh": "预备动作可以完整套在花字/贴纸入场上，单段无声口播里看得清楚。",
+        "en": "The word winds up to the left, then springs into place."
+      },
+      "prompt": {
+        "zh": "3秒出片！",
+        "en": "Wind up 3 seconds!, then pop it in."
+      },
+      "timing": {
+        "zh": "关键词『3秒』开口前约 0.3–0.4s 开始蓄力（原版蓄力 0.2–0.95s，太长，竖屏压到 0.3s），说到『3秒』的同时弹出入场（0.25–0.4s，backOut 轻微过冲），落地后挤压回弹约 0.2s，停留到句末，0.3s 缩小淡出。",
+        "en": "Wind up 0.3s, pop 0.35s, settle 0.2s, then fade."
+      },
+      "specs": [
+        {
+          "zh": "把原版的珊瑚色方块角色换成花字『3秒出片！』。放在胸前下方：花字中心约 (486, 1180)，字号 120–150px，加粗，黄底黑字或白字黑描边，整体宽度 ≤ 760px（x 72–830）。入场前先向左后拉 60–80px，横向压到 1.2、纵向压到 0.78、向后倾约 0.15rad；弹出时向右冲到落点并拉长（横向最大 1.5、纵向 0.72），身后 3 条黄色速度线。这里是往左蓄力、往右弹，不往下走，避免掉进底部 440px。人脸在 y 300–900，胸部 y 1000–1480 是毛衣，对比足够，不挡脸。原版横版里左右往返两次，竖屏只做一次。",
+          "en": "One pass. Yellow plate, three speed lines, off the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/121.txt"
+    },
+    {
+      "id": "motion2-bounce",
+      "index": 74,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "bounce",
+      "orig_num": 123,
+      "name": {
+        "zh": "弹跳落地",
+        "en": "Bounce In (Drop & Settle)"
+      },
+      "meaning": {
+        "zh": "弹跳落地",
+        "en": "The phrase drops, squashes, and settles in a few bounces."
+      },
+      "prompt": {
+        "zh": "省下 2 小时",
+        "en": "Drop Save 2 hours onto the chest."
+      },
+      "timing": {
+        "zh": "在说到『省下』时从上方落下，第一次落地卡在『2 小时』这个词上，之后弹 3–4 下越弹越低，约 1.2–1.5s 停稳（原版重力 1900px/s²，每次反弹保留 56% 速度，反弹速度 < 35px/s 就停），句末用 backIn 缩小消失。",
+        "en": "First landing about 0.4s after the drop, then smaller bounces."
+      },
+      "specs": [
+        {
+          "zh": "花字『省下 2 小时』做成带圆角底的贴纸，约 560×170px，从画面上方 y≈300 一带（头顶上方的背景处）落到胸前 y≈1150；下落起点只经过一瞬间，不会长时间挡脸。竖屏落差比原版（190px）大，重力按比例放大，让第一次落地在 0.4s 左右。每次落地前后 0.045s 横向变宽、纵向压扁（最大 0.4），落地速度大时左右弹两道白色短线。水平方向可以稍微从左往右挪 80–120px。落点在人脸下方、底部 440px 以上。",
+          "en": "Plate about 560x170. White ticks on a hard landing."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/123.txt"
+    },
+    {
+      "id": "motion2-text-scramble",
+      "index": 80,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "text-scramble",
+      "orig_num": 129,
+      "name": {
+        "zh": "乱码解码字幕",
+        "en": "Text Scramble (Decode Reveal)"
+      },
+      "meaning": {
+        "zh": "乱码解码字幕",
+        "en": "Glyphs scramble, then lock left to right."
+      },
+      "prompt": {
+        "zh": "AI自动剪辑",
+        "en": "Decode AI auto cut one character at a time."
+      },
+      "timing": {
+        "zh": "标题『AI自动剪辑』在开头钩子句说出时开始解码：乱码先闪约 0.3s，然后从左到右每个字间隔约 0.15s 锁定，6 个字约 1.0s 全部锁定；每个字刚锁定时变黄 0.2s 再回白，并弹一下（缩放 1+0.2·e^(−14t)）。停留到句末。",
+        "en": "0.3s of scramble, then a lock every 0.15s."
+      },
+      "specs": [
+        {
+          "zh": "6 个中文字，等宽排布，字号 110–140px。位置：胸前下方，文字中心 y≈1180，整体宽度 ≤ 800px（x 90–890）。未锁定的格子每 0.06s 换一个随机字符（A–Z 去掉 I、O，0–9，#$%&@?），薄荷绿 75%；每个字下方一条小横杠，已锁定蓝色、下一个要锁定黄色。中文版乱码字符仍用字母数字符号，对比更强。原版 2.35s 换一个词（HELLO→WORLD），竖屏 5s 只做一次。",
+          "en": "Unlocked glyphs are latin symbols. One pass."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/129.txt"
+    },
+    {
+      "id": "motion2-variable-font-animation",
+      "index": 83,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "variable-font-animation",
+      "orig_num": 132,
+      "name": {
+        "zh": "字重渐变（可变字体）",
+        "en": "Variable Font Weight Animation"
+      },
+      "meaning": {
+        "zh": "字体：原包用 system-ui 直接设 100–900 字重，仓库未附带字体文件。中文需要带 wght 轴的可变字体，改用 OFL 的思源黑体可变版（Noto Sans SC Variable）；引擎不支持可变字体时，用 3–4 个静态字重交叉淡化近似。",
+        "en": "The word shifts from thin to black weight."
+      },
+      "prompt": {
+        "zh": "超快！",
+        "en": "Ease Fast! from weight 100 to 900."
+      },
+      "timing": {
+        "zh": "说到强调词『超快』时，字重从 100 在 0.6–1s 内渐变到 900（原版用余弦往返，两端缓），保持 0.8s，然后可以回到细体或直接淡出。",
+        "en": "0.8s ease, hold, then ease back. No slider."
+      },
+      "specs": [
+        {
+          "zh": "大字『超快！』，字号 180–240px，放在胸前 y≈1150，居中。字重 100→900 平滑变化。原版下方的『细—太』滑杆和字重数字是演示 UI，竖屏删掉。字体要求：必须是可变字体，且中文可变字体要有 wght 轴，建议用思源黑体可变版（Noto Sans SC Variable，OFL）；如果引擎不支持可变字体，就在 3–4 个静态字重之间做交叉淡化近似。",
+          "en": "Chinese uses the Noto Sans SC weight axis."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/132.txt"
+    },
+    {
+      "id": "lp-highlighter-animation",
+      "index": 126,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "highlighter-animation",
+      "orig_num": 80,
+      "name": {
+        "zh": "荧光笔划重点",
+        "en": "Highlighter swipe"
+      },
+      "meaning": {
+        "zh": "字幕关键词后面拉出一条亮黄线。",
+        "en": "A yellow bar draws behind the keyword in the caption."
+      },
+      "prompt": {
+        "zh": "这个方法，能让你的剪辑效率提升 3 倍",
+        "en": "This method makes the edit 3x faster."
+      },
+      "timing": {
+        "zh": "第一处约 0.85 秒起 0.8 秒画完，第二处约 2.55 秒再画，句末淡出。",
+        "en": "The first swipe starts near 0.85s and draws over 0.8s. A second swipe starts near 2.55s."
+      },
+      "specs": [
+        {
+          "zh": "字幕在 y 1220 一带，x 不超过 900。线高 24px，颜色 #FFD84D，画在字后面。",
+          "en": "Captions around y 1220, left of x 900. The bar is 24px and #FFD84D, behind the type."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/080.txt"
+    },
+    {
+      "id": "lp-underline-animation",
+      "index": 132,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "underline-animation",
+      "orig_num": 86,
+      "name": {
+        "zh": "下划线划出",
+        "en": "Underline draw-on"
+      },
+      "meaning": {
+        "zh": "关键词下面的橙线从左画出，再说完从左收回。",
+        "en": "An orange line draws under the keyword, then retracts from the left."
+      },
+      "prompt": {
+        "zh": "先别急着加特效，先把节奏剪对",
+        "en": "Do not rush the effects. Cut the pace right."
+      },
+      "timing": {
+        "zh": "0.3 秒从左画出，说完后 0.3 秒左端向右收回。两个词依次来。",
+        "en": "Draws on in 0.3s, then the left end retracts over 0.3s. Two words, one after the other."
+      },
+      "specs": [
+        {
+          "zh": "线高 6px，颜色 #FF5A2C，在基线下方 12px。字幕不超过 x 900。",
+          "en": "A 6px line in #FF5A2C, 12px under the baseline, left of x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/086.txt"
+    },
+    {
+      "id": "lp2-text-roll-on-hover",
+      "index": 154,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "text-roll-on-hover",
+      "orig_num": 156,
+      "name": {
+        "zh": "文字滚动换词",
+        "en": "Text roll swap"
+      },
+      "meaning": {
+        "zh": "「手动」逐字翻上去，「全自动」从下面翻进来。",
+        "en": "Manual rolls up character by character, and Automatic rolls in from below."
+      },
+      "prompt": {
+        "zh": "从「手动」到「全自动」",
+        "en": "From Manual to Automatic."
+      },
+      "timing": {
+        "zh": "1.2 秒起每个字间隔 0.035 秒，单字 0.36 秒翻完。",
+        "en": "Starts at 1.2s. Each character is 0.035s apart and moves for 0.36s."
+      },
+      "specs": [
+        {
+          "zh": "换词框 620×110，y 1180，字 72px，裁在框里。",
+          "en": "A 620 by 110 window at y 1180, 72px type, clipped to the box."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/156.txt"
+    },
+    {
+      "id": "lp3-liquid-metal",
+      "index": 185,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "liquid-metal",
+      "orig_num": 259,
+      "name": {
+        "zh": "液态金属字",
+        "en": "Liquid-metal text"
+      },
+      "meaning": {
+        "zh": "大字里的黑、蓝、白反光按节奏流动，旁边有一枚圆章。",
+        "en": "Black, blue, and white reflections flow through a large word, next to a round stamp."
+      },
+      "prompt": {
+        "zh": "关键词亮一下",
+        "en": "A keyword, with a metal shine."
+      },
+      "timing": {
+        "zh": "0.3 秒入场，4.25 秒淡出。色带按 4.7 秒循环。",
+        "en": "In at 0.3s, out at 4.25s. The shine loops over 4.7s."
+      },
+      "specs": [
+        {
+          "zh": "字放在 y 1180、x 96 起。英文是 FLOW，中文是流量。",
+          "en": "The word sits at y 1180 from x 96. English reads FLOW."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/259.txt"
+    },
+    {
+      "id": "ui-filter-chips",
+      "index": 203,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "filter-chips",
+      "orig_num": 61,
+      "name": {
+        "zh": "筛选标签胶囊",
+        "en": "Filter chips"
+      },
+      "meaning": {
+        "zh": "新和免费两颗胶囊先后勾上，对不上的卡片淡下去。",
+        "en": "New and free turn on in turn, and cards that miss the tags fade down."
+      },
+      "prompt": {
+        "zh": "只看最新和免费的。",
+        "en": "Keep only what is new and free."
+      },
+      "timing": {
+        "zh": "0.7 秒选新，1.55 秒选免费，2.85 秒和 3.4 秒再取消。",
+        "en": "New turns on at 0.7s, free at 1.55s, then they turn off at 2.85s and 3.4s."
+      },
+      "specs": [
+        {
+          "zh": "胶囊高 64，y 980。下面四张卡 360×120。",
+          "en": "Chips are 64 tall at y 980. Four cards below are 360 by 120."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/061.txt"
+    },
+    {
+      "id": "sc-flying-words",
+      "index": 245,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "flying-words",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "关键词穿越词云",
+        "en": "Flying Words"
+      },
+      "meaning": {
+        "zh": "剪辑 · 节奏 · 转场 · 字幕 · 音效 · 封面",
+        "en": "The flying Words move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "剪辑 · 节奏 · 转场 · 字幕 · 音效 · 封面",
+        "en": "Show Flying Words on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–5s 循环，每个词的生命周期约 2.5s（5s 内约 2 圈，首尾可无缝）；透明度曲线 [0,1,0.5,0.2,0]，词由远及近放大后擦身而过。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-gradient-word-sweep",
+      "index": 253,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "gradient-word-sweep",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "关键词渐变充能扫光",
+        "en": "Gradient Word Sweep"
+      },
+      "meaning": {
+        "zh": "让剪辑，更快",
+        "en": "The gradient Word Sweep move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "让剪辑，更快",
+        "en": "Show Gradient Word Sweep on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.4–0.9s 渐变彩光从左到右扫过关键词「更快」完成充能（要快，15–20 帧）；0.9–1.4s 波前余辉衰减；1.4s 起字符间跳起细闪电，词呈呼吸泛光；停留到 4.4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-hashtag-to-pill-materialize",
+      "index": 255,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "hashtag-to-pill-materialize",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "话题词打成胶囊",
+        "en": "Hashtag To Pill Materialize"
+      },
+      "meaning": {
+        "zh": "#剪辑聊天室",
+        "en": "The hashtag To Pill Materialize move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "#剪辑聊天室",
+        "en": "Show Hashtag To Pill Materialize on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.4s 居中打出话题词，红色实心光标恒亮；1.4s 一帧硬切成宽大胶囊标签；1.4–2.2s hold；2.2–3.2s 缩小左移落到标签位；3.2s 一帧硬切让位成稳定的小标签；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-light-play-moves",
+      "index": 262,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "light-play-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "光效两式（聚光扫字／单点扫光）",
+        "en": "Light Play Moves"
+      },
+      "meaning": {
+        "zh": "光到哪里，重点就到哪里",
+        "en": "The light Play Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "光到哪里，重点就到哪里",
+        "en": "Show Light Play Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 聚光扫字：0.3–2.8s 锥形光在暗色字条上左右摆动，光到哪里字亮到哪里；B 单点扫光：3.0–3.8s 一道斜向 sheen 从主角卡左侧扫到右侧；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-marker-underline-title",
+      "index": 268,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "marker-underline-title",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "马克笔下划线强调",
+        "en": "Marker Underline Title"
+      },
+      "meaning": {
+        "zh": "这是真正免费的 AI 剪辑",
+        "en": "The marker Underline Title move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这是真正免费的 AI 剪辑",
+        "en": "Show Marker Underline Title on the podcast frame."
+      },
+      "timing": {
+        "zh": "标题落定后 0.2s 起笔；划线 0.3s（8–12 帧）一笔呵成；之后保持到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-outline-word-fill",
+      "index": 273,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "outline-word-fill",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "空心字收缩钉成实心字",
+        "en": "Outline Word Fill"
+      },
+      "meaning": {
+        "zh": "就是它",
+        "en": "The outline Word Fill move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "就是它",
+        "en": "Show Outline Word Fill on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 空心大字由 3.2 倍急缓收缩落位；0.3–1.6s 虚线大圆由 2.8 倍收到字周围并缓慢自转，左右水平虚线从边缘内伸；1.6s 一帧内描边变实心白，一闪辉光后定格；停留到 4.4s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-pill-chip-slot-cycle-handled",
+      "index": 279,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "pill-chip-slot-cycle-handled",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "胶囊词槽轮换（句子被挤开）",
+        "en": "Pill Chip Slot Cycle"
+      },
+      "meaning": {
+        "zh": "你的 剪辑 我们搞定",
+        "en": "The pill Chip Slot Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "你的 剪辑 我们搞定",
+        "en": "Show Pill Chip Slot Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 静置；0.5s、1.5s、2.5s 三次换词，每次 0.45s；胶囊宽度同步按预量文字宽度平滑伸缩，左右文字被推开；4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-riso-print-hits",
+      "index": 288,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "riso-print-hits",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "套印错位冲击帧",
+        "en": "Riso Print Hits"
+      },
+      "meaning": {
+        "zh": "就是这一句！",
+        "en": "The riso Print Hits move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "就是这一句！",
+        "en": "Show Riso Print Hits on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–0.9s 标题撞停；0.9–1.5s 瞬间裂成两份单色印版，错位抖两下；1.5s 「啪」地套准；停到 4.4s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-stroke-segment-build",
+      "index": 301,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "stroke-segment-build",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "断笔成字悬念揭晓",
+        "en": "Stroke Segment Build"
+      },
+      "meaning": {
+        "zh": "答案是：节奏",
+        "en": "The stroke Segment Build move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "答案是：节奏",
+        "en": "Show Stroke Segment Build on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.4–2.9s 十几段碎笔乱序逐段点亮（此时读不出字）；2.9–3.3s 最后三段连续落位，语义「啪」地成立；3.3s 起停留，4.3–4.8s 淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-text-column-converge",
+      "index": 305,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "text-column-converge",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "左右双词对峙合拢",
+        "en": "Text Column Converge"
+      },
+      "meaning": {
+        "zh": "新 · 声音　新 · 画面　新 · 节奏　新 · 剪辑",
+        "en": "The text Column Converge move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "新 · 声音　新 · 画面　新 · 节奏　新 · 剪辑",
+        "en": "Show Text Column Converge on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–2.6s 左右两词硬切轮换（每词 0.28s，全程位置零移动、左右屏边距相等）；2.6–3.2s 最后一词唯一一次 ease-in-out 滑到居中咬合成短语；3.2s 起小字近乎硬切浮现；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-word-relay-geometry",
+      "index": 326,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "word-relay-geometry",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "三词专属几何接力",
+        "en": "Word Relay Geometry"
+      },
+      "meaning": {
+        "zh": "更快 · 更紧 · 更强",
+        "en": "The word Relay Geometry move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "更快 · 更紧 · 更强",
+        "en": "Show Word Relay Geometry on the podcast frame."
+      },
+      "timing": {
+        "zh": "三段各 1.6s（0.2–1.8s、1.8–3.4s、3.2–4.8s，段间重叠 0.2s）：虚线圆自转与彗星弧 → 三实线圆依次生长后收拢 → 金属扫光后收成纯白；旧词缩到 0.86 淡出，新词描边→填充。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-048",
+      "index": 338,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "048",
+      "orig_num": 48,
+      "scene": "竖屏",
+      "name": {
+        "zh": "复印拼贴报头",
+        "en": "Cut-and-paste photocopy zine"
+      },
+      "meaning": {
+        "zh": "大标题「别再买这个了！」，每个字像剪下来的碎纸条，红橙数字「-60%」",
+        "en": "The cut-and-paste photocopy zine card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "大标题「别再买这个了！」，每个字像剪下来的碎纸条，红橙数字「-60%」",
+        "en": "Show Cut-and-paste photocopy zine on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 前三个字碎纸条逐个「啪」地贴上；0.5–1s 后几个字加红橙数字贴上；1–2s 虚线框与小标签出现；2–3.5s 红色剪刀在标题上剪一下；3.5–5s 整体轻微抖动。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-111",
+      "index": 351,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "111",
+      "orig_num": 111,
+      "scene": "竖屏",
+      "name": {
+        "zh": "点赞万花筒",
+        "en": "Kaleidoscope of likes"
+      },
+      "meaning": {
+        "zh": "「点个赞！」大爱心从底部弹起，万花筒式对称爱心图案旋开",
+        "en": "The kaleidoscope of likes card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「点个赞！」大爱心从底部弹起，万花筒式对称爱心图案旋开",
+        "en": "Show Kaleidoscope of likes on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 一颗粉爱心飞入并「跳」一下，标题弹出；0.5–1.2s 圆形镜头开启；1.2–4s 12 重对称图案旋转；4–5s 爱心弹出点赞数。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-142",
+      "index": 363,
+      "group": "keyword",
+      "kind": "overlay",
+      "orig_id": "142",
+      "orig_num": 142,
+      "scene": "竖屏",
+      "name": {
+        "zh": "十字绣字幕",
+        "en": "Pixel cross-stitch"
+      },
+      "meaning": {
+        "zh": "关键词「手工」「限量」被一针一线绣出",
+        "en": "The pixel cross-stitch card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "关键词「手工」「限量」被一针一线绣出",
+        "en": "Show Pixel cross-stitch on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.3s 针头下落，拉出红线完成第一个十字；0.3–1.4s 第一行字沿横向扫描一次绣完，针跟着扫描前沿；1.4–3.5s 第二行字；3.5–5s 针线收尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-cau-noi-hay",
+      "index": 377,
+      "group": "keyword",
+      "kind": "footage",
+      "orig_id": "cau-noi-hay",
+      "orig_num": 14,
+      "scene": "竖屏",
+      "name": {
+        "zh": "金句引用",
+        "en": "Quote of the day"
+      },
+      "meaning": {
+        "zh": "金句「慢，就是快」",
+        "en": "The quote of the day treatment stays on the vertical presenter."
+      },
+      "prompt": {
+        "zh": "金句「慢，就是快」",
+        "en": "Show Quote of the day on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 字幕轻淡入；1–2s 画面暗到 35% 并模糊 8px；2–4s 金句逐字出现，金色引号；4–5s 保持。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party pictures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    }
+  ]
+}

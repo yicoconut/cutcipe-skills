@@ -1,0 +1,2051 @@
+{
+  "items": [
+    {
+      "id": "list-points",
+      "index": 21,
+      "kind": "overlay",
+      "name": {
+        "zh": "要点列表",
+        "en": "Key-point list"
+      },
+      "meaning": {
+        "zh": "三条要点贴在胸口安全区，按说话顺序逐条弹入。",
+        "en": "Three key points sit in the lower safe zone and pop in as the speech moves forward."
+      },
+      "prompt": {
+        "zh": "加一张要点列表。三条短句，依次弹入，序号用钴蓝圆点。",
+        "en": "Add a key-point list. Three short lines, popping in order, with cobalt index dots."
+      },
+      "timing": {
+        "zh": "三条分别在 0.35、1.50、2.75 秒出现，4.65 秒一起淡出。",
+        "en": "Rows land at 0.35, 1.50 and 2.75s, then fade together by 4.65s."
+      },
+      "specs": [
+        {
+          "zh": "每条高约 70px，间距 8px，总高度留在安全区内",
+          "en": "Each row is about 70px with an 8px gap, and the stack stays in the safe zone"
+        },
+        {
+          "zh": "文案来自样片脚本的 points",
+          "en": "Copy comes from the sample script points"
+        }
+      ],
+      "source": null
+    },
+    {
+      "id": "motion-stagger",
+      "index": 50,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "stagger",
+      "orig_num": 2,
+      "name": {
+        "zh": "逐个弹起",
+        "en": "Staggered Rise"
+      },
+      "meaning": {
+        "zh": "错时入场是列表/要点最常用的节奏手法。",
+        "en": "Three list rows rise one after another."
+      },
+      "prompt": {
+        "zh": "三步搞定：① 上传口播 ② AI 自动剪 ③ 一键出片",
+        "en": "Raise three steps: Upload, AI cut, Export."
+      },
+      "timing": {
+        "zh": "说到「三步」时第 1 个元素起，之后每隔 0.12s 起下一个；每个 0.5s 内长到位（backOut s=2.6，略过冲后停稳）；顶部小圆点比所属元素晚 0.34s 弹出。退场按 0.045s 间隔依次缩回（0.26s）。",
+        "en": "Each row starts 0.12s after the previous one and settles in 0.5s."
+      },
+      "specs": [
+        {
+          "zh": "原卡是 7 根横向排开的柱状图，竖屏横宽不够且易越出右侧。改为 3–4 条竖排要点条，每条约 780×110px（x 96–876），从 y 1060 开始向下排，条间距 24px，底边 ≤1460。每条从左侧滑入或从 0.8 倍缩放弹起，文字 40–48px。柱状数据版可保留，但只放 3–5 根，整体宽度 ≤828px。",
+          "en": "Three bars, 780px wide, from y 1060 downward."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/002.txt"
+    },
+    {
+      "id": "motion-flip",
+      "index": 68,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "flip",
+      "orig_num": 21,
+      "name": {
+        "zh": "卡片翻转",
+        "en": "Card Flip"
+      },
+      "meaning": {
+        "zh": "前后对比卡片，适合口播对比点。",
+        "en": "A card flips from the before line to the after line."
+      },
+      "prompt": {
+        "zh": "正面「剪辑前：手动剪 2 小时」 → 背面「剪辑后：AI 3 分钟」",
+        "en": "Flip a card from the manual cut to the AI cut."
+      },
+      "timing": {
+        "zh": "说到「剪辑后」时翻转：180° 用时约 1.0s，backOut s=1.5 略过 180° 再回正；过 90° 时换面；翻转中卡片放大 8%、上浮 6px，并加随角度变化的暗部。",
+        "en": "180 degrees in about 1s, with a small overshoot. The face changes past 90 degrees."
+      },
+      "specs": [
+        {
+          "zh": "原卡是 300×156 横版卡片。竖屏卡片改为约 780×420px，放胸口下方 x 96–876、y 1020–1440；文字 56–80px。透视用竖条切片模拟（两侧高度差 ±20%），CSS 3D 或引擎变换均可。",
+          "en": "Card about 780px wide on the chest. Sliced to fake perspective."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/021.txt"
+    },
+    {
+      "id": "motion2-exploded-view",
+      "index": 94,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "exploded-view",
+      "orig_num": 143,
+      "name": {
+        "zh": "分层爆炸图",
+        "en": "Exploded View"
+      },
+      "meaning": {
+        "zh": "分层图是自绘叠加层，不需要真实产品界面。",
+        "en": "Four steps of one edit stack, then lift apart."
+      },
+      "prompt": {
+        "zh": "一条口播 = 剪气口 + 加字幕 + 配乐 + 封面",
+        "en": "Explode trim, captions, music, and cover."
+      },
+      "timing": {
+        "zh": "讲『一条口播其实分几步』时，合在一起的『手机/成片』在 0.6–0.8s 内分层向上炸开（每层间隔 0.08s，backOut 轻微过冲），每层炸开后右侧标签用引线淡入；停留 1.5–2s，句末 0.6s 按从上到下的顺序合回去。",
+        "en": "Lift in about 0.7s, hold, then stack from the top."
+      },
+      "specs": [
+        {
+          "zh": "原版是等距视角的手机四层（背面、电池、基板、屏幕）向上分离，右侧有日文标签和引线，还有虚线辅助线。竖屏改成『一条成片』的分层：4 张圆角卡片（约 420×120px）等距叠放，代表 剪气口 / 加字幕 / 配乐 / 封面，向上逐层分开，层间距约 60px。整体放在下半部安全区：卡片中心 x≈330，纵向 y 1000–1450；标签放在卡片右侧 x 600–880，字号 40–48px，不越过 x=900。标签文字换成中文。如果用真正的等距 3D 层，保持原版 ISO 投影 (x−y)·0.866, (x+y)·0.5。",
+          "en": "Cards on the lower left. Labels stay inside x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/143.txt"
+    },
+    {
+      "id": "lp-fade-in-on-scroll",
+      "index": 120,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "fade-in-on-scroll",
+      "orig_num": 74,
+      "name": {
+        "zh": "要点依次浮入",
+        "en": "Staggered fade-up reveal"
+      },
+      "meaning": {
+        "zh": "三张要点卡从下巴下方依次上浮，讲完一起淡出。",
+        "en": "Three point cards rise in from below the chin, then fade out together."
+      },
+      "prompt": {
+        "zh": "三个要点：1 先定风格　2 再切节奏　3 最后加包装",
+        "en": "Three points: set the look, cut the pace, wrap the edit."
+      },
+      "timing": {
+        "zh": "每张 0.7 秒从下方 40px 淡入，上一条保留，段末 0.3 秒一起淡出。",
+        "en": "Each card fades up 40px in 0.7s. Earlier cards stay. All fade at the end."
+      },
+      "specs": [
+        {
+          "zh": "三张 760×120 圆角卡，x 72，从 y 1000 往下排，左侧 64px 数字徽章。",
+          "en": "Three 760 by 120 cards from y 1000, with a 64px number badge."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/074.txt"
+    },
+    {
+      "id": "lp-pinning",
+      "index": 122,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "pinning",
+      "orig_num": 76,
+      "name": {
+        "zh": "步骤计数翻页",
+        "en": "Pinned step counter"
+      },
+      "meaning": {
+        "zh": "左下角的步骤数字向上翻三次，旁边的橙条跟着填满。",
+        "en": "The step number in the lower left rolls up three times, and the orange bar fills with it."
+      },
+      "prompt": {
+        "zh": "第 1 步：录素材 → 第 2 步：粗剪 → 第 3 步：加字幕",
+        "en": "Step 1 record, step 2 rough cut, step 3 add captions."
+      },
+      "timing": {
+        "zh": "0.4 秒、1.7 秒、3.05 秒各翻一次，每次 0.35 秒。",
+        "en": "Rolls at 0.4s, 1.7s and 3.05s, 0.35s each."
+      },
+      "specs": [
+        {
+          "zh": "步骤徽章在 x 72、y 1100，数字 108px，左侧 6×200 橙色条，说明文字不超过 x 900。",
+          "en": "Badge at x 72, y 1100. A 6 by 200 orange bar. The caption stays left of x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/076.txt"
+    },
+    {
+      "id": "lp-horizontal-scroll",
+      "index": 123,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "horizontal-scroll",
+      "orig_num": 77,
+      "name": {
+        "zh": "横滑卡片走马灯",
+        "en": "Horizontal card carousel"
+      },
+      "meaning": {
+        "zh": "四张工具卡在下巴下方匀速向左滑过。",
+        "en": "Four tool cards slide left in a straight line below the chin."
+      },
+      "prompt": {
+        "zh": "我常用的 4 个 AI 剪辑工具，从左往右看",
+        "en": "Four AI editing tools, read from left to right."
+      },
+      "timing": {
+        "zh": "约 4 秒线性走完 708px，然后 0.3 秒淡出。",
+        "en": "Linear travel of 708px over about 4s, then a 0.3s fade."
+      },
+      "specs": [
+        {
+          "zh": "四张 360×300 卡，间距 32px，窗口 x 72–900、y 1050–1350。",
+          "en": "Four 360 by 300 cards, 32px apart, in a window at y 1050."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/077.txt"
+    },
+    {
+      "id": "lp-hover-lift",
+      "index": 127,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "hover-lift",
+      "orig_num": 81,
+      "name": {
+        "zh": "卡片抬升高亮",
+        "en": "Card lift highlight"
+      },
+      "meaning": {
+        "zh": "讲到哪一张，哪一张抬起，其余变暗。",
+        "en": "The card being talked about lifts, and the others dim."
+      },
+      "prompt": {
+        "zh": "三种方案：A 单人快剪、B 团队协作、C 全自动，我最推荐 B",
+        "en": "Three options: solo, team, auto. Team is the pick."
+      },
+      "timing": {
+        "zh": "每张被讲到时 0.3 秒上抬 14px，阴影从 6px 扩到 22px，其余降到 60% 亮度。",
+        "en": "The active card lifts 14px in 0.3s. Shadow blur goes from 6px to 22px. The others drop to 60%."
+      },
+      "specs": [
+        {
+          "zh": "三张 236×300 横排，x 72–828，y 1080。阴影用带透明度的投影，不垫白底。",
+          "en": "Three 236 by 300 cards at y 1080. The shadow keeps its own alpha."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/081.txt"
+    },
+    {
+      "id": "lp-exit-intent-popup",
+      "index": 134,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "exit-intent-popup",
+      "orig_num": 88,
+      "name": {
+        "zh": "弹窗提示卡",
+        "en": "Pop-up prompt card"
+      },
+      "meaning": {
+        "zh": "下半屏压暗，福利卡从人物下方弹出。脸不压暗。",
+        "en": "The lower half dims and an offer card pops up below the person. The face stays undimmed."
+      },
+      "prompt": {
+        "zh": "限时福利：评论区回复「模板」，领我的剪辑模板包",
+        "en": "Reply template in the comments to get the editing pack."
+      },
+      "timing": {
+        "zh": "1.35 秒压暗并弹出，停留到约 3.7 秒，再 0.3 秒淡出。",
+        "en": "Dims and pops at 1.35s, holds until about 3.7s, then fades."
+      },
+      "specs": [
+        {
+          "zh": "弹窗 720×260，x 180–900，y 1060。暗层只盖 y 960 以下。",
+          "en": "A 720 by 260 card at y 1060. The dim starts at y 960."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/088.txt"
+    },
+    {
+      "id": "lp-lazy-loading",
+      "index": 136,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "lazy-loading",
+      "orig_num": 90,
+      "name": {
+        "zh": "素材加载骨架渐显",
+        "en": "Skeleton-to-image reveal"
+      },
+      "meaning": {
+        "zh": "三张灰卡先转圈，再淡出这条样片的裁切。",
+        "en": "Three grey cards spin, then fade in a crop of this clip."
+      },
+      "prompt": {
+        "zh": "三张素材图，依次生成出来",
+        "en": "Three shots, generated one after another."
+      },
+      "timing": {
+        "zh": "每张先转 0.45 秒，再 0.35 秒淡入，三张错开约 0.7 秒。",
+        "en": "Each card spins for 0.45s, fades in over 0.35s, staggered by about 0.7s."
+      },
+      "specs": [
+        {
+          "zh": "三张 236×300，x 72–828，y 1080。转圈直径 44px。画面来自这条样片。",
+          "en": "Three 236 by 300 cards at y 1080. The spinner is 44px across. The pictures are this clip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/090.txt"
+    },
+    {
+      "id": "lp-infinite-scroll",
+      "index": 137,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "infinite-scroll",
+      "orig_num": 91,
+      "name": {
+        "zh": "列表追加加载更多",
+        "en": "Load-more list append"
+      },
+      "meaning": {
+        "zh": "列表先出三条，转完圈再追加三条。",
+        "en": "The list starts with three rows, then appends three more after a spinner."
+      },
+      "prompt": {
+        "zh": "还有更多案例——再给你加 3 个",
+        "en": "Three more cases, appended."
+      },
+      "timing": {
+        "zh": "先显示 3 条，约 1.7 秒开始转圈，2.55 秒起新的三条各自淡入并上移。",
+        "en": "Three rows first. A spinner from about 1.7s. Three new rows fade up from 2.55s."
+      },
+      "specs": [
+        {
+          "zh": "行高 84px，行距 100px，窗口 y 1000–1440。追加 3 行时整体上移 300px。",
+          "en": "Rows are 84px with a 100px pitch. Appending three rows shifts the list up 300px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/091.txt"
+    },
+    {
+      "id": "lp-smooth-scroll",
+      "index": 139,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "smooth-scroll",
+      "orig_num": 93,
+      "name": {
+        "zh": "目录点击平滑跳转",
+        "en": "Anchor-jump smooth scroll"
+      },
+      "meaning": {
+        "zh": "窗口里的介绍页滑到价格，再滑回顶部。",
+        "en": "A card window slides to the price section, then back to the top."
+      },
+      "prompt": {
+        "zh": "点「价格」——页面滑到价格部分，再点箭头回到最前面",
+        "en": "Tap Price and the card slides there, then the arrow returns to the top."
+      },
+      "timing": {
+        "zh": "0.9 秒起用 1.05 秒下滑 296px，3.05 秒起用 1.05 秒滑回。滚动超过 60px 时右下角箭头淡入。",
+        "en": "Slides 296px over 1.05s from 0.9s, returns over 1.05s from 3.05s. The arrow fades in after 60px."
+      },
+      "specs": [
+        {
+          "zh": "内容窗 760×400，x 72、y 1020。回顶按钮在窗口右下，不进入右侧 180px 平台栏。",
+          "en": "A 760 by 400 window at y 1020. The back-to-top button stays inside the window."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/093.txt"
+    },
+    {
+      "id": "lp2-timeline-on-scroll",
+      "index": 143,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "timeline-on-scroll",
+      "orig_num": 145,
+      "name": {
+        "zh": "时间线逐点生长",
+        "en": "Growing timeline"
+      },
+      "meaning": {
+        "zh": "四个年份节点沿着下巴下方的竖线依次点亮。",
+        "en": "Four year markers light up along a vertical line below the chin."
+      },
+      "prompt": {
+        "zh": "我的剪辑之路：2018 学会剪映，2021 开始接单，2024 用上 AI，2026 一人出片",
+        "en": "A timeline from 2018 to 2026."
+      },
+      "timing": {
+        "zh": "线从 0.35 秒长到 3.9 秒，节点被线碰到后 0.3 秒变成实心。",
+        "en": "The line grows from 0.35s to 3.9s. Each dot fills once the line arrives."
+      },
+      "specs": [
+        {
+          "zh": "线在 x 96、y 1000 起，节点间距 110px。年份 48px，事件 40px，文字不超过 x 880。",
+          "en": "The line starts at x 96, y 1000. Years are 48px. Copy stays left of x 880."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/145.txt"
+    },
+    {
+      "id": "lp2-stacking-cards",
+      "index": 145,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "stacking-cards",
+      "orig_num": 147,
+      "name": {
+        "zh": "堆叠卡片",
+        "en": "Stacking cards"
+      },
+      "meaning": {
+        "zh": "三张原则卡从下方推上来，压住前面的卡，底下的卡缩小并变暗。",
+        "en": "Three principle cards push up and stack. Lower cards shrink and dim."
+      },
+      "prompt": {
+        "zh": "三个核心原则：先讲结论、再给证据、最后给行动",
+        "en": "Three principles: the point, the proof, the move."
+      },
+      "timing": {
+        "zh": "0.35、1.45、2.65 秒各推入一张，0.8 秒先快后慢，段末淡出。",
+        "en": "Cards arrive at 0.35s, 1.45s and 2.65s, each over 0.8s."
+      },
+      "specs": [
+        {
+          "zh": "卡宽 760，高 250，从 y 1000 起每张错开 48px。文字留在 x 830 以左。",
+          "en": "Cards are 760 by 250 from y 1000, stepped by 48px. Type stays left of x 830."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/147.txt"
+    },
+    {
+      "id": "lp2-scrollspy",
+      "index": 148,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "scrollspy",
+      "orig_num": 150,
+      "name": {
+        "zh": "章节目录高亮",
+        "en": "Active chapter highlight"
+      },
+      "meaning": {
+        "zh": "目录卡停在左下，当前章节变成橙色并带一条竖线。",
+        "en": "A chapter list sits at the lower left. The active row turns orange with a bar."
+      },
+      "prompt": {
+        "zh": "目录：痛点、方法、案例、行动",
+        "en": "Chapters: pain, method, cases, action."
+      },
+      "timing": {
+        "zh": "0.4、1.5、2.6、3.7 秒切换当前项，每次 0.25 秒。",
+        "en": "The active row changes at 0.4s, 1.5s, 2.6s and 3.7s."
+      },
+      "specs": [
+        {
+          "zh": "目录卡 x 72、y 1000，宽 340。项高约 64px，字 36px。",
+          "en": "The list is at x 72, y 1000, 340 wide. Rows are about 64px, type 36px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/150.txt"
+    },
+    {
+      "id": "lp2-spotlight-hover",
+      "index": 152,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "spotlight-hover",
+      "orig_num": 154,
+      "name": {
+        "zh": "聚光灯扫卡",
+        "en": "Spotlight sweep over cards"
+      },
+      "meaning": {
+        "zh": "三张暗色模板卡依次被一道光扫过，扫到的那张带橙色边。",
+        "en": "A light sweeps three dark template cards. The lit card gets an orange edge."
+      },
+      "prompt": {
+        "zh": "三个模板，看看哪个最适合你",
+        "en": "Three templates. See which one fits."
+      },
+      "timing": {
+        "zh": "每张大约 1.2 秒，从 0.3 秒扫到片尾前。",
+        "en": "Each card is lit for about 1.2s, starting at 0.3s."
+      },
+      "specs": [
+        {
+          "zh": "三张 760×150，x 72，从 y 1000 往下排。光斑沿卡片移动，不用光标。",
+          "en": "Three 760 by 150 cards from y 1000. The spot moves on its own."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/154.txt"
+    },
+    {
+      "id": "lp2-hover-image-reveal",
+      "index": 155,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "hover-image-reveal",
+      "orig_num": 157,
+      "name": {
+        "zh": "条目高亮配图弹出",
+        "en": "List-row highlight with image pop"
+      },
+      "meaning": {
+        "zh": "说到哪一行，哪一行右移变橙，右侧弹出一块色卡。",
+        "en": "The spoken row shifts right and turns orange, and a swatch pops up beside it."
+      },
+      "prompt": {
+        "zh": "我常用的素材站：灵感、配乐、音效、字体",
+        "en": "Ideas, music, effects, and type."
+      },
+      "timing": {
+        "zh": "0.35、1.3、2.3、3.3 秒各亮一行，0.25 秒完成。",
+        "en": "Rows light at 0.35s, 1.3s, 2.3s and 3.3s."
+      },
+      "specs": [
+        {
+          "zh": "四行从 y 1020 起。色卡 220×140，放在 x 600，右缘不超过 900。",
+          "en": "Four rows from y 1020. The swatch is 220 by 140 at x 600."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/157.txt"
+    },
+    {
+      "id": "lp2-floating-label",
+      "index": 156,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "floating-label",
+      "orig_num": 158,
+      "name": {
+        "zh": "提示词输入框标签上浮",
+        "en": "Floating-label prompt box"
+      },
+      "meaning": {
+        "zh": "输入框的标签浮到边框上，里面逐字打出一条剪辑提示词。",
+        "en": "The label floats to the border while a prompt types in."
+      },
+      "prompt": {
+        "zh": "帮我剪一条 30 秒的口播",
+        "en": "Cut a 30 second talking head."
+      },
+      "timing": {
+        "zh": "0.7 秒聚焦，1 秒起逐字打出，到 3.4 秒打完。",
+        "en": "Focus at 0.7s. Typing runs from 1s to 3.4s."
+      },
+      "specs": [
+        {
+          "zh": "输入框 760×110，x 72、y 1220。没有第三方标志。",
+          "en": "A 760 by 110 field at y 1220. No third-party logo."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/158.txt"
+    },
+    {
+      "id": "lp2-inline-validation",
+      "index": 157,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "inline-validation",
+      "orig_num": 159,
+      "name": {
+        "zh": "输入校验红绿切换",
+        "en": "Red-to-green validation field"
+      },
+      "meaning": {
+        "zh": "含糊的一句先亮红边，换成具体写法后变绿并打勾。",
+        "en": "A vague line shows a red border, then a specific line turns green with a check."
+      },
+      "prompt": {
+        "zh": "错误写法「帮我剪一下」，正确写法「帮我把口播剪成 30 秒，加字幕」",
+        "en": "Too vague, then a specific 30 second cut with captions."
+      },
+      "timing": {
+        "zh": "0.4 秒起逐字打出短句，2.35 秒换成完整句并变绿。",
+        "en": "The short line types from 0.4s. The full line turns green at 2.35s."
+      },
+      "specs": [
+        {
+          "zh": "对比条 760×120，x 72、y 1220。红 #E5383B，绿 #1E9E5A。",
+          "en": "A 760 by 120 bar at y 1220. Red #E5383B, green #1E9E5A."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/159.txt"
+    },
+    {
+      "id": "lp3-scrollytelling",
+      "index": 167,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "scrollytelling",
+      "orig_num": 241,
+      "name": {
+        "zh": "分步讲解联动图",
+        "en": "Scrollytelling step-linked picture"
+      },
+      "meaning": {
+        "zh": "三步文字轮流变深，右侧天空图从早到夜跟着变。",
+        "en": "Three steps take turns in dark type while the sky picture moves from morning to night."
+      },
+      "prompt": {
+        "zh": "早上起号，中午互动，晚上复盘",
+        "en": "Morning post, noon replies, night review."
+      },
+      "timing": {
+        "zh": "从 0.25 秒起约 1.35 秒一步，颜色连续过渡。",
+        "en": "Each step lasts about 1.35s from 0.25s, and the sky color eases between them."
+      },
+      "specs": [
+        {
+          "zh": "文字在 x 72、y 1040 起，行距 110px。图 300×300 放在 x 560。",
+          "en": "Type starts at y 1040. The picture is 300 by 300 at x 560."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/241.txt"
+    },
+    {
+      "id": "lp3-cover-flow",
+      "index": 173,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "cover-flow",
+      "orig_num": 247,
+      "name": {
+        "zh": "封面流轮播",
+        "en": "Cover Flow carousel"
+      },
+      "meaning": {
+        "zh": "四张自制封面轮流转到正中，两侧斜着并被冲淡。",
+        "en": "Four drawn covers take the center in turn. The sides tilt and wash out."
+      },
+      "prompt": {
+        "zh": "这个月推荐的四本：节奏、粗剪、声音、封面",
+        "en": "Four picks: pace, the cut, sound, and covers."
+      },
+      "timing": {
+        "zh": "0.45、1.35、2.25、3.15 秒各切一本，4 秒回到第一本。",
+        "en": "Cuts at 0.45s, 1.35s, 2.25s and 3.15s, then back to the first at 4s."
+      },
+      "specs": [
+        {
+          "zh": "封面窗口裁在 y 980 以下，避免斜封面碰到脸。",
+          "en": "The carousel is clipped below y 980 so tilted covers miss the face."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/247.txt"
+    },
+    {
+      "id": "lp3-dock-magnification",
+      "index": 175,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "dock-magnification",
+      "orig_num": 249,
+      "name": {
+        "zh": "图标条放大",
+        "en": "Dock magnification bar"
+      },
+      "meaning": {
+        "zh": "七个自制工具图标随口播逐个放大，并亮出名称。",
+        "en": "Seven drawn tool icons grow one by one and show a name."
+      },
+      "prompt": {
+        "zh": "常用的七个剪辑步骤",
+        "en": "Seven editing steps, one at a time."
+      },
+      "timing": {
+        "zh": "从 0.35 秒起大约每 0.6 秒换一个图标。",
+        "en": "A new icon takes the focus about every 0.6s from 0.35s."
+      },
+      "specs": [
+        {
+          "zh": "图标条在 y 1288。符号是几何图形，没有第三方标志。",
+          "en": "The bar sits at y 1288. The marks are geometric, with no third-party logos."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/249.txt"
+    },
+    {
+      "id": "lp3-swipe-cards",
+      "index": 180,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "swipe-cards",
+      "orig_num": 254,
+      "name": {
+        "zh": "滑卡选择",
+        "en": "Swipe cards decision"
+      },
+      "meaning": {
+        "zh": "最上面的方案先向右飞出并盖上推荐章，下一张向左飞出。",
+        "en": "The top plan flies right with a yes stamp, then the next flies left."
+      },
+      "prompt": {
+        "zh": "三个方案里，推荐先讲结论的那个",
+        "en": "Of three plans, the one that leads with the point."
+      },
+      "timing": {
+        "zh": "0.85 秒向右，2.35 秒向左。",
+        "en": "Right at 0.85s, left at 2.35s."
+      },
+      "specs": [
+        {
+          "zh": "卡片 600×360，从 x 240、y 1000 起。",
+          "en": "Cards are 600 by 360 from x 240, y 1000."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/254.txt"
+    },
+    {
+      "id": "lp3-flip-animation",
+      "index": 182,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "flip-animation",
+      "orig_num": 256,
+      "name": {
+        "zh": "筛选重排动画",
+        "en": "FLIP filter re-layout"
+      },
+      "meaning": {
+        "zh": "先只留写真卡，再只留动效卡，其余缩小淡出并让位。",
+        "en": "Photo cards stay, then motion cards stay. The rest shrink and fade."
+      },
+      "prompt": {
+        "zh": "只看写真，再只看动效",
+        "en": "Photos first, then motion."
+      },
+      "timing": {
+        "zh": "1.1 秒筛写真，3.15 秒筛动效。",
+        "en": "Photos at 1.1s, motion at 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "三颗胶囊在 y 968。卡片网格从 y 1044 起。",
+          "en": "Three chips sit at y 968. The grid starts at y 1044."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/256.txt"
+    },
+    {
+      "id": "ui-modal-dialog",
+      "index": 191,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "modal-dialog",
+      "orig_num": 49,
+      "name": {
+        "zh": "弹窗提示卡",
+        "en": "Modal dialog card"
+      },
+      "meaning": {
+        "zh": "下半屏压暗后，一张提醒卡从 0.9 放到 1，停在下巴以下。",
+        "en": "The lower frame dims and a reminder card scales from 0.9 to 1 below the chin."
+      },
+      "prompt": {
+        "zh": "导出之前，先检查字幕有没有错别字。",
+        "en": "Check the captions for typos before you export."
+      },
+      "timing": {
+        "zh": "0.4 秒起压暗并放大，4.15 秒用 0.28 秒淡出。",
+        "en": "Dim and scale in from 0.4s, then fade out over 0.28s at 4.15s."
+      },
+      "specs": [
+        {
+          "zh": "卡片 720×300，x 180、y 1060。暗层从 y 1040 起。",
+          "en": "Card is 720 by 300 at y 1060. The dim starts at y 1040."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/049.txt"
+    },
+    {
+      "id": "ui-drawer",
+      "index": 192,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "drawer",
+      "orig_num": 50,
+      "name": {
+        "zh": "侧滑抽屉面板",
+        "en": "Side drawer panel"
+      },
+      "meaning": {
+        "zh": "左侧抽屉滑出四段目录：开场、方法、案例、行动。",
+        "en": "A left drawer slides in with four parts: open, method, example, action."
+      },
+      "prompt": {
+        "zh": "目录抽出来：开场、方法、案例、行动。",
+        "en": "Pull the outline: open, method, example, action."
+      },
+      "timing": {
+        "zh": "0.42 秒起 0.38 秒滑入，4.05 秒滑回。",
+        "en": "It slides in over 0.38s from 0.42s and slides back at 4.05s."
+      },
+      "specs": [
+        {
+          "zh": "面板 560×480，停在 x 72、y 980。头像是自制圆脸。",
+          "en": "The panel is 560 by 480 and stops at x 72, y 980. The avatar is a drawn circle."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/050.txt"
+    },
+    {
+      "id": "ui-bottom-sheet",
+      "index": 193,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "bottom-sheet",
+      "orig_num": 51,
+      "name": {
+        "zh": "底部上滑卡",
+        "en": "Bottom sheet"
+      },
+      "meaning": {
+        "zh": "手指点开详情后，卡片从底部升到下巴以下。",
+        "en": "A finger taps details and the card rises from the bottom to below the chin."
+      },
+      "prompt": {
+        "zh": "这套模板包含 12 种字幕样式。",
+        "en": "This template includes 12 caption styles."
+      },
+      "timing": {
+        "zh": "0.85 秒起 0.4 秒升起，3.5 秒用 0.6 秒收回。",
+        "en": "It rises over 0.4s from 0.85s and drops back over 0.6s at 3.5s."
+      },
+      "specs": [
+        {
+          "zh": "面板 828×420，x 72，升到 y 1060。抓手 120×10。",
+          "en": "The sheet is 828 by 420 at x 72 and rises to y 1060. The handle is 120 by 10."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/051.txt"
+    },
+    {
+      "id": "ui-accordion",
+      "index": 194,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "accordion",
+      "orig_num": 52,
+      "name": {
+        "zh": "折叠展开要点",
+        "en": "Accordion expand"
+      },
+      "meaning": {
+        "zh": "三个问题轮流展开，答案推着下面的行往下走。",
+        "en": "Three questions open one at a time and push the rows below them down."
+      },
+      "prompt": {
+        "zh": "为什么字幕会错位？因为时间戳没对齐。",
+        "en": "Why do captions drift? The timestamps are off."
+      },
+      "timing": {
+        "zh": "0.5、1.7、2.95 秒各展开一条，约 0.35 秒，讲完再收起。",
+        "en": "Rows open at 0.5, 1.7 and 2.95s over about 0.35s, then close."
+      },
+      "specs": [
+        {
+          "zh": "标题行 760×88，x 72、y 980。展开加 180px。",
+          "en": "Title rows are 760 by 88 at y 980. An open row adds 180px."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/052.txt"
+    },
+    {
+      "id": "ui-dropdown-menu",
+      "index": 195,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "dropdown-menu",
+      "orig_num": 53,
+      "name": {
+        "zh": "下拉选择框",
+        "en": "Dropdown select"
+      },
+      "meaning": {
+        "zh": "节奏选项依次亮起，最后把节拍剪填回选框。",
+        "en": "Pace options light up in turn, then the field fills with the beat cut."
+      },
+      "prompt": {
+        "zh": "快剪、慢剪还是节拍剪？我选节拍剪。",
+        "en": "Fast, slow, or on the beat? I pick the beat."
+      },
+      "timing": {
+        "zh": "0.62 秒展开，约 2.3 秒选中并收起。",
+        "en": "The list opens at 0.62s, then the pick lands and the list closes near 2.3s."
+      },
+      "specs": [
+        {
+          "zh": "选框 640×92，y 980。列表 640×288，y 1086。右侧停在 x 712。",
+          "en": "The field is 640 by 92 at y 980. The list is 640 by 288. The right edge stays at x 712."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/053.txt"
+    },
+    {
+      "id": "ui-popover",
+      "index": 197,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "popover",
+      "orig_num": 55,
+      "name": {
+        "zh": "气泡信息卡",
+        "en": "Popover info card"
+      },
+      "meaning": {
+        "zh": "点开详情后，右侧气泡补一句注意事项。",
+        "en": "A tap on details opens a card to the right with one note."
+      },
+      "prompt": {
+        "zh": "这是我整理的注意事项。",
+        "en": "These are the notes I kept."
+      },
+      "timing": {
+        "zh": "0.85 秒从右侧滑入 6px，3.15 秒收起。",
+        "en": "It slides in 6px from the right at 0.85s and closes at 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "按钮 240×80，x 72、y 1100。气泡 560×280，x 330。",
+          "en": "The button is 240 by 80 at y 1100. The card is 560 by 280 at x 330."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/055.txt"
+    },
+    {
+      "id": "ui-tabs",
+      "index": 199,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "tabs",
+      "orig_num": 57,
+      "name": {
+        "zh": "标签页切换",
+        "en": "Tab switcher"
+      },
+      "meaning": {
+        "zh": "概览、价格、评价三个标签轮流亮起，内容跟着换。",
+        "en": "Overview, price and reviews take turns, and the line below changes with them."
+      },
+      "prompt": {
+        "zh": "三个视角：概览、价格、评价。",
+        "en": "Three views: overview, price, reviews."
+      },
+      "timing": {
+        "zh": "0.62、1.95、3.2 秒各切一次，下划线 0.25 秒平移。",
+        "en": "Switches land at 0.62, 1.95 and 3.2s. The underline moves over 0.25s."
+      },
+      "specs": [
+        {
+          "zh": "标签栏 760×80，x 72、y 980。内容在 y 1080。",
+          "en": "The tab bar is 760 by 80 at y 980. The body sits at y 1080."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/057.txt"
+    },
+    {
+      "id": "ui-hamburger-menu",
+      "index": 207,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "hamburger-menu",
+      "orig_num": 65,
+      "name": {
+        "zh": "汉堡菜单展开",
+        "en": "Hamburger menu morph"
+      },
+      "meaning": {
+        "zh": "三条线收成叉，下面落下四行教程目录。",
+        "en": "Three lines turn into a cross and four lesson rows drop underneath."
+      },
+      "prompt": {
+        "zh": "点开菜单：这里有全部教程。",
+        "en": "Open the menu: every lesson is here."
+      },
+      "timing": {
+        "zh": "0.65 秒用 0.3 秒展开，3.15 秒再关上。",
+        "en": "It opens over 0.3s at 0.65s and closes at 3.15s."
+      },
+      "specs": [
+        {
+          "zh": "图标 72×72，x 760、y 1000。菜单 560×380，y 1090。",
+          "en": "The icon is 72 by 72 at x 760, y 1000. The menu is 560 by 380 at y 1090."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/065.txt"
+    },
+    {
+      "id": "ui-mega-menu",
+      "index": 209,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "mega-menu",
+      "orig_num": 67,
+      "name": {
+        "zh": "大型分栏信息面板",
+        "en": "Mega menu panel"
+      },
+      "meaning": {
+        "zh": "产品一条亮起后，下面分出工具、模板、课程三栏，旁边是自制封面。",
+        "en": "Product lights up, then tools, templates and courses drop in beside a drawn cover."
+      },
+      "prompt": {
+        "zh": "产品分三类：工具、模板、课程。",
+        "en": "Products split into tools, templates and courses."
+      },
+      "timing": {
+        "zh": "0.6 秒下落 12px 淡入，4.1 秒淡出。",
+        "en": "The panel drops 12px and fades in at 0.6s, then fades out at 4.1s."
+      },
+      "specs": [
+        {
+          "zh": "顶条 y 980。面板 828×400，x 72、y 1060。封面是色块。",
+          "en": "The top strip is at y 980. The panel is 828 by 400 at y 1060. The cover is a color block."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/067.txt"
+    },
+    {
+      "id": "ui-skeleton-screen",
+      "index": 211,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "skeleton-screen",
+      "orig_num": 69,
+      "name": {
+        "zh": "骨架屏加载",
+        "en": "Skeleton loading shimmer"
+      },
+      "meaning": {
+        "zh": "要点先变成灰块，一道白光扫过，再换回真正的句子。",
+        "en": "The points turn into gray blocks, a white band sweeps across, then the lines return."
+      },
+      "prompt": {
+        "zh": "正在分析你的视频，稍等几秒。",
+        "en": "The video is being read. Wait a moment."
+      },
+      "timing": {
+        "zh": "0.85 秒变成灰块，光带每 0.9 秒扫一次，2.9 秒内容回来。",
+        "en": "Blocks appear at 0.85s, the band sweeps every 0.9s, and the lines return at 2.9s."
+      },
+      "specs": [
+        {
+          "zh": "两行卡 760×150，y 1000。光带宽 300px。",
+          "en": "Two cards are 760 by 150 at y 1000. The band is 300px wide."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/069.txt"
+    },
+    {
+      "id": "sc-assemble-then-type-flyin",
+      "index": 215,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "assemble-then-type-flyin",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "骨架飞入后文字逐字三维落位",
+        "en": "Assemble Then Type Flyin"
+      },
+      "meaning": {
+        "zh": "先搭骨架，再填内容：标题、要点、结论",
+        "en": "The assemble Then Type Flyin move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "先搭骨架，再填内容：标题、要点、结论",
+        "en": "Show Assemble Then Type Flyin on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.6s 无字的组件骨架从四面八方飞入贴合；1.6–3.6s 各处文字逐字旋转着落位，先大标题后小标注；3.6s 页面成形；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-autolayout-gap-dial",
+      "index": 217,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "autolayout-gap-dial",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "间距拨盘驱动布局",
+        "en": "Autolayout Gap Dial"
+      },
+      "meaning": {
+        "zh": "间距从 8 拉到 24，整排自己让开",
+        "en": "The autolayout Gap Dial move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "间距从 8 拉到 24，整排自己让开",
+        "en": "Show Autolayout Gap Dial on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.8s 框选描边入场；0.8–1.0s 预备回收；1.0–2.6s 徽章数字 8→24 逐格跳动，同帧把块逐格推开、测量线实时拉长；2.6–3.0s 屏息；3.0–3.8s 弹簧回弹归位；停到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-canvas-materialize-moves",
+      "index": 228,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "canvas-materialize-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "内容物化上画布两式（行倒卡／级联生成树）",
+        "en": "Canvas Materialize Moves"
+      },
+      "meaning": {
+        "zh": "输入一句话：一期播客的大纲",
+        "en": "The canvas Materialize Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "输入一句话：一期播客的大纲",
+        "en": "Show Canvas Materialize Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "B 式（级联生成树，采用）：0.3–1.3s 提示词打字；1.3–3.4s 节点逐层弹出，连线先于节点生长；停到 4.6s。A 式（行倒卡）可在 0.3–2.5s 把面板行沿弧线飞出变成卡片。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-card-stack",
+      "index": 230,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "card-stack",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "模板卡叠摞再扇形展开",
+        "en": "Card Stack"
+      },
+      "meaning": {
+        "zh": "九种玩法，先摞起来再摊开",
+        "en": "The card Stack move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "九种玩法，先摞起来再摊开",
+        "en": "Show Card Stack on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–2.0s 九张卡从下方逐张 spring 弹入、越落越快叠成一摞；2.0–2.4s 停一拍；2.4–3.4s 整摞一次性展成扇面（每张按序号偏转 6.5°、横移约 60px）；3.4–4.0s 中心卡被抽出；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-carousel-3d",
+      "index": 231,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "carousel-3d",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "三维卡片圆环自转",
+        "en": "Carousel 3D"
+      },
+      "meaning": {
+        "zh": "八期精选，一圈看完",
+        "en": "The carousel 3D move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "八期精选，一圈看完",
+        "en": "Show Carousel 3D on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–5s 圆环匀速自转（约 0.6 圈），每 45° 一次停靠分步；正前方卡被点亮；环下字幕随之换字；整段可无缝循环。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-chip-grid-single-select-blackout",
+      "index": 233,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "chip-grid-single-select-blackout",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "五选一胶囊点选反黑",
+        "en": "Chip Grid Single Select Blackout"
+      },
+      "meaning": {
+        "zh": "时长选哪个？十分钟，刚刚好",
+        "en": "The chip Grid Single Select Blackout move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "时长选哪个？十分钟，刚刚好",
+        "en": "Show Chip Grid Single Select Blackout on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.4s 五个选项 chip 以 3+2 居中排布逐个淡入；1.8s 选中帧先插一帧灰色按压块，随后 3 帧内底色变墨黑、文字变白，并做 1→1.04→1 的轻回弹；其余 chip 淡到 18% 但位置锁死；2.8–3.6s 余项归零，黑 chip 上移收窄，下方升起结算",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-deck-deal-flyin",
+      "index": 240,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "deck-deal-flyin",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "牌堆发牌飞入网格",
+        "en": "Deck Deal Flyin"
+      },
+      "meaning": {
+        "zh": "本月所有选题，一次发给你",
+        "en": "The deck Deal Flyin move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "本月所有选题，一次发给你",
+        "en": "Show Deck Deal Flyin on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.2s 牌堆停在胸口区并亮起；1.2–3.0s 一摞卡像发牌一样逐张硬加速甩进 3×2 的网格；3.0–3.6s 全部落定，整体轻微上浮；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-doc-park-left-pill-deal",
+      "index": 241,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "doc-park-left-pill-deal",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "文档左泊＋右侧药丸逐条发牌",
+        "en": "Doc Park Left Pill Deal"
+      },
+      "meaning": {
+        "zh": "结论一：先讲故事；结论二：再给数据；结论三：最后给行动",
+        "en": "The doc Park Left Pill Deal move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "结论一：先讲故事；结论二：再给数据；结论三：最后给行动",
+        "en": "Show Doc Park Left Pill Deal on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 文档占位卡向左滑出，只露约 35% 宽并微缩到 0.92；1.0s、2.2s、3.4s 三张药丸依次 outBack 弹入；每张落定后下方字幕逐词加深，下一张到来前整句淡出；左侧文档占位全程极缓慢滚动。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-document-typewriter-reveal",
+      "index": 242,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "document-typewriter-reveal",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "文档打字机写入",
+        "en": "Document Typewriter Reveal"
+      },
+      "meaning": {
+        "zh": "提纲：一、先听；二、再剪；三、后加字幕",
+        "en": "The document Typewriter Reveal move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "提纲：一、先听；二、再剪；三、后加字幕",
+        "en": "Show Document Typewriter Reveal on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3s 光标出现；0.5–2.2s 标题和三行正文逐字打出（每字约 45ms）；1.8–3.2s 右下角三个历史条目依次落入；3.4s 起整体轻微缓推 3%；停留到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-element-body-moves",
+      "index": 244,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "element-body-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "接触阴影离面抬升",
+        "en": "Element Body Moves (Contact Shadow Lift)"
+      },
+      "meaning": {
+        "zh": "这张卡，被我拎起来讲",
+        "en": "The element Body Moves (Contact Shadow Lift) move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这张卡，被我拎起来讲",
+        "en": "Show Element Body Moves (Contact Shadow Lift) on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.5–1.1s 卡片抬起：位移 -26px、scale 1.04；阴影同步放大并变淡；停 1.2s；2.3–3.0s 卡片落回，阴影收紧变深；停到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-list-reveal",
+      "index": 264,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "list-reveal",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "垂直列表逐项入场＋整体漂移",
+        "en": "List Reveal"
+      },
+      "meaning": {
+        "zh": "本期六个看点：开场、对话、案例、工具、总结、预告",
+        "en": "The list Reveal move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "本期六个看点：开场、对话、案例、工具、总结、预告",
+        "en": "Show List Reveal on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–2.2s 六项每隔 10 帧（0.33s）依次入场，scale 找位并软 back 轻微过冲；整个列表容器全程以匀速上移约 40px；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-list-stack-press",
+      "index": 265,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "list-stack-press",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "列表卡摞起＋压弹＋计数",
+        "en": "List Stack Press"
+      },
+      "meaning": {
+        "zh": "今天又攒了五个新点子",
+        "en": "The list Stack Press move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "今天又攒了五个新点子",
+        "en": "Show List Stack Press on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–2.4s 五张卡从底部逐张飞上摞起，每张间隔约 0.4s；每张落地压弹整摞（压下 6px 再弹回）；右上计数器同步跳一格；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-magician-card-flourish",
+      "index": 267,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "magician-card-flourish",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "魔术卡牌甩出登场",
+        "en": "Magician Card Flourish"
+      },
+      "meaning": {
+        "zh": "本期要点：一句话讲清楚什么叫节奏",
+        "en": "The magician Card Flourish move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "本期要点：一句话讲清楚什么叫节奏",
+        "en": "Show Magician Card Flourish on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3s 前后星芒闪现 0.3s；0.6–1.8s 卡片从闪光点弹射、自旋并沿弧线放大飞向画面；1.8s 硬定格；1.8–2.4s 光脉冲和扫光；2.4–3.8s 右侧文案逐行揭示；停到 4.6s 后淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-orbit-ring-title-open",
+      "index": 272,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "orbit-ring-title-open",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "卡片环绕公转＋标题落定",
+        "en": "Orbit Ring Title Open"
+      },
+      "meaning": {
+        "zh": "一整套剪辑玩法，都在这一期",
+        "en": "The orbit Ring Title Open move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一整套剪辑玩法，都在这一期",
+        "en": "Show Orbit Ring Title Open on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.0s 环撑开，卡片开始匀速公转（5s 约转 0.55 圈）；1.2–2.4s 两级标题逐字解糊下沉；2.4s 关键词到位，荧光色块自左横扫 0.4s，扫过的字反白；之后副行浮出；4.5s 起标题淡出，环继续转。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-picker-carousel-feature-cycle",
+      "index": 278,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "picker-carousel-feature-cycle",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "竖向选择器逐项吸附",
+        "en": "Picker Carousel Feature Cycle"
+      },
+      "meaning": {
+        "zh": "这一期，我们讲：转写、剪辑、字幕、封面",
+        "en": "The picker Carousel Feature Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期，我们讲：转写、剪辑、字幕、封面",
+        "en": "Show Picker Carousel Feature Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–0.6s 入场；0.8s、1.8s、2.8s 三次吸附切换，每次 0.5s outQuint 减速，吸附后完全静止至少 0.4s；焦点药丸每次 scaleY 轻呼吸；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-pill-slot-cycle",
+      "index": 280,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "pill-slot-cycle",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "句中词槽老虎机轮换",
+        "en": "Pill Slot Cycle"
+      },
+      "meaning": {
+        "zh": "一个技能，做到：转写、剪辑、字幕、封面",
+        "en": "The pill Slot Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一个技能，做到：转写、剪辑、字幕、封面",
+        "en": "Show Pill Slot Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.4s 句干入场；每个功能词每 0.7s 滚一格，共 4 词（0.4–3.2s）；3.2–3.6s 收束成完整句子；停留到 4.5s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-product-card-progressive-assemble",
+      "index": 282,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "product-card-progressive-assemble",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "详情卡逐字段自建",
+        "en": "Product Card Progressive Assemble"
+      },
+      "meaning": {
+        "zh": "本期节目卡：标题、分类、时长，逐项填好",
+        "en": "The product Card Progressive Assemble move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "本期节目卡：标题、分类、时长，逐项填好",
+        "en": "Show Product Card Progressive Assemble on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3s 填充光标出现；0.5–1.0s 封面占位 pop；1.0–1.5s 标题；1.5–1.9s 分类 pill；1.9–2.6s 原价出现并被划线降级、强调色新价 spring 跳出；2.6–3.6s 正文逐行揭示并有高亮块由左向右刷过；3.6–4.2s 色卡点亮；4.2–",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-research-card-stack-scroll",
+      "index": 286,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "research-card-stack-scroll",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "论文卡逐张飞入叠压",
+        "en": "Research Card Stack Scroll"
+      },
+      "meaning": {
+        "zh": "这一期，我们读了十三篇资料",
+        "en": "The research Card Stack Scroll move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期，我们读了十三篇资料",
+        "en": "Show Research Card Stack Scroll on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–3.5s 每 12 帧（0.4s）一张卡沿右下轴线飞入中心叠压，共 8 张，落位带 1 帧压缩；只有最上一张全清晰渲染；下方卡按深度递增模糊、变暗，只露标题条；背景横向网格同步下移作速度参照；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-row-embed",
+      "index": 289,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "row-embed",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "内容行从空中降下嵌入",
+        "en": "Row Embed"
+      },
+      "meaning": {
+        "zh": "三件事，一条条嵌进来",
+        "en": "The row Embed move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "三件事，一条条嵌进来",
+        "en": "Show Row Embed on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–2.0s 三行依次（间隔 0.4s）从上方 rotateX 收平降下嵌入；嵌入瞬间底边亮一道强调色的缝（0.2s）；停到 4.4s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-scanline-assemble-flyin",
+      "index": 293,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "scanline-assemble-flyin",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "扫描线驱动组件飞入装配",
+        "en": "Scanline Assemble Flyin"
+      },
+      "meaning": {
+        "zh": "边扫描，边搭起来",
+        "en": "The scanline Assemble Flyin move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "边扫描，边搭起来",
+        "en": "Show Scanline Assemble Flyin on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–4.0s 一条亮扫描线自上而下掠过蓝图画板；扫到每个虚线槽位，该处组件从画外飞入过冲贴合，带方向性残影模糊与落位咬合角标；扫完整页恰好装配完成。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-scroll-brake-moves",
+      "index": 294,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "scroll-brake-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "长卷急刹两式（精准停位／准星咬合）",
+        "en": "Scroll Brake Moves"
+      },
+      "meaning": {
+        "zh": "一年更新了上百次，今天这条最重要",
+        "en": "The scroll Brake Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一年更新了上百次，今天这条最重要",
+        "en": "Show Scroll Brake Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 基本款：0.2–2.8s 长卷高速掠过糊成色带，指数减速精准停在目标条；目标条抬升高亮、其余退暗（2.8–3.4s）；B 组合款：停点同帧准星咬合并带打击感；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-slam-entrance-moves",
+      "index": 297,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "slam-entrance-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "高能砸入三式",
+        "en": "Slam Entrance Moves"
+      },
+      "meaning": {
+        "zh": "重点，砸在这里",
+        "en": "The slam Entrance Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "重点，砸在这里",
+        "en": "Show Slam Entrance Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–0.7s 卡片以夸张透视甩入并「啪」地弹平；0.7–1.2s 冲击余波波及邻卡；停到 4.6s。三式（透视急停／比分砸落／冲击套件）选一使用。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-spotlight-hero-card",
+      "index": 299,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "spotlight-hero-card",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "聚光灯锁定主角卡片",
+        "en": "Spotlight Hero Card"
+      },
+      "meaning": {
+        "zh": "这一条，是整期最值钱的一句",
+        "en": "The spotlight Hero Card move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一条，是整期最值钱的一句",
+        "en": "Show Spotlight Hero Card on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.4s 画面压暗到 45%；0.4–1.6s 一束聚光从左向右扫过胸口区，在 1.6s 锁定主卡；1.6–2.2s 卡片弹起悬浮并加大阴影；2.2–3.4s 轮廓光束沿卡片边缘绕两圈；3.4–4.0s 压暗恢复；停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-type-and-filter",
+      "index": 312,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "type-and-filter",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "打字筛选网格收敛成一张卡",
+        "en": "Type And Filter"
+      },
+      "meaning": {
+        "zh": "搜一下：剪辑",
+        "en": "The type And Filter move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "搜一下：剪辑",
+        "en": "Show Type And Filter on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.2–1.2s 搜索框里逐字打字；1.2–2.0s 网格卡逐张淡出，收敛成唯一一张；2.2s 点击涟漪；2.4–3.2s 卡片展开成详情条；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-vertical-word-roll-blur-cycle",
+      "index": 320,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "vertical-word-roll-blur-cycle",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "竖向滚轮换词（相邻行失焦）",
+        "en": "Vertical Word Roll Blur Cycle"
+      },
+      "meaning": {
+        "zh": "为 创作者 · 剪辑师 · 主播 打造",
+        "en": "The vertical Word Roll Blur Cycle move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "为 创作者 · 剪辑师 · 主播 打造",
+        "en": "Show Vertical Word Roll Blur Cycle on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 静置；三次换词在 0.6s、1.7s、2.8s，每次 0.55s（前七成 outQuint，后三成 outBack）；3.6s 起整组淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-wall-reveal-moves",
+      "index": 322,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "wall-reveal-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "整墙批量入场两式（便当格点亮／蓝图描线）",
+        "en": "Wall Reveal Moves"
+      },
+      "meaning": {
+        "zh": "六块内容，一次亮相",
+        "en": "The wall Reveal Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "六块内容，一次亮相",
+        "en": "Show Wall Reveal Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 式 0.3–2.6s 便当格按序逐格点亮（原位显形不位移）；B 式 0.3–2.0s 先蓝图线框逐段画出，2.0–3.4s 区域逐块点亮；选一式使用，停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-042",
+      "index": 334,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "042",
+      "orig_num": 42,
+      "scene": "竖屏",
+      "name": {
+        "zh": "包豪斯辟谣海报卡",
+        "en": "Bauhaus myth-busting poster"
+      },
+      "meaning": {
+        "zh": "错误说法「喝热水能排毒」→ 红章「错！」→ 正确说法「肝肾才是排毒器官」",
+        "en": "The bauhaus myth-busting poster card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "错误说法「喝热水能排毒」→ 红章「错！」→ 正确说法「肝肾才是排毒器官」",
+        "en": "Show Bauhaus myth-busting poster on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 卡片的几何装饰就位；0.4–0.9s「错！」章砸下，错误说法逐字打出；0.9–3s 错误句被红线划掉；3–5s 正确说法蓝底滑入。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-056",
+      "index": 340,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "056",
+      "orig_num": 56,
+      "scene": "竖屏",
+      "name": {
+        "zh": "90 年代电脑窗口",
+        "en": "90s pixel computer screen"
+      },
+      "meaning": {
+        "zh": "窗口标题「小技巧.exe」，里面三条要点，光标点击「确定」",
+        "en": "The 90s pixel computer screen card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "窗口标题「小技巧.exe」，里面三条要点，光标点击「确定」",
+        "en": "Show 90s pixel computer screen on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 光标双击图标；0.5–1s 窗口以放大轮廓框的方式弹开，标题逐字打出；1–4s 三条要点逐行出现并带勾选；4–5s 光标点「确定」，窗口收起。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-120",
+      "index": 355,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "120",
+      "orig_num": 120,
+      "scene": "竖屏",
+      "name": {
+        "zh": "活页方格笔记本",
+        "en": "Living grid notebook"
+      },
+      "meaning": {
+        "zh": "日期「12月11日」，手写标题「三个要点」，下面 3 条逐条写出",
+        "en": "The living grid notebook card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "日期「12月11日」，手写标题「三个要点」，下面 3 条逐条写出",
+        "en": "Show Living grid notebook on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–1s 笔记本页从右侧翻入，日期笔画写出；1–2.2s 手写标题笔画由左向右出现，红色数字加波浪下划线；2.2–3.8s 三条要点依次写出；3.8–5s 红笔圈出一条。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    },
+    {
+      "id": "lr-top-danh-sach",
+      "index": 369,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "top-danh-sach",
+      "orig_num": 6,
+      "scene": "竖屏",
+      "name": {
+        "zh": "榜单型口播",
+        "en": "Top N list"
+      },
+      "meaning": {
+        "zh": "「第一，别急着买；第二，先比价」",
+        "en": "The top N list card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「第一，别急着买；第二，先比价」",
+        "en": "Show Top N list on the vertical presenter."
+      },
+      "timing": {
+        "zh": "每个条目出现时弹出编号卡「#1」「#2」，字幕自右滑入；末尾 4.5s 总结清单勾选。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    },
+    {
+      "id": "lr-huong-dan-buoc",
+      "index": 371,
+      "group": "points",
+      "kind": "overlay",
+      "orig_id": "huong-dan-buoc",
+      "orig_num": 8,
+      "scene": "竖屏",
+      "name": {
+        "zh": "分步教程",
+        "en": "Step-by-step tutorial"
+      },
+      "meaning": {
+        "zh": "「第一步：打开设置，第二步：点保存」",
+        "en": "The step-by-step tutorial card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "「第一步：打开设置，第二步：点保存」",
+        "en": "Show Step-by-step tutorial on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.4s 步骤卡「第 1 步」弹出；字幕逐字打字机；2.5s 换「第 2 步」；4.5s 底部显示进度「2/3」。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels/tree/a400f553cd34e1c8bbdc6abc31ce76f276b069d0/edit-styles"
+    }
+  ]
+}

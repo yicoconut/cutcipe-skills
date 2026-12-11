@@ -1,0 +1,21 @@
+{
+  "name": "cutcipe-library",
+  "version": "1.0.0",
+  "description": "Cutcipe 剪辑配方 - 视频编辑动画术语库",
+  "scripts": {
+    "build": "node tools/build.js",
+    "dev": "npm run build && node tools/serve.js",
+    "preview": "node tools/serve.js"
+  },
+  "keywords": [
+    "cutcipe",
+    "video-editing",
+    "animations",
+    "motion-library"
+  ],
+  "author": "Cutcipe",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "items": [
+    {
+      "id": "cta-follow",
+      "index": 24,
+      "kind": "overlay",
+      "name": {
+        "zh": "关注引导",
+        "en": "Follow CTA"
+      },
+      "meaning": {
+        "zh": "最后一句弹出关注贴纸，循环回到开头时贴纸已经消失。",
+        "en": "A follow sticker pops on the last line and is gone again when the loop restarts."
+      },
+      "prompt": {
+        "zh": "在结尾加关注引导。用样片的行动句，黄底贴纸，放在安全区底部，不要挡脸。",
+        "en": "End with a follow CTA. Use the sample call to action on a yellow sticker in the lower safe zone, off the face."
+      },
+      "timing": {
+        "zh": "3.95 秒弹入，4.85 秒开始淡出，5 秒时完全消失。",
+        "en": "Pop in at 3.95s, start fading at 4.85s, and be gone at 5s."
+      },
+      "specs": [
+        {
+          "zh": "入场弹簧 spring(w=15, d=6)",
+          "en": "Entrance spring spring(w=15, d=6)"
+        },
+        {
+          "zh": "左侧一个钴蓝圆点代替播放头，效果里不用红色",
+          "en": "A cobalt dot stands in for the playhead. Effects do not use red"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Call_to_action_(marketing)"
+    },
+    {
+      "id": "motion-particles",
+      "index": 63,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "particles",
+      "orig_num": 15,
+      "name": {
+        "zh": "粒子喷射",
+        "en": "Particle Burst"
+      },
+      "meaning": {
+        "zh": "庆祝/结尾氛围，纯图形。",
+        "en": "Particles spray up from the safe-zone floor and fall."
+      },
+      "prompt": {
+        "zh": "🎉「关注我，每天学一招 AI 剪辑」",
+        "en": "Spray particles behind a follow line."
+      },
+      "timing": {
+        "zh": "说到「太厉害了」或结尾关注引导时喷一次：粒子从发射点向上 250–400px/s、横向 ±190px/s 喷出，重力 470px/s² 回落；每个寿命 ≤1.5s，前 0.06s 淡入、最后 30% 淡出，同时旋转。",
+        "en": "Upward speed, then gravity. Each particle fades out."
+      },
+      "specs": [
+        {
+          "zh": "原卡发射点在底部中央，底部有一个发射口图形。竖屏把发射点放在 y≈1460 的安全区底边附近（x≈486），粒子向上喷到 y 1000 左右后落下，不进入脸部核心区；或从左右两侧 x 100 / x 860 向中间喷。粒子是圆、方、三角，4 色，尺寸 12–24px。底部 440px 平台区不放发射口。",
+          "en": "Emitter near y 1460. Particles stay below the face. No launcher in the platform strip."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/015.txt"
+    },
+    {
+      "id": "motion2-pulse",
+      "index": 76,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "pulse",
+      "orig_num": 125,
+      "name": {
+        "zh": "心跳脉冲",
+        "en": "Heartbeat Pulse"
+      },
+      "meaning": {
+        "zh": "心跳脉冲",
+        "en": "A heart double-beats two or three times."
+      },
+      "prompt": {
+        "zh": "❤ 点个赞",
+        "en": "Pulse a heart on Like this."
+      },
+      "timing": {
+        "zh": "结尾『如果有用就点个赞』时出现；每次『咚-咚』双跳约 1.1–1.2s（原版 1.175s 一次双跳），5s 内做 2–3 次，片尾前淡出。",
+        "en": "A large beat then a small one, about every 1.16s."
+      },
+      "specs": [
+        {
+          "zh": "自绘珊瑚色爱心（约 160px）加小字『点个赞』，放在左下安全区 (260, 1200)。缩放 = 1 + 0.26·G(0.2s) + 0.15·G(0.44s)，G 是高斯鼓包，形成一大一小的双跳；两圈爱心描边从 1.2 倍扩散到 2.4 倍、0.8s、透明度 0.75→0。扩散圈最大直径约 380px，所以中心别放太靠右，保证圈不越过 x=900。位置避开人脸。",
+          "en": "Rings stay left of x 900."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/125.txt"
+    },
+    {
+      "id": "lp-preloader",
+      "index": 135,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "preloader",
+      "orig_num": 89,
+      "name": {
+        "zh": "加载百分比开场",
+        "en": "Loading-percent opener"
+      },
+      "meaning": {
+        "zh": "人物先缩小留在画面里，百分比跑完后再放大回来。",
+        "en": "The presenter shrinks and stays visible while the percent runs, then grows back."
+      },
+      "prompt": {
+        "zh": "正在生成你的第一支爆款剪辑 0% → 100%",
+        "en": "Building your first cut, from 0% to 100%."
+      },
+      "timing": {
+        "zh": "0 到 1.75 秒百分比先快后慢走到 100，随后 0.55 秒人物放大，字淡掉。",
+        "en": "The percent runs to 100 by 1.75s, then the presenter grows back over about 0.55s."
+      },
+      "specs": [
+        {
+          "zh": "全屏深色底，但人物缩到约一半，脸一直看得见。数字在缩小后的身体下方。",
+          "en": "A dark full frame, with the presenter at about half size so the face stays visible. The number sits below the shrunk body."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/089.txt"
+    },
+    {
+      "id": "lp2-countdown-timer",
+      "index": 162,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "countdown-timer",
+      "orig_num": 164,
+      "name": {
+        "zh": "限时倒计时",
+        "en": "Countdown timer"
+      },
+      "meaning": {
+        "zh": "活动倒计时从 02:15:04 起，变化的数字向上翻。",
+        "en": "A countdown starts at 02:15:04 and the changing digits roll up."
+      },
+      "prompt": {
+        "zh": "限时福利：今天结束前下单",
+        "en": "A limited offer, counting down."
+      },
+      "timing": {
+        "zh": "大约每 0.7 秒翻一次，翻页本身 0.32 秒。",
+        "en": "A digit rolls about every 0.7s, and the roll takes 0.32s."
+      },
+      "specs": [
+        {
+          "zh": "放在 x 72、y 1060 一带。数字块橙色，文案「距活动结束」。",
+          "en": "Sits around x 72, y 1060. Orange digit blocks, with an offer-ends line."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/164.txt"
+    },
+    {
+      "id": "lp2-like-button-animation",
+      "index": 164,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "like-button-animation",
+      "orig_num": 166,
+      "name": {
+        "zh": "点赞爆粒子",
+        "en": "Like heart burst"
+      },
+      "meaning": {
+        "zh": "心形先缩小再弹开，红圈和粒子散出去，计数从 128 翻到 129。",
+        "en": "The heart shrinks, pops, throws a ring and six bits, and the count rolls from 128 to 129."
+      },
+      "prompt": {
+        "zh": "觉得有用，双击点个赞",
+        "en": "Tap like if this helped."
+      },
+      "timing": {
+        "zh": "1.45 秒触发，弹跳大约 1 秒，3.8 秒后淡出。",
+        "en": "Fires at 1.45s, settles within about a second, and fades after 3.8s."
+      },
+      "specs": [
+        {
+          "zh": "心形在 x 136、y 1300，左侧。计数在其右边。",
+          "en": "The heart is at x 136, y 1300. The count sits to its right."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/166.txt"
+    },
+    {
+      "id": "lp3-reveal-footer",
+      "index": 172,
+      "group": "cta",
+      "kind": "footage",
+      "orig_id": "reveal-footer",
+      "orig_num": 246,
+      "name": {
+        "zh": "揭示式片尾卡",
+        "en": "Reveal-footer end card"
+      },
+      "meaning": {
+        "zh": "人物缩小上移，露出底部的蓝色关注卡。",
+        "en": "The host shrinks upward and a blue follow card shows underneath."
+      },
+      "prompt": {
+        "zh": "关注我，下期继续",
+        "en": "Follow for the next one."
+      },
+      "timing": {
+        "zh": "3.05 秒起到 4.55 秒揭开。",
+        "en": "The reveal runs from 3.05s to 4.55s."
+      },
+      "specs": [
+        {
+          "zh": "片尾卡在 y 1480–1920。人物缩到大约 0.74，脸留在画面里。",
+          "en": "The card is y 1480–1920. The host scales to about 0.74 and the face stays on screen."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/246.txt"
+    },
+    {
+      "id": "lp3-scratch-to-reveal",
+      "index": 179,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "scratch-to-reveal",
+      "orig_num": 253,
+      "name": {
+        "zh": "刮刮卡揭晓",
+        "en": "Scratch-card reveal"
+      },
+      "meaning": {
+        "zh": "硬币沿之字刮开涂层，露出福利和立减。",
+        "en": "A coin scratches a zigzag and uncovers the perk."
+      },
+      "prompt": {
+        "zh": "揭晓：立减 30",
+        "en": "The reveal: 30 off."
+      },
+      "timing": {
+        "zh": "0.45 秒到 2.45 秒刮开，然后涂层淡掉。",
+        "en": "The scratch runs from 0.45s to 2.45s, then the coat fades."
+      },
+      "specs": [
+        {
+          "zh": "卡片 760×280，x 72、y 1080。涂层是自制斜纹。",
+          "en": "The card is 760 by 280 at y 1080. The coat is a drawn stripe."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/253.txt"
+    },
+    {
+      "id": "ui-badge",
+      "index": 213,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "badge",
+      "orig_num": 71,
+      "name": {
+        "zh": "通知角标计数",
+        "en": "Notification badge counter"
+      },
+      "meaning": {
+        "zh": "铃铛角标从 1 数到 3，点一下铃铛后数字缩掉。",
+        "en": "The bell badge counts from 1 to 3, then a tap shrinks the number away."
+      },
+      "prompt": {
+        "zh": "关注之后，新消息会一条条提醒你。",
+        "en": "After you follow, new notes arrive one by one."
+      },
+      "timing": {
+        "zh": "0.55、1.15、1.75 秒各加一条，2.85 秒清掉。",
+        "en": "Counts land at 0.55, 1.15 and 1.75s, then clear at 2.85s."
+      },
+      "specs": [
+        {
+          "zh": "铃铛在 x 72、y 1280。角标半径 28。右侧 180px 留空。",
+          "en": "The bell is at x 72, y 1280. The badge radius is 28. The right 180px stays empty."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/071.txt"
+    },
+    {
+      "id": "ui-empty-state",
+      "index": 214,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "empty-state",
+      "orig_num": 72,
+      "name": {
+        "zh": "空状态引导卡",
+        "en": "Empty state prompt"
+      },
+      "meaning": {
+        "zh": "两行模板滑走之后，空盒子和添加按钮留下来，请人去做第一个。",
+        "en": "Two template rows slide away, then an empty box and an add button ask for the first one."
+      },
+      "prompt": {
+        "zh": "这里还是空的。点这里，开始第一个模板。",
+        "en": "Nothing is here yet. Tap here and start the first template."
+      },
+      "timing": {
+        "zh": "0.7 秒和 1.4 秒各滑走一行，1.75 秒空状态出现，3.05 秒点添加。",
+        "en": "Rows leave at 0.7s and 1.4s, the empty state arrives at 1.75s, and add is tapped at 3.05s."
+      },
+      "specs": [
+        {
+          "zh": "空盒线稿 200×140，x 440、y 1080。按钮 280×80，y 1330。",
+          "en": "The box outline is 200 by 140 at x 440, y 1080. The button is 280 by 80 at y 1330."
+        }
+      ],
+      "source": "https://github.com/showheyohtaki/motion-prompt/blob/main/api/v1/en/e/072.txt"
+    },
+    {
+      "id": "sc-brand-ink-open",
+      "index": 227,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "brand-ink-open",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "墨线十字准星＋字标压印开场",
+        "en": "Brand Ink Open"
+      },
+      "meaning": {
+        "zh": "「剪辑聊天室」第 12 期：AI 怎么剪口播",
+        "en": "The brand Ink Open move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "「剪辑聊天室」第 12 期：AI 怎么剪口播",
+        "en": "Show Brand Ink Open on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.0s 墨线十字准星先竖后横描出，1.0s 起淡出；0.8–1.7s 字标逐字压印（每字间隔 60ms）；1.6–2.5s 副标打字机逐字出现；静止停留到 4.1s；4.1–4.8s 整体上浮 40px 并淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-grain-dissolve",
+      "index": 254,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "grain-dissolve",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "整句爆裂成颗粒再凝成字标",
+        "en": "Grain Dissolve"
+      },
+      "meaning": {
+        "zh": "这一期的全部内容，归结为一个词：节奏",
+        "en": "The grain Dissolve move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期的全部内容，归结为一个词：节奏",
+        "en": "Show Grain Dissolve on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 整句出现；0.5–1.0s 爆裂成沸腾颗粒，并浮现斜纹选区框；1.0–1.8s 噪点云急速凝聚成更大号发光短字标「节奏」；位移衰减归零定格；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-icon-field-colorize",
+      "index": 256,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "icon-field-colorize",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "灰阶图标点阵翻彩",
+        "en": "Icon Field Colorize"
+      },
+      "meaning": {
+        "zh": "一期节目，七种玩法",
+        "en": "The icon Field Colorize move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "一期节目，七种玩法",
+        "en": "Show Icon Field Colorize on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–1.5s 灰色小图形错峰浮现铺满胸口区；1.5–2.0s 停一拍；2.0–2.7s 三道品牌色横带波纹由上而下扫过，把灰色翻成彩色；2.7s 后保持彩色，4.4s 起整体淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-icon-performance-moves",
+      "index": 257,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "icon-performance-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "图标求关注连跳",
+        "en": "Icon Performance Moves"
+      },
+      "meaning": {
+        "zh": "点一下小铃铛，不错过下一期",
+        "en": "The icon Performance Moves move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "点一下小铃铛，不错过下一期",
+        "en": "Show Icon Performance Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.3–2.8s 图标连跳 3 次（高度递增 60→90→120px），每次落地压扁（scaleY 0.8）并回弹；2.8–3.4s 落定；3.4s 起图标旁的文案浮现；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-letterspace-materialize",
+      "index": 261,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "letterspace-materialize",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "大字距字标结晶描画",
+        "en": "Letterspace Materialize"
+      },
+      "meaning": {
+        "zh": "剪 辑 聊 天 室",
+        "en": "The letterspace Materialize move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "剪 辑 聊 天 室",
+        "en": "Show Letterspace Materialize on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.4s 起所有字母同帧起笔，到 2.4s 笔画同帧齐收成词（约 2s 连续描画）；2.4–4.2s 终态静置，4.2–4.8s 淡出。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-logo-shrink-wordmark-lockup",
+      "index": 266,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "logo-shrink-wordmark-lockup",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "霓虹大环收束成标志再组字标",
+        "en": "Logo Shrink Wordmark Lockup"
+      },
+      "meaning": {
+        "zh": "剪辑聊天室 · 下期再见",
+        "en": "The logo Shrink Wordmark Lockup move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "剪辑聊天室 · 下期再见",
+        "en": "Show Logo Shrink Wordmark Lockup on the podcast frame."
+      },
+      "timing": {
+        "zh": "0.1–1.2s 缺口大环快速收束成中央实心小白点；1.2–1.5s 过冲刹车时换成标志；1.5–2.2s 标志左移让位，字标字母逐个滑入完成 lockup；2.4–3.0s 强调色标语收尾；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-neon-triple-marquee",
+      "index": 271,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "neon-triple-marquee",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "三行对向霓虹跑马灯",
+        "en": "Neon Triple Marquee"
+      },
+      "meaning": {
+        "zh": "剪 · 辑 · 聊 · 天",
+        "en": "The neon Triple Marquee move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "剪 · 辑 · 聊 · 天",
+        "en": "Show Neon Triple Marquee on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 三行逐行点火上电；0.6–4.0s 奇偶行反向匀速无限横滚，三行按 1/3 相位轮流点亮；4.0–4.6s 逐行断电。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-outro-group-photo-launch",
+      "index": 274,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "outro-group-photo-launch",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "元素飞来围住字标合影",
+        "en": "Outro Group Photo Launch"
+      },
+      "meaning": {
+        "zh": "这一期的所有玩法，都在这里了",
+        "en": "The outro Group Photo Launch move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这一期的所有玩法，都在这里了",
+        "en": "Show Outro Group Photo Launch on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.6s 舞台光渐亮；0.4–2.0s 六个代表元素从四面八方飞来围住字标；2.0–2.6s 字标压轴登场；2.6–3.4s 金尘飘落、整体轻推近 1.03；停到 4.8s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-spotlight-sweep-moves",
+      "index": 300,
+      "group": "cta",
+      "kind": "footage",
+      "orig_id": "spotlight-sweep-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "黑场聚光显影（角落扩张点亮）",
+        "en": "Spotlight Sweep Moves"
+      },
+      "meaning": {
+        "zh": "灯亮之前，什么都看不见",
+        "en": "The spotlight Sweep Moves move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "灯亮之前，什么都看不见",
+        "en": "Show Spotlight Sweep Moves on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.5s 近乎全黑；0.5–2.4s 径向聚光从左下角匀速扩张，把整个画面点亮；2.4–3.0s 光斑边缘过曝一圈并回落；停到片尾。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-trailer-grammar-moves",
+      "index": 309,
+      "group": "cta",
+      "kind": "footage",
+      "orig_id": "trailer-grammar-moves",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "预告片前置速剪钩子",
+        "en": "Trailer Grammar Moves (Bumper)"
+      },
+      "meaning": {
+        "zh": "先给你三个镜头，然后正片开始",
+        "en": "The trailer Grammar Moves (Bumper) move treats the podcast frame inside the five second sample."
+      },
+      "prompt": {
+        "zh": "先给你三个镜头，然后正片开始",
+        "en": "Show Trailer Grammar Moves (Bumper) on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–0.3s、0.3–0.6s、0.6–0.9s 三个 9 帧速剪镜头（同一条样片的三个不同裁切或时间点）；0.9–1.4s 黑场静默一拍；1.4–5.0s 正式开场，标题落定。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "原片处理，时间折进这 5 秒。不使用第三方贴图、标志或声音。",
+          "en": "Footage treatment mapped onto the five second sample. No third-party textures, marks, or audio."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-ui-strip-away-outro",
+      "index": 317,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "ui-strip-away-outro",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "点击后界面蒸发只剩按钮（减法收尾）",
+        "en": "UI Strip Away Outro"
+      },
+      "meaning": {
+        "zh": "点一下「关注」，剩下的交给我们",
+        "en": "The uI Strip Away Outro move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "点一下「关注」，剩下的交给我们",
+        "en": "Show UI Strip Away Outro on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.1s 光标就位；1.1s 点击；1.1–2.4s 周围占位 UI 从外围到中心层层错峰蒸发；2.4–3.4s 按钮滑到胸口区中心并放大；3.4–4.2s 按钮淡出，交棒字标；停到 4.8s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-ui-to-brand-morph",
+      "index": 318,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "ui-to-brand-morph",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "UI 元素变形成品牌符号",
+        "en": "UI To Brand Morph"
+      },
+      "meaning": {
+        "zh": "这就是我们的名字",
+        "en": "The uI To Brand Morph move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "这就是我们的名字",
+        "en": "Show UI To Brand Morph on the podcast frame."
+      },
+      "timing": {
+        "zh": "A 式：0.3–1.0s 图标沿 Y 轴翻扁成竖线；1.0–1.8s 竖线撑开成标志，琥珀斜切随后划入；1.8–3.2s 字标逐字落定；B 式：输入框收缩成取景框竖笔、三块图元落进槽位拼成标志；选一式，停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "sc-white-flash-logo-simplify-cut",
+      "index": 323,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "white-flash-logo-simplify-cut",
+      "orig_num": null,
+      "scene": "播客",
+      "name": {
+        "zh": "白闪降维（流光字标到扁平字标）",
+        "en": "White Flash Logo Simplify Cut"
+      },
+      "meaning": {
+        "zh": "关注我们，下期见",
+        "en": "The white Flash Logo Simplify Cut move plays on the podcast frame, below the face."
+      },
+      "prompt": {
+        "zh": "关注我们，下期见",
+        "en": "Show White Flash Logo Simplify Cut on the podcast frame."
+      },
+      "timing": {
+        "zh": "0–1.4s 彩色流光字标静置，斜向高光扫过一次；1.4–1.7s 蓄力；1.7–1.85s 从字心炸出一记白闪过曝；1.85–2.4s 曝光回落，同位置已是扁平单色字标；停到 4.6s。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "画在 y 1000 以下，脸部 x 300–780、y 400–900 留空。图形都是自制的。",
+          "en": "Drawn below y 1000. The face box stays clear. Marks are drawn, not imported."
+        }
+      ],
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "lr-071",
+      "index": 343,
+      "group": "cta",
+      "kind": "overlay",
+      "orig_id": "071",
+      "orig_num": 71,
+      "scene": "竖屏",
+      "name": {
+        "zh": "金色天鹅绒幕布拉开",
+        "en": "Gold velvet-curtain opera stage"
+      },
+      "meaning": {
+        "zh": "幕布拉开，聚光灯照在口播人物上，下方金字「欢迎光临」",
+        "en": "The gold velvet-curtain opera stage card plays on the vertical frame."
+      },
+      "prompt": {
+        "zh": "幕布拉开，聚光灯照在口播人物上，下方金字「欢迎光临」",
+        "en": "Show Gold velvet-curtain opera stage on the vertical presenter."
+      },
+      "timing": {
+        "zh": "0–0.5s 红色幕布闭合并轻晃；0.5–1.5s 幕布向两侧拉开；1.5–3s 聚光圆圈亮起，圈外压暗；3–5s 金字标题淡入。",
+        "en": "Timed inside the five second sample."
+      },
+      "specs": [
+        {
+          "zh": "叠层避开脸部 x 300–780、y 400–900。字体按这条规格里写的 OFL 字体。",
+          "en": "Drawn off the face box. Type uses the OFL families named for this card."
+        }
+      ],
+      "source": "https://github.com/lumtekvn/lumreels"
+    }
+  ]
+}
