@@ -59,7 +59,7 @@ function prompt(row, lang) {
 function guide(row, lang) {
   const cell = `Cutcipe.get("${row.pack}").cells[${row.packIndex}]`;
   return [
-    '', `${row.sceneId} · ${home}#${row.id}`,
+    '', `${row.sceneId} · ${home}#${pad(row.index)} · slug: ${row.id}`,
     lang === 'zh' ? '画布参考实现及许可证见 references/cutcipe-renderers.js。样例时间轴仅用于预览，请依原片和实际口播重排。' :
       'Canvas demo and notices in references/cutcipe-renderers.js. Retarget preview timing to the real footage and speech.',
     `${cell}(ctx, 1080, 1920, cueSeconds, { video, plateA, stills });`,
@@ -70,7 +70,7 @@ function guide(row, lang) {
 
 export async function run({ flags, command, args }, { emit, openBrowser, CliError, EXIT, MAX_GET }) {
   const fail = (message, code = EXIT.USAGE) => { throw new CliError(code, message); };
-  if (flags.version) return console.log('Cutcipe 1.0.0');
+  if (flags.version) return console.log('Cutcipe 1.0.1');
   if (!command || command === 'help' || flags.help) return console.log(help);
   const lang = flags.lang || (/\p{Script=Han}/u.test(args.join(' ')) ? 'zh' : 'en');
   if (!['zh', 'en'].includes(lang)) fail('Use --lang zh or en for Cutcipe. Japanese: --upstream --lang ja.');

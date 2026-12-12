@@ -27,7 +27,8 @@ try {
   assert(call('get', '#003').includes('#003 Bilingual captions'));
   assert.equal(call('get', '3'), call('get', 'https://cutcipe.com/#caption-bilingual'));
   assert(call('get', '215').includes('#215 Assemble Then Type Flyin'));
-  assert(call('get', '327').includes('/#lr-007'));
+  assert(call('get', '327').includes('/#327 · slug: lr-007'));
+  assert.equal(call('get', '003'), call('get', 'https://cutcipe.com/?lang=zh#003'));
   assert(call('list', '--pack', 'caption').includes('#003'));
   assert(call('--upstream', '--help').includes('showheyohtaki'));
   for (const invalid of ['000', String(rows.length + 1), 'nonsense', 'https://example.org/#003']) {
@@ -45,7 +46,7 @@ try {
         const prompt = read(join(output, num(r) + '-prompt.txt'));
         assert(spec.startsWith(prompt), r.id);
         assert(spec.includes('Cutcipe.get("' + r.pack + '").cells[' + r.packIndex + ']'), r.id);
-        assert(spec.includes(r.sceneId + ' · https://cutcipe.com/#' + r.id), r.id);
+        assert(spec.includes(r.sceneId + ' · https://cutcipe.com/#' + num(r) + ' · slug: ' + r.id), r.id);
         assert(prompt.includes('#' + num(r) + ' ' + r.name[lang]), r.id);
         for (const part of [r.prompt, r.timing, r.meaning, ...r.specs]) assert(prompt.includes(part[lang]), r.id);
         assert(!/循环\s*5\s*秒|5[- ]second loop|loop (for )?5\s*s/i.test(prompt), r.id);
