@@ -30,7 +30,7 @@ class CliError extends Error {
 // ---------- arguments ----------
 
 const VALUE_FLAGS = new Set(['lang', 'pack', 'limit', 'out', 'timeout']);
-const BOOL_FLAGS = new Set(['refresh', 'help', 'version', 'no-open', 'local']);
+const BOOL_FLAGS = new Set(['upstream', 'refresh', 'help', 'version', 'no-open', 'local']);
 
 function parseArgs(argv) {
   const flags = {};
@@ -640,6 +640,11 @@ async function cmdPick(store, args, flags) {
 
 async function main() {
   const { flags, command, args } = parseArgs(process.argv.slice(2));
+  // Keep the two numbering systems separate, including lookup failures and cache misses.
+  if (!flags.upstream) {
+    const { run } = await import('./cutcipe.mjs');
+    return run({ flags, command, args }, { emit, openBrowser, CliError, EXIT, MAX_GET });
+  }
   if (flags.version) { console.log(VERSION); return; }
   if (flags.help || !command || command === 'help') { console.log(HELP); return; }
   if (flags.lang && !['ja', 'en'].includes(flags.lang)) throw new CliError(EXIT.USAGE, '--lang must be ja or en.');
