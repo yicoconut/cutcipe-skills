@@ -18,7 +18,7 @@ node "$SKILL_DIR/scripts/motion-prompt.mjs" search bilingual captions
 node "$SKILL_DIR/scripts/motion-prompt.mjs" prompt 003 --lang zh
 ```
 
-- `get` resolves up to eight IDs, slugs, or quoted `https://cutcipe.com/#caption-bilingual` links at a time. Match the returned name, slug and scene to the user’s selection. If they disagree, stop and check which effect the user intended. If an ID is missing, ask for its current Cutcipe link or prompt. Use `info` to check the installed catalog.
+- `get` resolves up to eight IDs, slugs, or quoted `https://cutcipe.com/#003` links at a time. Match the returned name, slug and scene to the user’s selection. If they disagree, stop and check which effect the user intended. If an ID is missing, ask for its current Cutcipe link or prompt. Use `info` to check the installed catalog.
 - `list` prints packs. `list --pack caption,beat` and `search <words> --limit 5` narrow choices. `pick` opens the gallery. Ask the user to paste their selected prompts back into the conversation.
 - `prompt` prints editable instructions. `get` adds a Canvas invocation and the corresponding browser code location. Use `--out <dir>` for files.
 - Without Node.js, read [cutcipe.json](references/cutcipe.json) one matching line at a time. Look up the exact `"index":3,` or `"id":"caption-bilingual"` and follow its timing, specifications and prompt.
