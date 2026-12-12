@@ -11,7 +11,7 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - talking-head-rough-cut — transcript-led cleanup for single-speaker videos and a timecoded cut list
 - talking-head-visual-preview — talking-head rough cut, bilingual captions, screen-recording B-roll and phonecall overlays
 - neon-video-hud — turn live-action street footage into an open-world HUD edit with an editable events file
-- motion-prompt — browse and adapt numbered motion, camera and interface effects from the upstream Motion Prompt library
+- motion-prompt — resolve and adapt Cutcipe gallery effects offline by Cutcipe ID or slug. Never substitute upstream numbers. Run `node scripts/test-motion.mjs` after catalog or skill changes
 
 House rules for editing workflows: keep the source aspect ratio; keep original audio, no sound effects unless asked;
 plan table → previews → render, waiting for the user's OK at each gate; check renders for glitch / black frames.
