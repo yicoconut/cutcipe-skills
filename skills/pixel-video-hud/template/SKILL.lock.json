@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "id": "pixel-video-hud",
+      "version": "2.0.0",
+      "repository": "https://github.com/yicoconut/cutcipe-skills/tree/main/skills/pixel-video-hud"
+    }
+  ]
+}

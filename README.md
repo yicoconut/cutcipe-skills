@@ -11,6 +11,7 @@
 | [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Scores raw clips, cuts them on the music's beats into an editable EDL, renders; one-command jump-cut for talking heads | ffmpeg · librosa |
 | [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Clean up fillers, repeated takes, and long pauses, with a timecoded cut list for review | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
 | [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Rough-cut a talking head, add bilingual captions and screen-recording B-roll, and preview the phonecall layout | FFmpeg · Python · Pillow · NumPy · OpenCV |
+| [`pixel-video-hud`](skills/pixel-video-hud/SKILL.md) | Pixel adventure HUD with dialogue, investigation, XP and a reusable Cutcipe recipe | Python 3.11+ · Pillow · NumPy · FFmpeg |
 | [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Turn live-action street footage into an open-world HUD edit with a moving minimap, missions and XP | macOS · Python 3.11+ · Pillow · FFmpeg |
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Resolve Cutcipe effects, prompts and Canvas references by gallery number or slug | Node 18+ · offline after install |
 
@@ -55,6 +56,7 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
+| `pixel-video-hud` 像素探险 HUD 2.0 | 逐字对白、按键调查、图鉴和 XP 结算，支持原画质叠加 |
 | `neon-video-hud` 霓虹游戏 HUD | 给实拍加动态地图、任务和 XP，交付成片及可编辑的事件文件 |
 | `motion-prompt` 动效参考 | 按 Cutcipe 编号或网址查找动效、提示词和绘制代码，跟随实际素材时长 |
 

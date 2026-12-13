@@ -1,0 +1,166 @@
+{
+  "source_duration_seconds": 16,
+  "title": "Forest Trail Online",
+  "character": "Scout",
+  "language": "zh",
+  "source_audio": "keep",
+  "opening": {
+    "press": 1.5,
+    "end": 1.83,
+    "loading_end": 3.5
+  },
+  "labels": {
+    "menu": [
+      "Play",
+      "Settings",
+      "Marketplace",
+      "Sign In",
+      "Profile"
+    ],
+    "loading": "LOADING",
+    "status": [
+      "心情",
+      "体验"
+    ]
+  },
+  "route": [
+    "林地",
+    "路标",
+    "观景点"
+  ],
+  "hearts": [
+    4.5,
+    5.4,
+    6.3,
+    7.2,
+    8.1,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    12.93
+  ],
+  "hunger": [
+    4.4,
+    5.65,
+    6.9,
+    8.15,
+    9.4,
+    10.65
+  ],
+  "cues": [
+    {
+      "in": 3.65,
+      "out": 6.77,
+      "stage": 0,
+      "mood": "好奇",
+      "experience": "进入林地",
+      "label": "任务领取",
+      "text": "沿步道寻找路标",
+      "dialogue": [
+        "顺着林间的小路走，",
+        "看看前面有什么。"
+      ]
+    },
+    {
+      "in": 7.8,
+      "out": 11.77,
+      "stage": 1,
+      "mood": "专注",
+      "experience": "发现木质路标",
+      "label": "可调查",
+      "text": "[E] 查看木质路标",
+      "dialogue": [
+        "这个标记指向山坡。",
+        "沿着箭头走吧。"
+      ],
+      "confirm_at": 9.1,
+      "collect_at": 9.37,
+      "collected": [
+        "图鉴 · 已收录",
+        "木质路标"
+      ]
+    },
+    {
+      "in": 12.8,
+      "out": 15.97,
+      "stage": 2,
+      "mood": "满足",
+      "experience": "到达观景点",
+      "label": "成就解锁",
+      "text": "山谷视野已发现",
+      "dialogue": [
+        "抬头就能看见山谷。",
+        "这趟走得值。"
+      ]
+    }
+  ],
+  "award": {
+    "at": 13,
+    "label": "探索完成  3/3",
+    "text": "山谷图鉴   +20 XP"
+  },
+  "music": {
+    "m1_start": 3.0,
+    "m1_full_start": 4.17,
+    "lofi_start": 10.0,
+    "fanfare_start": 13,
+    "lofi_scene_gains": [
+      [
+        10,
+        1
+      ],
+      [
+        12.8,
+        0.88
+      ]
+    ],
+    "sfx": [
+      {
+        "name": "任务领取",
+        "at": 3.65,
+        "notes": [
+          [
+            0,
+            74,
+            0.12
+          ],
+          [
+            0.12,
+            79,
+            0.18
+          ]
+        ]
+      },
+      {
+        "name": "按键反馈",
+        "at": 9.1,
+        "notes": [
+          [
+            0,
+            76,
+            0.09
+          ]
+        ]
+      },
+      {
+        "name": "图鉴收录",
+        "at": 9.37,
+        "notes": [
+          [
+            0,
+            84,
+            0.13
+          ],
+          [
+            0.1,
+            88,
+            0.22
+          ]
+        ]
+      }
+    ]
+  },
+  "armor": 8,
+  "level": 6
+}
