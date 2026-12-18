@@ -1,51 +1,142 @@
-# cutcipe-skills ✂️ — video-editing skills for Claude Code & Codex
+[![Cutcipe. One take, three edits. Compare bilingual captions, animated sound bars and a key-point list on the same video.](docs/demos/one-take.gif)](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=hero)
 
-**Cut + recipe.** Skills for editing your footage, plus Motion Prompt for finding and adapting effects. The editing skills preserve the source aspect ratio and original audio by default.
+# Cutcipe · AI video editing skills for creators
 
-| Skill | What it does | Needs |
-|---|---|---|
-| [`behind-subject-text`](skills/behind-subject-text/SKILL.md) | Cuts out the person and puts a title **behind** them — letters drop onto the horizon, wrap a ridge, or ride a city skyline | ffmpeg · Python · Node (Remotion) |
-| [`space-tunnel`](skills/space-tunnel/SKILL.md) | 3D shard tunnel aimed at the subject/moon/vanishing point: floor strips, portal, wall & ceiling shards fly in on the beat, flashes, ring/pixel reveal | ffmpeg · Python · Node (Hypit) · Chrome |
-| [`ktv-captions`](skills/ktv-captions/SKILL.md) | Karaoke-style talking-head captions: Chinese line fills word by word, English translation underneath; burn in or export .ass/.srt | ffmpeg · faster-whisper |
-| [`title-package`](skills/title-package/SKILL.md) | 7 animated title presets — cinema, chapter, location, typewriter, split, stamp, lower third — burned with libass | ffmpeg |
-| [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Scores raw clips, cuts them on the music's beats into an editable EDL, renders; one-command jump-cut for talking heads | ffmpeg · librosa |
-| [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Clean up fillers, repeated takes, and long pauses, with a timecoded cut list for review | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
-| [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Rough-cut a talking head, add bilingual captions and screen-recording B-roll, and preview the phonecall layout | FFmpeg · Python · Pillow · NumPy · OpenCV |
-| [`pixel-video-hud`](skills/pixel-video-hud/SKILL.md) | Pixel adventure HUD with dialogue, investigation, XP and a reusable Cutcipe recipe | Python 3.11+ · Pillow · NumPy · FFmpeg |
-| [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Turn live-action street footage into an open-world HUD edit with a moving minimap, missions and XP | macOS · Python 3.11+ · Pillow · FFmpeg |
-| [`motion-prompt`](skills/motion-prompt/SKILL.md) | Resolve Cutcipe effects, prompts and Canvas references by gallery number or slug | Node 18+ · offline after install |
+Edit video locally with **Codex or Claude Code**. Add bilingual captions, place a title behind a moving subject or turn a night walk into a game.
 
-## Install
+**[Browse templates ↗](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=browse)** · [Try the demo](#try-the-demo) · [All 10 skills](#choose-a-skill) · [Español](#español) · [中文](#中文说明)
+
+## Try the demo
+
+Choose a look from the clip above. A **skill** teaches your AI tool how to edit. A **template** gives it a specific look to recreate. Install `motion-prompt` once to look up all 377 effects offline.
+
+[**#003** Bilingual captions](https://cutcipe.com/templates/bilingual-captions?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=captions) · [**#023** Sound bars](https://cutcipe.com/templates/beat-bars?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=bars) · [**#021** Key-point list](https://cutcipe.com/templates/list-points?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=points)
+
+**1. Open a project in Codex or Claude Code.** Paste this into the chat.
+
+```text
+Install only motion-prompt from https://github.com/yicoconut/cutcipe-skills
+in this project. Check for Node.js 18+ and ask before replacing any files.
+Look up Cutcipe #003 and tell me its name.
+```
+
+You should see **Bilingual captions**. If the skill doesn't appear, reopen your project.
+
+<details>
+<summary><b>Prefer the terminal?</b> Choose one install command</summary>
+
+Run from your project folder with Node.js 18+ and npm installed. Use an empty destination. Back up any local edits before updating.
+
+**Codex**
 
 ```bash
-git clone https://github.com/yicoconut/cutcipe-skills && cd cutcipe-skills
-bash install.sh                       # all skills → ~/.claude/skills, ~/.codex/skills, ~/.agents/skills
-bash install.sh ktv-captions          # just one
-TARGET=claude bash install.sh         # Claude Code only   (TARGET=codex for Codex only)
-LINK=1 bash install.sh                # symlink, so `git pull` updates the installed skills
+npx --yes degit@3.10.1 yicoconut/cutcipe-skills/skills/motion-prompt#main .agents/skills/motion-prompt
 ```
-Per-project instead: copy `skills/<name>` into `<project>/.claude/skills/` (Claude Code) or `<project>/.agents/skills/` (Codex).
-Claude.ai / Claude desktop: zip a skill folder and upload it under Settings → Capabilities → Skills.
 
-Then just ask, e.g. *“用 ktv-captions 给 talk.mp4 加中英 KTV 字幕”*, *“rough-cut these clips to 30 s on the beat of song.mp3”*, *“做一个人物背后的字：GRIFFITH OBSERVATORY”*.
+**Claude Code**
 
-## Video-editing workflow
-1. Ask only what's missing (file, start, length, text, style, audio).
-2. Analyse the footage and **look at the contact sheet**.
-3. Propose a plan as a table — time | shot | effect | motion description — and wait.
-4. Render 3 preview frames (or a short preview for motion-heavy effects) and wait.
-5. Render, check for glitch/black frames, deliver.
+```bash
+npx --yes degit@3.10.1 yicoconut/cutcipe-skills/skills/motion-prompt#main .claude/skills/motion-prompt
+```
 
-Skills chain well: `rhythm-rough-cut` → `title-package` / `behind-subject-text` / `space-tunnel` → `ktv-captions`.
+</details>
 
-## Requirements
-The editing skills use ffmpeg with libass (Homebrew's default build has it) and Python 3.10+. Node 18+ is needed for `behind-subject-text` and `space-tunnel` (each has `scripts/setup.sh` that builds its project once), and for `motion-prompt`.
+**2. Try the sample.** Download the [silent clip](motion-library/assets/samples/presenter.mp4?raw=true) and [timed script](motion-library/assets/samples/script.json?raw=true) to the same project, or use those files in your local clone. Paste this next.
 
----
+```text
+Use Cutcipe #003 on presenter.mp4. Read en.lines in script.json for timing.
+Put each English line above its Spanish translation from the sub field.
+Keep the original framing. Show me the timing plan and wait for approval.
+Then preview the first two lines before exporting anything.
+```
+
+Check that “Cut the filler first.” appears above “Corta el relleno.” as the second line fades in at 1.45 seconds. The sample uses scripted timing. For your own video, follow the full speech and keep the original audio.
+
+**Want to combine looks?** Pick effects with **+** in [Recipe Builder on Cutcipe](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=builder) and generate one editing prompt. Skill installation is free. On the website, your first three full prompt copies or template downloads are free across templates and Recipe Builder. Repeat uses count. [See plans](https://cutcipe.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=plans).
+
+## Two more edits to try
+
+| [A title behind a person](https://cutcipe.com/templates/text-behind-subject?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=skyline) | [Hollywood After Dark](https://cutcipe.com/templates/gaming-hud?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=hollywood) |
+|:---|:---|
+| [![The subject walks in front of a Griffith Observatory title on the horizon.](docs/demos/skyline.gif)](https://cutcipe.com/templates/text-behind-subject?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=skyline_demo) | [![A night walk through Hollywood with a game minimap and mission overlays.](docs/demos/hollywood.gif)](https://cutcipe.com/templates/gaming-hud?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=hollywood_demo) |
+| [`behind-subject-text`](skills/behind-subject-text/SKILL.md) | [`neon-video-hud`](skills/neon-video-hud/SKILL.md) · macOS |
+| “Place GRIFFITH OBSERVATORY on the horizon in `hike.mp4`. Keep me in front of the letters as I walk.” | “Add a minimap to `night.mp4`. Start a new mission when I cross the street. Keep the street audio.” |
+
+## Choose a skill
+
+Pick one skill for the job. Each name opens its setup instructions.
+
+| Skill | What you can do | Main requirements |
+|:---|:---|:---|
+| [`motion-prompt`](skills/motion-prompt/SKILL.md) | Find an effect by number or URL and adapt its prompt and Canvas code. | Node 18+ · offline after install |
+| [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Review a timestamped list of pauses, fillers and repeated takes before cutting. | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
+| [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Preview a talking head with bilingual captions and screen recordings. | FFmpeg · Python · Pillow · NumPy · OpenCV |
+| [`ktv-captions`](skills/ktv-captions/SKILL.md) | Highlight Chinese words in time with speech, with English below. Export ASS or SRT. | FFmpeg · faster-whisper |
+| [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Cut clips to music and save an editable decision list. | FFmpeg · librosa |
+| [`title-package`](skills/title-package/SKILL.md) | Add a film title, chapter card, location or lower third. | FFmpeg |
+| [`behind-subject-text`](skills/behind-subject-text/SKILL.md) | Place an animated title behind a moving person. | FFmpeg · Python · Node (Remotion) |
+| [`space-tunnel`](skills/space-tunnel/SKILL.md) | Build a 3D tunnel of shards that move on the beat. | FFmpeg · Python · Node (Hypit) · Chrome |
+| [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Add missions, a moving minimap and XP to street footage. | macOS · Python 3.11+ · Pillow · FFmpeg |
+| [`pixel-video-hud`](skills/pixel-video-hud/SKILL.md) | Turn a walk into a pixel adventure with dialogue and clues. | Python 3.11+ · Pillow · NumPy · FFmpeg |
+
+**When editing your footage**, ask the agent to inspect the shots and show a timecoded plan. Approve the cuts first, then review three frames or a short motion preview. Check framing, sound and transitions before accepting the final export.
+
+<details>
+<summary><b>Install multiple skills or keep them in sync</b></summary>
+
+The [installer](install.sh) replaces existing folders with matching names, even in link mode. **Back up your changes first.** Clone the repository, then choose one of the options below.
+
+```bash
+git clone https://github.com/yicoconut/cutcipe-skills
+cd cutcipe-skills
+```
+
+| Scope | Run one command |
+|:---|:---|
+| Two skills | `bash install.sh motion-prompt talking-head-rough-cut` |
+| All ten skills | `bash install.sh` |
+| Claude Code only | `TARGET=claude bash install.sh` |
+| Codex only | `TARGET=codex bash install.sh` |
+| Symlink all skills | `LINK=1 bash install.sh` |
+
+By default the installer writes to `~/.claude/skills`, `~/.codex/skills` (or `$CODEX_HOME/skills`) and `~/.agents/skills`. With `LINK=1`, keep the clone in place and run `git pull` there to update.
+
+For a single project, copy a folder from `skills/` into `.claude/skills/` or `.agents/skills/`. For a Claude interface that supports skill uploads, zip that skill folder and upload it in the Skills settings.
+
+Many video workflows need FFmpeg with libass and Python 3.10+. The two HUD skills need Python 3.11+. For `behind-subject-text` and `space-tunnel`, use Node.js 18+ and run the skill’s `scripts/setup.sh` once. Check the linked skill for its full requirements.
+
+[Installation guide](https://cutcipe.com/docs?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=install) · [Workflow for agents](AGENTS.md)
+
+</details>
+
+## Español
+
+**Prueba los subtítulos bilingües.** Instala la habilidad una vez y elige una plantilla para cada vídeo. Abre tu proyecto en Codex o Claude Code y pega este mensaje.
+
+```text
+Instala solo motion-prompt desde https://github.com/yicoconut/cutcipe-skills
+en este proyecto. Comprueba que tengo Node.js 18 o superior.
+Pídeme permiso antes de sobrescribir archivos. Busca el efecto #003.
+Para mi vídeo, coloca el original en inglés y la traducción al español debajo.
+Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
+```
+
+[Ver plantillas](https://cutcipe.com/es/?utm_source=github&utm_medium=readme&utm_campaign=skills_es&utm_content=library) · [Guía de instalación](https://cutcipe.com/es/docs?utm_source=github&utm_medium=readme&utm_campaign=skills_es&utm_content=install) · [Descargar el vídeo de ejemplo](motion-library/assets/samples/presenter.mp4?raw=true)
 
 ## 中文说明
 
-**cutcipe = cut + recipe（剪辑配方）**。这里有剪辑和动效参考 Skill。剪辑 Skill 在本机素材上先给方案、再出预览，确认后渲染。默认保持原片比例和原声。
+**Skill 是装给 AI 的剪辑工具，模板是这次视频想用的效果。** 在 Codex 或 Claude Code 里打开项目，直接发给它下面这段话。
+
+```text
+请从 https://github.com/yicoconut/cutcipe-skills 只给当前项目安装 motion-prompt。
+先检查 Node.js 版本是否达到 18，遇到同名文件先问我。查找 #003 双语字幕。
+根据整段口播逐句安排字幕，保留原声和画幅。先给我看时间表，等我确认后再做预览。
+```
+
+[浏览模板](https://cutcipe.com/?lang=zh&utm_source=github&utm_medium=readme&utm_campaign=skills_zh&utm_content=library) · [示例视频](motion-library/assets/samples/presenter.mp4?raw=true) · [时间码和示例文案](motion-library/assets/samples/script.json?raw=true)
+
+<details>
+<summary><b>查看全部 10 个 Skill 和安装说明</b></summary>
 
 | Skill | 用途 |
 |---|---|
@@ -60,11 +151,14 @@ The editing skills use ffmpeg with libass (Homebrew's default build has it) and 
 | `neon-video-hud` 霓虹游戏 HUD | 给实拍加动态地图、任务和 XP，交付成片及可编辑的事件文件 |
 | `motion-prompt` 动效参考 | 按 Cutcipe 编号或网址查找动效、提示词和绘制代码，跟随实际素材时长 |
 
-安装：`git clone` 后运行 `bash install.sh`，Claude Code 和 Codex 会同时装好。
+安装脚本会替换同名文件夹，请先备份改动。克隆仓库后，在根目录执行 `bash install.sh` 可同时为 Claude Code 和 Codex 安装全部 Skill。只安装一个时，运行 `bash install.sh <英文标识>`。
 
-新增 Skill 时，在 `skills/<英文标识>/` 创建一份 `SKILL.md`，并把它用到的脚本或参考文件放在同一目录。安装单个 Skill 时运行 `bash install.sh <英文标识>`。
+</details>
 
-## Cutcipe 动效查询与验收
+<details>
+<summary><b>Maintainers · 新增 Skill 与动效验收</b></summary>
+
+新增 Skill 时，在 `skills/<英文标识>/` 创建 `SKILL.md`，将脚本和参考文件放在同一目录，并同步更新上方清单。
 
 单独安装 `skills/motion-prompt` 就能离线查询。示例命令在仓库根目录执行。
 
@@ -83,9 +177,14 @@ node scripts/test-motion.mjs --site ../cutcipe
 
 验收会在空项目中独立安装 Skill，逐项核对编号、英文标识、场景、绘制函数、中英文提示词和规格。另加 `--browser` 可用本机 Playwright 和 Chrome 对每个绘制函数试画三帧。正式发布前还需在主站复核预览和复制功能。
 
+</details>
+
 ## License
+
 MIT. Fonts downloaded by setup scripts are SIL OFL. Hypit and Remotion keep their own licenses (Remotion requires a company license for some commercial uses).
 
 Motion Prompt is by Shohei Ohtaki. The complete upstream skill directory was imported at commit `258f5f35016d1e2104aac9201f24df7a521cbe52` with its MIT license. The default catalog now comes from Cutcipe. Use `--upstream` to access the separate original catalog. The generated Canvas bundle includes complete notices for Motion Prompt, LumReels (MIT) and video-shotcraft (Apache-2.0). [Source](https://github.com/showheyohtaki/motion-prompt/tree/258f5f35016d1e2104aac9201f24df7a521cbe52/skills/motion-prompt) · [Upstream MIT license](skills/motion-prompt/LICENSE)
 
 The talking-head rough-cut reference adapts the *Agent Video Editor* recipe by kmilo93sd. [Reference and source](skills/talking-head-rough-cut/references/talking-head.md) · [Upstream MIT license](skills/talking-head-rough-cut/LICENSE)
+
+Map data in the Hollywood After Dark preview © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
