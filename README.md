@@ -52,7 +52,7 @@ Then preview the first two lines before exporting anything.
 
 Check that “Cut the filler first.” appears above “Corta el relleno.” as the second line fades in at 1.45 seconds. The sample uses scripted timing. For your own video, follow the full speech and keep the original audio.
 
-**Want to combine looks?** Pick effects with **+** in [Recipe Builder on Cutcipe](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=builder) and generate one editing prompt. Skill installation is free. On the website, your first three full prompt copies or template downloads are free across templates and Recipe Builder. Repeat uses count. [See plans](https://cutcipe.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=plans).
+**Want to combine looks?** Pick effects with **+** in [Recipe Builder on Cutcipe](https://cutcipe.com/recipe-builder?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first100&utm_content=builder_demo) and generate one editing prompt. **Each account gets 10 free uses** across all templates and Recipe Builder. Copying a full prompt, copying a complete recipe or downloading a template uses one credit each time, including repeats. Previews and Skill installation are always free. [See plans](https://cutcipe.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=plans).
 
 ## Two more edits to try
 
