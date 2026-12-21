@@ -1,0 +1,12 @@
+{
+  "initialXp": 20,
+  "audio": { "mode": "explore" },
+  "events": [
+    { "at": 0.4, "type": "quest", "questId": "summit", "total": 2, "title": "抵达晴风岭", "detail": "沿蓝色路标，找到山顶红旗", "duration": 2.4, "evidence": "示例设定，徒步者踏上山道。" },
+    { "at": 3.1, "type": "pickup", "title": "山径地图", "icon": "map", "evidence": "角色走到地图的位置，地图消失。" },
+    { "at": 6, "type": "progress", "questId": "summit", "current": 1, "title": "经过蓝色路标", "xp": 5, "evidence": "角色经过蓝色方向牌。" },
+    { "at": 8.5, "type": "pickup", "title": "金色山花", "icon": "flower", "evidence": "角色收集路上的金色花朵。" },
+    { "at": 10.4, "type": "experience", "title": "穿过高山松林", "position": "top-right", "duration": 1.8, "evidence": "角色走出林间，山顶旗帜出现。" },
+    { "at": 12.4, "type": "complete", "questId": "summit", "title": "晴风岭开拓者", "detail": "抵达山顶红旗", "xp": 15, "duration": 3.3, "evidence": "角色停在山顶红旗下，彩屑升起。" }
+  ]
+}

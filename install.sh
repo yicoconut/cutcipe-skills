@@ -23,4 +23,10 @@ for d in "${DESTS[@]}"; do
   done
   echo "installed ${SKILLS[*]} -> $d"
 done
+if [[ "$#" == 1 && "$1" == pixel-quest-hud ]]; then
+  demo="${DESTS[0]}/pixel-quest-hud/examples/sunny-ridge.mp4"
+  printf '\n▶ 晴风岭 · 像素任务 HUD（16 秒）  %s\n' "$demo"
+  printf '%s\n' '在已选择本技能的对话里只发视频即可。我会按镜头和口播拆解场景，读完整段视频后展示任务表。' '默认指令，无需复制或发送'
+  sed -n 's/^> \(\$pixel-quest-hud .*\)$/\1/p' "${DESTS[0]}/pixel-quest-hud/README.md"
+fi
 command -v ffmpeg >/dev/null || echo "note: video-editing workflows require ffmpeg (macOS: brew install ffmpeg)"

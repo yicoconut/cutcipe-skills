@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width={{WIDTH}}, height={{HEIGHT}}">
+  <title>山径手记 · 方块冒险</title>
+  <script src="assets/hud-deps/gsap.min.js"></script>
+  <style>
+    {{FONTS}}
+    {{ICONS}}
+    :root {
+      font-size: {{UNIT}}px;
+      --ink: #211c26;
+      --gold: #ffd36a;
+      --green: #acf06c;
+      --mono: "IBM Plex Mono", "Noto Sans SC Variable", monospace;
+      --cut: polygon(0 9rem,9rem 9rem,9rem 0,calc(100% - 9rem) 0,calc(100% - 9rem) 9rem,100% 9rem,100% calc(100% - 9rem),calc(100% - 9rem) calc(100% - 9rem),calc(100% - 9rem) 100%,9rem 100%,9rem calc(100% - 9rem),0 calc(100% - 9rem));
+    }
+    * { box-sizing: border-box; }
+    html, body { width: {{WIDTH}}px; height: {{HEIGHT}}px; margin: 0; overflow: hidden; }
+    #root {
+      position: relative; width: 100%; height: 100%; overflow: hidden;
+      font: 600 30rem/1.3 "Noto Sans SC Variable", sans-serif;
+      color: #fff5d9; text-shadow: 0 3rem var(--ink);
+    }
+    #source-video, .hud-layer { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #source-video { object-fit: contain; }
+    .hud-layer { z-index: 2; }
+    .scene-content {
+      display: flex; flex-direction: column; align-items: flex-start;
+      width: 100%; height: 100%; padding: 57rem 70rem;
+      filter: drop-shadow(0 6rem 0 #160e2290);
+    }
+    .top-right .scene-content, .bottom-right .scene-content { align-items: flex-end; }
+    .bottom-left .scene-content, .bottom-right .scene-content { justify-content: flex-end; }
+    .bag .scene-content { align-items: center; justify-content: flex-end; padding-bottom: 54rem; }
+    .tracking .top-left .scene-content { padding-top: 300rem; }
+    .equipped .bottom-left .scene-content, .equipped .bottom-right .scene-content { padding-bottom: 270rem; }
+    .portrait .scene-content { padding: calc({{HEIGHT}}px * .16) 195rem calc({{HEIGHT}}px * .36) 121rem; }
+    .portrait.tracking .card .scene-content { padding-top: calc({{HEIGHT}}px * .16 + 252rem); }
+    .portrait.equipped .bottom-left .scene-content, .portrait.equipped .bottom-right .scene-content {
+      padding-bottom: calc({{HEIGHT}}px * .36 + 220rem);
+    }
+    .portrait .bag .scene-content { align-items: flex-start; }
+    .portrait .bottom-right .scene-content { padding-right: 310rem; }
+    .wood {
+      display: flex; position: relative; flex-direction: column; padding: 10rem;
+      border: 6rem solid var(--ink); clip-path: var(--cut);
+      background: repeating-linear-gradient(0deg,#75452f 0 5rem,#a8693c 5rem 12rem,#875037 12rem 19rem);
+      box-shadow: inset 0 5rem #efb463, inset 0 -5rem #4d2f2b;
+    }
+    .panel, .row {
+      display: flex; align-items: center; gap: 20rem;
+      background: #24242cf7; border: 4rem solid #301d20; padding: 14rem 22rem;
+      box-shadow: inset 0 4rem #504249;
+    }
+    .tracker { width: 494rem; }
+    .row { gap: 15rem; padding: 10rem 17rem 14rem; }
+    .sprite { display: block; flex: none; width: 66rem; height: 66rem; background-size: 100% 100%; image-rendering: pixelated; filter: drop-shadow(3rem 4rem 0 #160f20); }
+    .copy { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+    .copy strong { display: block; font-size: 38rem; line-height: 1.25; font-weight: 830; }
+    .tracker strong { font-size: 34rem; }
+    .meta { display: flex; align-items: center; justify-content: space-between; gap: 6rem; color: var(--gold); font-size: 30rem; font-weight: 750; }
+    .counter, .gain, .xp b, .slot b { color: var(--green); font: 700 32rem/1.2 var(--mono); }
+    .complete .meta { color: var(--green); }
+    .switch { display: grid; }
+    .switch > span { grid-area: 1/1; }
+    .hint { background: #422e2b; width: 494rem; text-align: center; padding: 7rem 8rem; border: 5rem solid var(--ink); clip-path: var(--cut); }
+    .meter { display: block; background: #16151c; border: 4rem solid #17151f; height: 23rem; position: relative; }
+    .meter i { display: block; height: 100%; background: var(--green); box-shadow: inset 0 -5rem #5ca440; transform-origin: left; }
+    .meter::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg,transparent 0 calc(10% - 4rem),#211c26 calc(10% - 4rem) 10%); }
+    .toast { width: 552rem; }
+    .portrait-icon { background: #44343a; padding: 12rem; box-shadow: inset 4rem 4rem #18161e, inset -4rem -4rem #6b5351; }
+    .portrait-icon .sprite { width: 78rem; height: 78rem; }
+    .detail { display: block; margin-top: 4rem; color: #efe1c7; }
+    .win .panel { background: #302439; box-shadow: inset 0 4rem #986137; }
+    .win .wood { background: #cd8937; }
+    .spark { position: absolute; top: 45%; left: 14%; width: 12rem; height: 12rem; background: #fff4b4; }
+    .win .wood { clip-path: none; }
+    .dock { display: flex; flex-direction: column; gap: 6rem; width: 572rem; }
+    .items {
+      display: grid; grid-template-columns: repeat(5,1fr); gap: 6rem; padding: 10rem;
+      border: 6rem solid var(--ink); clip-path: var(--cut);
+      background: repeating-linear-gradient(135deg,#85828a 0 16rem,#969199 16rem 25rem,#74717d 25rem 39rem);
+      box-shadow: inset 0 6rem #c8c1ba, inset 0 -6rem #554d59;
+    }
+    .slot {
+      position: relative; display: grid; place-items: center; height: 96rem; border: 4rem solid #241f29;
+      background: #403942; box-shadow: inset 6rem 6rem #2c2834, inset -5rem -5rem #635860;
+    }
+    .slot.selected { background: #60402e; border-color: #ffdd78; box-shadow: inset 0 0 0 5rem #bd7839; }
+    .slot b { position: absolute; bottom: 0; right: 4rem; color: white; }
+    .xp { display: flex; gap: 16rem; align-items: center; padding: 5rem 14rem; background: var(--ink); clip-path: var(--cut); }
+    .xp .meter { flex: 1; height: 26rem; }
+    .compact.tracking .top-right .scene-content { padding-top: 315rem; }
+  </style>
+</head>
+<body>
+  <div id="root" class="{{ORIENTATION}}" data-composition-id="pixel-quest-hud" data-start="0"
+    data-duration="{{DURATION}}" data-width="{{WIDTH}}" data-height="{{HEIGHT}}">
+    <video id="source-video" class="clip" src="assets/source.webm" muted playsinline
+      data-start="0" data-duration="{{DURATION}}" data-track-index="0"></video>
+    {{AUDIO}}
+    {{EVENTS}}
+  </div>
+  <script>
+    const timeline = gsap.timeline({ paused: true });
+    const unit = {{UNIT}};
+    document.querySelectorAll('.hud-layer').forEach(layer => {
+      const at = Number(layer.dataset.start);
+      const length = Number(layer.dataset.duration);
+      const end = at + length;
+      const select = selector => layer.querySelector(selector);
+      const toast = select('.toast');
+      if (toast) {
+        const win = layer.classList.contains('win');
+        timeline.from(toast, { y: -26 * unit, opacity: 0, duration: .22, ease: 'power3.out' }, at);
+        timeline.from(select('.sprite'), { scale: .35, duration: .28, ease: 'back.out(2)' }, at + .04);
+        timeline.to(toast, { opacity: 0, duration: .16, ease: 'power1.in' }, end - .16);
+        if (win) layer.querySelectorAll('.spark').forEach((star, index) => {
+          const angle = index * 1.257;
+          timeline.fromTo(star, { scale: 0 }, {
+            scale: 1, x: Math.cos(angle) * unit * 94, y: Math.sin(angle) * unit * 94,
+            duration: .28, ease: 'expo.out',
+          }, at);
+          timeline.to(star, { scale: 0, duration: .23 }, at + .28);
+        });
+      }
+      if (select('.tracker')) {
+        if (layer.classList.contains('quest')) {
+          timeline.from(select('.tracker'), { x: -25 * unit, opacity: 0, duration: .24, ease: 'power2.out' }, at);
+        }
+        const hint = select('.hint');
+        const hold = Number(layer.dataset.hold);
+        if (select('.switch')) {
+          timeline.from(select('.switch > span:last-child'), { opacity: 0, duration: .12 }, at + hold - .12);
+          timeline.to(select('.switch > span:first-child'), { opacity: 0, duration: .1 }, at + hold - .22);
+        }
+        if (hint && hold < length) {
+          timeline.to(hint, { opacity: 0, scaleY: 0, transformOrigin: 'top', duration: .18 }, at + hold - .18);
+        }
+        timeline.from(select('.counter'), { scale: 1.25, duration: .3, ease: 'back.out(1.8)' }, at);
+        timeline.from(select('.meter i'), { backgroundColor: '#fff5d9', duration: .4 }, at);
+        if (layer.classList.contains('complete')) {
+          timeline.to(select('.tracker'), { opacity: 0, duration: Math.min(.18, length / 2) }, end - Math.min(.18, length / 2));
+        }
+      }
+      if (select('.dock')) {
+        if (at === 0) timeline.from(select('.dock'), { y: unit * 18, opacity: 0, duration: .2 }, .1);
+        if (layer.classList.contains('picked')) {
+          timeline.from(select('.selected .sprite'), { y: -unit * 46, scale: 1.45, duration: .34, ease: 'back.out(1.8)' }, at);
+        }
+        const fill = select('.xp i');
+        if (fill && Number(fill.dataset.from) < 1) {
+          timeline.from(fill, { scaleX: Number(fill.dataset.from), duration: Math.min(.48, length), ease: 'steps(10)' }, at);
+          timeline.from(select('.xp b'), { scale: 1.18, duration: .3, ease: 'power2.out' }, at);
+        }
+      }
+    });
+    window.__timelines = window.__timelines || {};
+    window.__timelines['pixel-quest-hud'] = timeline;
+  </script>
+</body>
+</html>

@@ -10,6 +10,7 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - rhythm-rough-cut — beat-synced rough cut and talking-head jump cuts (ffmpeg + librosa)
 - talking-head-rough-cut — transcript-led cleanup for single-speaker videos and a timecoded cut list
 - talking-head-visual-preview — talking-head rough cut, bilingual captions, screen-recording B-roll and phonecall overlays
+- pixel-quest-hud — after installing or selecting this skill, show the Sunny Ridge demo and default instructions from SKILL.md. Accept a video alone in that flow and present its scene plan only after reviewing the footage and audio.
 - pixel-video-hud — pixel adventure HUD, timed dialogue and investigation, plus an editable Cutcipe template
 - neon-video-hud — turn live-action street footage into an open-world HUD edit with an editable events file
 - motion-prompt — resolve and adapt Cutcipe gallery effects offline by Cutcipe ID or slug. Never substitute upstream numbers. Run `node scripts/test-motion.mjs` after catalog or skill changes

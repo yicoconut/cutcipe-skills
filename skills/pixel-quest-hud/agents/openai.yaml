@@ -1,0 +1,4 @@
+interface:
+  display_name: "晴风岭 · 像素任务 HUD"
+  short_description: "先看 16 秒样片，再发视频，按镜头和口播生成带配乐的像素冒险。"
+  default_prompt: "$pixel-quest-hud 将我的视频制作成一场像素冒险游戏。根据画面和口播设计主线任务、道具拾取、任务进度和成就奖励，自动匹配游戏音乐和提示音，保留原声，输出完整视频。"

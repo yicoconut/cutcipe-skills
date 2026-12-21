@@ -4,7 +4,7 @@
 
 Edit video locally with **Codex or Claude Code**. Add bilingual captions, place a title behind a moving subject or turn a night walk into a game.
 
-**[Browse templates ↗](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=browse)** · [Try the demo](#try-the-demo) · [All 10 skills](#choose-a-skill) · [Español](#español) · [中文](#中文说明)
+**[Browse templates ↗](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=browse)** · [Try the demo](#try-the-demo) · [All 11 skills](#choose-a-skill) · [Español](#español) · [中文](#中文说明)
 
 ## Try the demo
 
@@ -77,6 +77,7 @@ Pick one skill for the job. Each name opens its setup instructions.
 | [`behind-subject-text`](skills/behind-subject-text/SKILL.md) | Place an animated title behind a moving person. | FFmpeg · Python · Node (Remotion) |
 | [`space-tunnel`](skills/space-tunnel/SKILL.md) | Build a 3D tunnel of shards that move on the beat. | FFmpeg · Python · Node (Hypit) · Chrome |
 | [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Add missions, a moving minimap and XP to street footage. | macOS · Python 3.11+ · Pillow · FFmpeg |
+| [`pixel-quest-hud`](skills/pixel-quest-hud/) | [Watch Sunny Ridge](skills/pixel-quest-hud/examples/sunny-ridge.mp4), then send a video for a timed quest, pickups, XP, music and cues. | Node.js 22.2+ · FFmpeg · Chrome or Chromium |
 | [`pixel-video-hud`](skills/pixel-video-hud/SKILL.md) | Turn a walk into a pixel adventure with dialogue and clues. | Python 3.11+ · Pillow · NumPy · FFmpeg |
 
 **When editing your footage**, ask the agent to inspect the shots and show a timecoded plan. Approve the cuts first, then review three frames or a short motion preview. Check framing, sound and transitions before accepting the final export.
@@ -94,7 +95,7 @@ cd cutcipe-skills
 | Scope | Run one command |
 |:---|:---|
 | Two skills | `bash install.sh motion-prompt talking-head-rough-cut` |
-| All ten skills | `bash install.sh` |
+| All eleven skills | `bash install.sh` |
 | Claude Code only | `TARGET=claude bash install.sh` |
 | Codex only | `TARGET=codex bash install.sh` |
 | Symlink all skills | `LINK=1 bash install.sh` |
@@ -103,7 +104,7 @@ By default the installer writes to `~/.claude/skills`, `~/.codex/skills` (or `$C
 
 For a single project, copy a folder from `skills/` into `.claude/skills/` or `.agents/skills/`. For a Claude interface that supports skill uploads, zip that skill folder and upload it in the Skills settings.
 
-Many video workflows need FFmpeg with libass and Python 3.10+. The two HUD skills need Python 3.11+. For `behind-subject-text` and `space-tunnel`, use Node.js 18+ and run the skill’s `scripts/setup.sh` once. Check the linked skill for its full requirements.
+Many video workflows need FFmpeg with libass and Python 3.10+. `neon-video-hud` and `pixel-video-hud` need Python 3.11+. `pixel-quest-hud` uses Node.js 22.2+, FFmpeg and Chrome or Chromium. For `behind-subject-text` and `space-tunnel`, use Node.js 18+ and run the skill’s `scripts/setup.sh` once. Check the linked skill for its full requirements.
 
 [Installation guide](https://cutcipe.com/docs?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=install) · [Workflow for agents](AGENTS.md)
 
@@ -136,7 +137,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 [浏览模板](https://cutcipe.com/?lang=zh&utm_source=github&utm_medium=readme&utm_campaign=skills_zh&utm_content=library) · [示例视频](motion-library/assets/samples/presenter.mp4?raw=true) · [时间码和示例文案](motion-library/assets/samples/script.json?raw=true)
 
 <details>
-<summary><b>查看全部 10 个 Skill 和安装说明</b></summary>
+<summary><b>查看全部 11 个 Skill 和安装说明</b></summary>
 
 | Skill | 用途 |
 |---|---|
@@ -147,6 +148,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
+| [`pixel-quest-hud` 晴风岭 · 像素任务 HUD](skills/pixel-quest-hud/) | [先看样片](skills/pixel-quest-hud/examples/sunny-ridge.mp4)，再直接发视频。读完画面和口播后按场景编排任务、道具、奖励和音乐，保留原声。 |
 | `pixel-video-hud` 像素探险 HUD 2.0 | 逐字对白、按键调查、图鉴和 XP 结算，支持原画质叠加 |
 | `neon-video-hud` 霓虹游戏 HUD | 给实拍加动态地图、任务和 XP，交付成片及可编辑的事件文件 |
 | `motion-prompt` 动效参考 | 按 Cutcipe 编号或网址查找动效、提示词和绘制代码，跟随实际素材时长 |
