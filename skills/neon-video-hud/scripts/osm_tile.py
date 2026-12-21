@@ -44,21 +44,26 @@ def read_extract(source, bounds=None):
     return bounds, features
 
 
-def render(source, output, bounds):
+def render(source, output, bounds, navigation=False):
     bounds, features = read_extract(source, bounds)
-    image = Image.new("RGB", (WIDTH, HEIGHT), (31, 40, 37))
+    factor = 3 if navigation else 1
+    image = Image.new("RGB", (WIDTH*factor, HEIGHT*factor), (45, 45, 57) if navigation else (31, 40, 37))
     painter = ImageDraw.Draw(image)
 
     def pixels(coords):
         projected = [project(bounds, x, y) for x, y in coords]
-        return [(x * WIDTH, y * HEIGHT) for x, y in projected]
+        return [(x * WIDTH * factor, y * HEIGHT * factor) for x, y in projected]
 
     for style, color in (("landuse", (38, 49, 43)), ("leisure", (42, 58, 43)), ("building", (57, 66, 58))):
         for data, coords in features:
             if style in data and "highway" not in data and len(coords) > 3:
                 if style == "leisure" and data[style] not in {"park", "garden", "pitch", "playground"}:
                     continue
-                painter.polygon(pixels(coords), fill=color, outline=(65, 77, 69))
+                if navigation:
+                    shade = {"building": (82, 81, 93), "landuse": (61, 62, 74), "leisure": (75, 107, 86)}
+                    painter.polygon(pixels(coords), fill=shade[style], outline=(103, 99, 111), width=2)
+                else:
+                    painter.polygon(pixels(coords), fill=color, outline=(65, 77, 69))
 
     roads = {
         "service": (6, (56, 69, 66)),
@@ -71,10 +76,21 @@ def render(source, output, bounds):
         "secondary": (26, (147, 153, 133)),
         "primary": (29, (164, 162, 138)),
     }
+    if navigation:
+        roads.update({"trunk": (26, (190,185,160)), "cycleway": (3, (95,105,101)),
+                      "steps": (3, (99,104,105)), "living_street": (9, (111,122,117))})
     layers = sorted(
         [(roads[data["highway"]], data, pixels(coords)) for data, coords in features if data.get("highway") in roads],
         key=lambda layer: layer[0][0],
     )
+    if navigation:
+        for outer in (True,False):
+            for (width, _), _, points in layers:
+                color = (32,32,46) if outer else (202,201,192) if width>=14 else (131,132,140)
+                painter.line(points, fill=color, width=round(width*1.85)+(6 if outer else 0), joint="curve")
+        image.save(output)
+        return
+
     for (width, color), _, points in layers:
         painter.line(points, fill=(33, 44, 40), width=width + 6, joint="curve")
         painter.line(points, fill=color, width=width, joint="curve")
@@ -114,5 +130,6 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--bounds", nargs=4, type=float, metavar=("W", "S", "E", "N"))
+    parser.add_argument("--navigation", action="store_true", help="High-resolution streets without baked-in labels")
     args = parser.parse_args()
-    render(args.source, args.output, args.bounds)
+    render(args.source, args.output, args.bounds, args.navigation)

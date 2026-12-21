@@ -12,6 +12,7 @@ import tempfile
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
+from game_state import EXTRA, compile_game, is_v3, shot_plan, verify_gaps
 from cash import cash_card
 from minimap import Minimap
 
@@ -142,7 +143,7 @@ def save_art(art, width, height, path):
     art.save(path)
 
 
-def dialogue_card(event, width, height, path):
+def dialogue_card(event, width, height, path, confirmed=False):
     label, accent, dark = STYLE[event["type"]]
     options = event["options"]
     detail = event.get("detail")
@@ -176,7 +177,7 @@ def dialogue_card(event, width, height, path):
     draw.line([(49, row_top), (525, row_top)], fill=(54, 95, 113, 255), width=2)
 
     for index, option in enumerate(options, start=1):
-        selected = index == event["selected_option"]
+        selected = confirmed and index == event["selected_option"]
         y = row_top + 11 + (index - 1) * 56
         stroke = accent if selected else (59, 85, 103)
         fill = (24, 61, 79) if selected else (17, 31, 47)
@@ -223,10 +224,18 @@ def timeline(config, source_duration, fps):
             raise ValueError(f"Duplicate event ID {identifier}")
         seen.add(identifier)
         kind = event["type"]
+        if is_v3(config) and kind == "incoming_call":
+            event.setdefault("options", ["Answer", "Decline"])
+            event.setdefault("selected_option", 1)
+            event.setdefault("freeze", True)
+            if len(event["options"]) != 2 or event["selected_option"] not in (1, 2):
+                raise ValueError("Calls require two options and a valid selected_option")
+        if is_v3(config) and kind in ("chapter", "message"):
+            event.setdefault("position", "bottom-right")
         event.setdefault("duration", 3.2 if kind == "dialogue" or event.get("freeze") else 3.0)
         event.setdefault("position", "bottom-right" if kind in {"dialogue", "incoming_call"}
                          or kind == "street_event" and event.get("options") else "top-left")
-        if kind not in STYLE or event["position"] not in POSITIONS:
+        if (kind not in STYLE and not (is_v3(config) and kind in EXTRA)) or event["position"] not in POSITIONS:
             raise ValueError(f"Unknown card type or position for {identifier}")
         source_time, length = event["source_time"], event["duration"]
         if not all(math.isfinite(value) for value in (source_time, length)):
@@ -236,12 +245,21 @@ def timeline(config, source_duration, fps):
 
         event["start"] = (round(source_time * fps / speed) + held_frames) / fps
         event["duration"] = round(length * fps) / fps
-        if kind == "dialogue" or kind == "street_event" and "options" in event:
+        if kind == "dialogue" or (kind == "street_event" and "options" in event):
             options = event["options"]
             event.setdefault("selected_option", 1)
             if not 2 <= len(options) <= 4 or not 1 <= event["selected_option"] <= len(options):
                 raise ValueError(f"Choice cards need 2–4 options and a valid selected_option: {identifier}")
+        can_confirm = kind in {"dialogue", "street_event"} or (is_v3(config) and kind == "incoming_call")
+        if "confirm_at" in event and (not can_confirm or not event.get("options")):
+            raise ValueError(f"confirm_at requires a frozen choice event: {identifier}")
         if event.get("freeze", kind == "dialogue"):
+            if can_confirm and event.get("options"):
+                choice_length = event["duration"]
+                confirm_at = event.get("confirm_at", choice_length - min(.4, choice_length * .4))
+                if not math.isfinite(confirm_at) or not 2 / fps <= confirm_at <= choice_length - 2 / fps:
+                    raise ValueError(f"confirm_at must leave two frames before and after confirmation: {identifier}")
+                event["confirm_at"] = round(confirm_at * fps) / fps
             freeze_at = round(source_time * fps / speed)
             frames = max(1, round(length * fps))
             if not 0 < freeze_at < round(source_duration * fps / speed):
@@ -252,6 +270,8 @@ def timeline(config, source_duration, fps):
             event["duration"] = frames / fps
             holds.append((freeze_at, frames))
             held_frames += frames
+        elif "confirm_at" in event:
+            raise ValueError(f"confirm_at requires a frozen choice event: {identifier}")
         if kind == "collectible" and ("count" in event or "total" in event):
             count, total = event.get("count"), event.get("total")
             if type(count) is not int or type(total) is not int or not 1 <= count <= total:
@@ -265,6 +285,8 @@ def timeline(config, source_duration, fps):
     duration = (round(source_duration * fps / speed) + held_frames) / fps
     if any(event["start"] + event["duration"] > duration + 1e-7 for event in events):
         raise ValueError("An event ends after the output timeline.")
+    if is_v3(config):
+        compile_game(config, events, source_duration, fps)
     return events, holds, duration
 
 
@@ -326,29 +348,86 @@ def animation(length):
     return min(0.30, length / 3), min(0.37, length / 3)
 
 
-def compact_timeline(events, duration, fps):
-    """Return kept frame ranges and remap each event to the final timeline."""
+def choice_fades(event):
+    if "state_after" in event:
+        return .16, .16
+    intro, outro = animation(event["duration"])
+    if "confirm_at" in event:
+        intro = min(intro, event["confirm_at"] / 2)
+        outro = min(.14, (event["duration"] - event["confirm_at"]) / 2)
+    return intro, outro
+
+
+def source_ranges(ranges, source_duration, fps, speed, holds, *, inward=False):
+    def output_frame(time, quantize):
+        moving = quantize(time * fps / speed)
+        return moving + sum(frames for start, frames in holds if start < moving)
+
+    converted = []
+    for start, end in ranges:
+        if not all(math.isfinite(time) for time in (start, end)) or not 0 <= start < end <= source_duration:
+            raise ValueError("Edit ranges must be ordered, nonempty, and within source duration.")
+        # Protect any intersecting frame and cut only frames inside an allowed range.
+        start_quantizer, end_quantizer = (math.ceil, math.floor) if inward else (math.floor, math.ceil)
+        first, last = output_frame(start, start_quantizer), output_frame(end, end_quantizer)
+        if last > first:
+            converted.append((first, last))
+    return sorted(converted)
+
+
+def gap_deletions(left, right, need, preferred, protected, cut_windows, fps):
+    eligible = [(left, right)] if cut_windows is None else [
+        (max(left, a), min(right, b)) for a, b in cut_windows if a < right and left < b
+    ]
+    merged = []
+    for start, end in eligible:
+        if merged and start <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+        else:
+            merged.append((start, end))
+
+    spaces = []
+    for start, end in merged:
+        exclusions = [(max(a, start) - start, min(b, end) - start)
+                      for a, b in protected if a < end and start < b]
+        spaces.extend((start + a, start + b) for a, b in gaps(exclusions, end - start))
+    if sum(b - a for a, b in spaces) < need:
+        raise ValueError(
+            f"Not enough editable footage in retimed gap {left / fps:.2f}–{right / fps:.2f}s. "
+            "Review protected actions, cut windows or the timing of the next meaningful HUD event."
+        )
+
+    cuts = []
+    for start, end in sorted(spaces, key=lambda span: (-(span[1] - span[0] >= need),
+                                                        -min(need, span[1] - span[0]),
+                                                        abs((span[0] + span[1] - need) / 2 - preferred))):
+        length = min(need, end - start)
+        first = max(start, min(preferred, end - length))
+        cuts.append((first, first + length))
+        need -= length
+        if not need:
+            break
+    return cuts
+
+
+def compact_timeline(events, duration, fps, protected=(), cut_windows=None):
+    """Keep readable HUD gaps short while honoring protected actions and selected cut windows."""
     end_frame = round(duration * fps)
     budget = math.floor(CONTEXT_SECONDS * fps)
     coverage = [(round(event["start"] * fps), round((event["start"] + event["duration"]) * fps))
                 for event in events]
-    kept = []
-    cursor = 0
+    cuts = []
     for left, right in gaps(coverage, end_frame):
-        if right - left <= budget:
+        need = right - left - budget
+        if need <= 0:
             continue
         keep_left = budget // 2
         if left == 0:
             keep_left = 0
         elif right == end_frame:
             keep_left = budget
-        cut_start = left + keep_left
-        cut_end = right - (budget - keep_left)
-        if cut_start > cursor:
-            kept.append((cursor, cut_start))
-        cursor = cut_end
-    if cursor < end_frame:
-        kept.append((cursor, end_frame))
+        cuts.extend(gap_deletions(left, right, need, left + keep_left, protected, cut_windows, fps))
+    kept = list(gaps(cuts, end_frame))
 
     output_frames = 0
     frame_starts = {}
@@ -362,7 +441,7 @@ def compact_timeline(events, duration, fps):
 
     opaque = []
     for event in events:
-        intro, outro = animation(event["duration"])
+        intro, outro = choice_fades(event)
         start = event["start"]
         opaque_start = start + intro
         opaque_end = start + event["duration"] - outro
@@ -373,6 +452,55 @@ def compact_timeline(events, duration, fps):
     if longest + 1 / fps >= 5:
         raise ValueError("The plan leaves an interval of 5 seconds or longer without a readable HUD.")
     return kept, final_duration, longest
+
+
+def plan_timeline(config, source_duration, fps):
+    events, holds, uncut = timeline(config, source_duration, fps)
+    speed = config.get("speed", DEFAULT_SPEED)
+    edit = config.get("edit", {})
+    protected = source_ranges(edit.get("protect", []), source_duration, fps, speed, holds)
+    windows = None
+    if "cut_windows" in edit:
+        windows = source_ranges(edit["cut_windows"], source_duration, fps, speed, holds, inward=True)
+    if is_v3(config) and "shots" in edit:
+        if windows is not None:
+            raise ValueError("Use either reviewed shots or automatic cut windows.")
+        merged = []
+        for start, end in edit["shots"]:
+            if not 0 <= start < end <= source_duration:
+                raise ValueError("Shot bounds must be inside the source.")
+            if merged and start < merged[-1][1]:
+                raise ValueError("Keep shots in source order without overlaps.")
+            # Adjacent inputs share their boundary frame.
+            if merged and start == merged[-1][1]:
+                merged[-1][1] = end
+            else:
+                merged.append([start, end])
+        shots = source_ranges(merged, source_duration, fps, speed, holds)
+        final_frame = round(uncut * fps)
+        kept = shot_plan(events, [(a, min(b, final_frame)) for a,b in shots], protected, fps)
+        duration = sum(b-a for a,b in kept) / fps
+        longest = verify_gaps(events, duration, fps)
+    else:
+        kept, duration, longest = compact_timeline(events, uncut, fps, protected, windows)
+    return events, holds, uncut, kept, duration, longest
+
+
+def hud_layers(event, width, height, folder, event_index, asset_root):
+    path = folder / f"card-{event_index}.png"
+    intro, outro = choice_fades(event)
+    start, duration = event["start"], event["duration"]
+    if event["type"] in {"dialogue", "street_event"} and "options" in event:
+        confirm_at = event.get("confirm_at")
+        dialogue_card(event, width, height, path, confirmed=confirm_at is None)
+        if confirm_at is not None:
+            confirmed = folder / f"card-{event_index}-confirmed.png"
+            dialogue_card(event, width, height, confirmed, confirmed=True)
+            return [(path, start, confirm_at, intro, 0),
+                    (confirmed, start + confirm_at, duration - confirm_at, 0, outro)]
+    else:
+        card(event, width, height, path, asset_root)
+    return [(path, start, duration, intro, outro)]
 
 
 def compact_filters(filters, kept, rate, uncut_duration, has_audio):
@@ -422,9 +550,13 @@ def render(source, output, config, plan_only=False, asset_root=None):
     scale = min(width / 1920, height / 1080)
     fps = float(Fraction(rate))
     speed = config.get("speed", DEFAULT_SPEED)
-    events, holds, uncut_duration = timeline(config, source_duration, fps)
-    kept, duration, longest = compact_timeline(events, uncut_duration, fps)
+    events, holds, uncut_duration, kept, duration, longest = plan_timeline(config, source_duration, fps)
     asset_root = asset_root or source.parent
+    if is_v3(config) and not plan_only:
+        from game_render import render_game
+        render_game(source, output, config, asset_root,
+                    (events, holds, uncut_duration, kept, duration, longest), (width, height), rate)
+        return
     map_config = config.get("minimap")
     minimap = Minimap(map_config, asset_root, scale) if map_config is not None else None
     cash_config = config.get("cash")
@@ -476,22 +608,6 @@ def render(source, output, config, plan_only=False, asset_root=None):
             next_input += 1
 
         for index, event in enumerate(events, 1):
-            path = Path(temp) / f"card-{index}.png"
-            if event["type"] in {"dialogue", "street_event"} and "options" in event:
-                dialogue_card(event, width, height, path)
-            else:
-                card(event, width, height, path, asset_root)
-            length, start = event["duration"], event["start"]
-            end = start + length
-            intro, outro = animation(length)
-            cmd.extend(["-loop", "1", "-framerate", rate, "-t", f"{length:.8f}", "-i", str(path)])
-            filters.append(
-                f"[{next_input}:v]format=rgba,fade=t=in:st=0:d={intro:.8f}:alpha=1,"
-                f"fade=t=out:st={length - outro:.8f}:d={outro:.8f}:alpha=1,"
-                "scale=out_color_matrix=bt709:out_range=tv,format=yuva420p10le,"
-                f"setpts=PTS-STARTPTS+{start:.8f}/TB[hud{index}]"
-            )
-            next_input += 1
             top = event["position"].startswith("top")
             left = event["position"].endswith("left")
             x_margin, y_margin = round(55 * scale), round(65 * scale)
@@ -502,13 +618,29 @@ def render(source, output, config, plan_only=False, asset_root=None):
                 y_margin += cash.height + round(18 * scale)
             y = str(y_margin) if top else f"H-h-{y_margin}"
             travel = round(36 * scale) * (-1 if left else 1)
-            motion = f"{travel}*pow(max(0,1-(t-{start:.8f})/{intro:.8f}),3)"
-            filters.append(
-                f"[{base}][hud{index}]overlay=x='{x}+{motion}':y='{y}':"
-                f"enable='gte(t,{start:.8f})*lt(t,{end:.8f})':"
-                f"format=yuv420p10:eof_action=pass:repeatlast=0[cut{index}]"
-            )
-            base = f"cut{index}"
+            slide, _ = choice_fades(event)
+            motion = f"{travel}*pow(max(0,1-(t-{event['start']:.8f})/{slide:.8f}),3)"
+
+            for path, start, length, fade_in, fade_out in hud_layers(
+                    event, width, height, Path(temp), index, asset_root):
+                name = f"hud{next_input}"
+                output_label = f"layer{next_input}"
+                transforms = ["format=rgba"]
+                if fade_in:
+                    transforms.append(f"fade=t=in:st=0:d={fade_in:.8f}:alpha=1")
+                if fade_out:
+                    transforms.append(f"fade=t=out:st={length-fade_out:.8f}:d={fade_out:.8f}:alpha=1")
+                transforms.extend(["scale=out_color_matrix=bt709:out_range=tv", "format=yuva420p10le",
+                                   f"setpts=PTS-STARTPTS+{start:.8f}/TB"])
+                cmd.extend(["-loop", "1", "-framerate", rate, "-t", f"{length:.8f}", "-i", str(path)])
+                filters.extend([
+                    f"[{next_input}:v]{','.join(transforms)}[{name}]",
+                    f"[{base}][{name}]overlay=x='{x}+{motion}':y='{y}':"
+                    f"enable='gte(t,{start:.8f})*lt(t,{start+length:.8f})':"
+                    f"format=yuv420p10:eof_action=pass:repeatlast=0[{output_label}]",
+                ])
+                next_input += 1
+                base = output_label
         cmd.extend(["-filter_complex", ";".join(filters), "-map", f"[{base}]"])
         if has_audio:
             cmd.extend(["-map", "[cut_audio]"])

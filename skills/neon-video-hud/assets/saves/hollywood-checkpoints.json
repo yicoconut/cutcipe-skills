@@ -1,0 +1,26 @@
+{
+  "xp": 300,
+  "level": 1,
+  "cash_cents": 179700,
+  "inventory": [],
+  "landmarks": [
+    "Madame Tussauds",
+    "El Capitan Theatre",
+    "Mel’s Drive-In"
+  ],
+  "achievements": [
+    "Star Collector"
+  ],
+  "health": 100,
+  "stamina": 92,
+  "mission": {
+    "title": "Hollywood Checkpoints",
+    "goal": 3,
+    "completed": [
+      "Madame Tussauds",
+      "El Capitan Theatre",
+      "Mel’s Drive-In"
+    ],
+    "active": false
+  }
+}
