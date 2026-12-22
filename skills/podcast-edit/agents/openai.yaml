@@ -1,0 +1,4 @@
+interface:
+  display_name: "双语访谈 · 视频播客剪辑"
+  short_description: "访谈音画同步粗剪、多机位切换、双语逐词高亮、人物卡和金句特写"
+  default_prompt: "用 $podcast-edit 按 Cutcipe 播客模板剪辑我的访谈。保留原声和原画幅，按实际语音制作双语逐词字幕，加入人物卡、金句特写、顶部进度条和底部声波，导出 MP4 和可编辑时间线。"

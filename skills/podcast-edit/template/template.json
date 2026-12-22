@@ -1,0 +1,15 @@
+{
+  "id": "podcast-edit",
+  "version": "1.1.0",
+  "title": "双语访谈 · 视频播客剪辑",
+  "titleEn": "Bilingual Video Podcast",
+  "scene": "podcast",
+  "category": "播客",
+  "sourceAspect": "auto",
+  "supportedAspect": ["16:9"],
+  "entry": "params.example.json",
+  "dependsOn": ["podcast-edit"],
+  "workflow": "workflow.md",
+  "renderer": "../scripts/bilingual.py",
+  "outputs": ["preview.mp4","captions.srt","timeline.json","check.json"]
+}

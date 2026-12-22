@@ -1,0 +1,7 @@
+{
+  "id": "002", "slug": "caption-karaoke", "range_pct": [0,100],
+  "language": "en", "translation": "zh-Hans",
+  "scale": 1.16, "color": "#FFE55C", "speed": 1, "opacity": 1,
+  "waveform": true, "progress": true, "accent": "#FFDA55",
+  "identities": [], "quote": null, "cues": []
+}

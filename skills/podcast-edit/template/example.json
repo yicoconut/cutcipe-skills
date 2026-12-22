@@ -1,0 +1,12 @@
+{
+  "language":"zh", "translation":"en",
+  "identities":[{"start_pct":5,"end_pct":35,"person":"小林","role":"主持人","position":"right"}],
+  "quote":{"start_pct":50,"end_pct":100,"lines":["先听，","再问。"],"author":"小林"},
+  "cues":[{"start_pct":52,"end_pct":88,"zh":"先听，再问。","en":"Listen first, then ask.",
+    "words":[
+      {"text":"先","start_pct":52,"end_pct":59},
+      {"text":"听，","start_pct":59,"end_pct":67},
+      {"text":"再","start_pct":72,"end_pct":79},
+      {"text":"问。","start_pct":79,"end_pct":88}
+    ]}]
+}

@@ -70,6 +70,7 @@ Pick one skill for the job. Each name opens its setup instructions.
 |:---|:---|:---|
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Find an effect by number or URL and adapt its prompt and Canvas code. | Node 18+ · offline after install |
 | [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Review a timestamped list of pauses, fillers and repeated takes before cutting. | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
+| [`podcast-edit`](skills/podcast-edit/SKILL.md) | Edit a video podcast with word highlights, bilingual captions and speaker titles. Review the cuts before exporting MP4 and SRT. [macOS setup](skills/podcast-edit/references/video.md) |
 | [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Preview a talking head with bilingual captions and screen recordings. | FFmpeg · Python · Pillow · NumPy · OpenCV |
 | [`ktv-captions`](skills/ktv-captions/SKILL.md) | Highlight Chinese words in time with speech, with English below. Export ASS or SRT. | FFmpeg · faster-whisper |
 | [`rhythm-rough-cut`](skills/rhythm-rough-cut/SKILL.md) | Cut clips to music and save an editable decision list. | FFmpeg · librosa |
@@ -148,6 +149,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 | `title-package` 标题包装 | 电影片名、章节卡、地点标签、打字机、合拢、砸字、人名条 |
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
+| [`podcast-edit` 双语访谈 · 视频播客剪辑](skills/podcast-edit/SKILL.md) | 对齐访谈机位、核对剪点和翻译，生成带逐词高亮、人物卡和声波的双语视频及 SRT 字幕。 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
 | [`pixel-quest-hud` 晴风岭 · 像素任务 HUD](skills/pixel-quest-hud/) | [先看样片](skills/pixel-quest-hud/examples/sunny-ridge.mp4)，再直接发视频。读完画面和口播后按场景编排任务、道具、奖励和音乐，保留原声。 |
 | [`minecraft` Minecraft · 像素探险 HUD 2.0](skills/minecraft/) | [先看 18 秒菜单动效](skills/minecraft/examples/preview.mp4)，再发视频。确认角色、标题和原声后，按镜头安排调查收录、逐字对白、XP 和配乐 |
@@ -188,6 +190,8 @@ node scripts/test-motion.mjs --site ../cutcipe
 MIT. Fonts downloaded by setup scripts are SIL OFL. Hypit and Remotion keep their own licenses (Remotion requires a company license for some commercial uses).
 
 Motion Prompt is by Shohei Ohtaki. The complete upstream skill directory was imported at commit `258f5f35016d1e2104aac9201f24df7a521cbe52` with its MIT license. The default catalog now comes from Cutcipe. Use `--upstream` to access the separate original catalog. The generated Canvas bundle includes complete notices for Motion Prompt, LumReels (MIT) and video-shotcraft (Apache-2.0). [Source](https://github.com/showheyohtaki/motion-prompt/tree/258f5f35016d1e2104aac9201f24df7a521cbe52/skills/motion-prompt) · [Upstream MIT license](skills/motion-prompt/LICENSE)
+
+Podcast editing adapts [Kdd233/podcast-edit-skill](https://github.com/Kdd233/podcast-edit-skill). See the [original license](skills/podcast-edit/LICENSE) and [motion license](skills/podcast-edit/references/MOTION-LICENSE.txt).
 
 The talking-head rough-cut reference adapts the *Agent Video Editor* recipe by kmilo93sd. [Reference and source](skills/talking-head-rough-cut/references/talking-head.md) · [Upstream MIT license](skills/talking-head-rough-cut/LICENSE)
 
