@@ -15,7 +15,7 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - minecraft — show the 18-second gray menu animation first, then confirm the player, title and source audio. Plan investigations, dialogue and XP rewards from the footage.
 - pixel-video-hud — EARTH ONLINE 3.0. Show the 18-second light-gray HUD preview first. Accept a video alone, confirm character, opening title and original audio, then review footage before planning the story and music.
 - neon-video-hud — turn live-action street footage into an open-world HUD edit with an editable events file
-- cutcipe-gamecut — on invocation, show the default prompt and both demos. Accept a video alone in that conversation for local macOS gaming edits per SKILL.md.
+- cutcipe-gamecut — on invocation, show the default prompt and the 15-second demo. Accept a video alone in that conversation for local macOS gaming edits per SKILL.md.
 - motion-prompt — resolve and adapt Cutcipe gallery effects offline by Cutcipe ID or slug. Never substitute upstream numbers. Run `node scripts/test-motion.mjs` after catalog or skill changes
 
 House rules for editing workflows: keep the source aspect ratio; keep original audio, no sound effects unless asked;

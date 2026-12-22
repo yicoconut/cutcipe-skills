@@ -34,6 +34,6 @@ macOS、Apple Vision、Xcode Command Line Tools（clang）、Python 3、FFmpeg �
 
 ## 首次使用
 
-无需媒体参数时 `python3 -B scripts/gamecut.py` 仅用 Python 标准库显示默认提示词和两支样片。第一支为五种效果的展示混剪，第二支以切菜开始，同一条实拍混合素材自动识别三个场景，选取五个高光。可用 `--limit 5` 复现第二支的高光数量上限。两支均有短促闪切和震屏。[素材来源](preview-sources.md)
+无需媒体参数时 `python3 -B scripts/gamecut.py` 仅用 Python 标准库显示默认提示词和15 秒样片。样片中有短促闪切和震屏。[素材来源](preview-sources.md)
 
 自动剪辑默认从 [模板参数](../template/params.example.json) 读取设置，支持 `--template` 选择自定义参数文件。命令行选项优先，见 [模板用法](../template/workflow.md)。如缺少依赖，在已有的独立 Python 环境运行 `python3 -m pip install -r scripts/requirements.txt`。先确认 ffmpeg、ffprobe 和 clang 可用。

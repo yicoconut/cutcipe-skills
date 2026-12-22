@@ -8,4 +8,4 @@
 - Taryn Elliott [键盘](https://www.pexels.com/video/close-up-of-a-person-typing-on-laptop-6183190/)
 - Ali Alcántara [宠物](https://www.pexels.com/video/a-dog-running-with-a-tennis-ball-in-its-mouth-16436883/)
 
-五场景混剪使用以上五类实拍画面。切菜开场样片依次使用备菜、键盘和篮球素材。两支均由本工作流剪辑并添加原创图形和合成音轨。封面取自对应成片。素材作者未参与产品背书。实拍画面适用原素材许可，不作为独立素材库提供。
+五场景混剪使用以上五类实拍画面。由本工作流剪辑并添加原创图形和合成音轨。封面取自对应成片。素材作者未参与产品背书。实拍画面适用原素材许可，不作为独立素材库提供。

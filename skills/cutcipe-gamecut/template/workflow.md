@@ -1,6 +1,6 @@
-# Cutcipe · 游戏化自动剪辑 2.1.0
+# 击打综艺感剪辑动效 2.1.0
 
-安装同版本的 cutcipe-gamecut，选中并发送默认提示词，先看五场景混剪和切菜开场的实拍样片。接着在同一对话上传视频即可。也可以首次就附视频，系统在同一轮开始剪辑。预览可用普通播放器打开。自动剪辑需要 macOS Vision、Xcode 命令行工具、Python 3、FFmpeg 和 Skill 的 scripts/requirements.txt 依赖。
+安装同版本的 cutcipe-gamecut，选中并发送默认提示词，先看15 秒五场景混剪样片。接着在同一对话上传视频即可。也可以首次就附视频，系统在同一轮开始剪辑。预览可用普通播放器打开。自动剪辑需要 macOS Vision、Xcode 命令行工具、Python 3、FFmpeg 和 Skill 的 scripts/requirements.txt 依赖。
 
 想调整效果时复制同目录的 params.example.json，在 Skill 目录运行下方命令。替换三个路径，输出选择空目录。
 

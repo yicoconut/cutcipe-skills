@@ -155,11 +155,11 @@ def welcome():
     line=next(line for line in (ROOT/'agents/openai.yaml').read_text(encoding='utf-8').splitlines()
               if line.strip().startswith('default_prompt:'))
     print('**默认提示词**\n\n> '+json.loads(line.split(':',1)[1].strip()))
-    for stem,title in [('preview','五场景实拍混剪 · 15 秒'),('kitchen','切菜升级 → 键盘充能 → 篮球冲击波 · 8.5 秒')]:
-        path=ROOT/'assets'/(stem+'.mp4')
-        if not path.is_file():
-            raise FileNotFoundError(path)
-        print(f'\n![{title}](<{path}>)\n\n[播放 · {title}](<{path}>)')
+    title='五场景实拍混剪 · 15 秒'
+    path=ROOT/'assets'/'preview.mp4'
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    print(f'\n![{title}](<{path}>)\n\n[播放 · {title}](<{path}>)')
     print('\n直接上传视频，我会按样片里的游戏风格自动剪好发给你。无需再写指令。')
 
 if __name__=='__main__' and len(sys.argv)==1:

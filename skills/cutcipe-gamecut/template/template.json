@@ -1,8 +1,12 @@
 {
   "id": "cutcipe-gamecut",
   "version": "2.1.0",
-  "title": "Cutcipe · 游戏化自动剪辑",
+  "title": "击打综艺感剪辑动效",
   "sourceAspect": "auto",
   "entry": "params.example.json",
-  "dependsOn": ["cutcipe-gamecut"]
+  "dependsOn": [
+    "cutcipe-gamecut"
+  ],
+  "titleEn": "Variety Show Impact Effects",
+  "titleEs": "Efectos de impacto estilo programa de variedades"
 }
