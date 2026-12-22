@@ -1,0 +1,8 @@
+{
+  "boxing":{"name":"连击暴击","call":"COMBO","effect":"impact","color":"#ffce18","finish":"暴击","unit":"HIT","sound":"punch"},
+  "court":{"name":"球场连击","call":"CROSSOVER","effect":"ripple","color":"#ff782c","finish":"热力全开","unit":"STREAK","sound":"bounce"},
+  "kitchen":{"name":"料理工坊","call":"PREP QUEST","effect":"slice","color":"#c5f744","finish":"刀工升级","unit":"PREP","sound":"chop"},
+  "pet":{"name":"萌宠冲刺","call":"PAW RUSH","effect":"boost","color":"#ffd643","finish":"冲刺加成","unit":"RUSH","sound":"chime"},
+  "keyboard":{"name":"键盘连招","call":"KEY STORM","effect":"circuit","color":"#43ffcf","finish":"技能充能","unit":"CHARGE","sound":"key"},
+  "flow":{"name":"自由探索","call":"FREE RUN","effect":"pickup","color":"#c9a1ff","finish":"高光收集","unit":"FLOW","sound":"pickup"}
+}

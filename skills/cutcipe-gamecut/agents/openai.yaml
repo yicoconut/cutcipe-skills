@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cutcipe · 游戏化自动剪辑"
+  short_description: "先看五场景和切菜两支样片，上传视频后自动识别动作，剪成游戏风格短片"
+  default_prompt: "$cutcipe-gamecut 先展示两支样片，收到我上传的视频后，自动识别场景和动作，配上游戏特效、节拍和音效，直接剪成游戏风格短片。"
