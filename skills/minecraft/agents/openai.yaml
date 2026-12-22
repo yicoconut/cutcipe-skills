@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft · 像素探险 HUD"
+  short_description: "先看灰底菜单和任务动效，再按视频画面与口播制作冒险短片。"
+  default_prompt: "$minecraft 先展示灰底动效样片，再根据我的视频制作一场像素冒险。按节点配乐，保留原声，输出完整视频。"

@@ -1,0 +1,179 @@
+{
+  "source_duration_seconds": 18,
+  "title": "Minecraft",
+  "character": "Itzriyo157",
+  "language": "zh",
+  "source_audio": "keep",
+  "opening": {
+    "press": 3.5,
+    "end": 3.83,
+    "loading_end": 5.5
+  },
+  "labels": {
+    "menu": [
+      "Play",
+      "Realms",
+      "Marketplace",
+      "Settings",
+      "Quit",
+      "Profile"
+    ],
+    "loading": "LOADING",
+    "status": [
+      "心情",
+      "体验"
+    ]
+  },
+  "route": [
+    "林地",
+    "路标",
+    "观景点"
+  ],
+  "hearts": [
+    6.5,
+    7.4,
+    8.3,
+    9.2,
+    10.1,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    14.93
+  ],
+  "hunger": [
+    6.4,
+    7.65,
+    8.9,
+    10.15,
+    11.4,
+    12.65
+  ],
+  "cues": [
+    {
+      "in": 5.65,
+      "out": 8.77,
+      "stage": 0,
+      "mood": "好奇",
+      "experience": "进入林地",
+      "label": "任务领取",
+      "text": "沿步道寻找路标",
+      "dialogue": [
+        "顺着林间的小路走，",
+        "看看前面有什么。"
+      ]
+    },
+    {
+      "in": 9.8,
+      "out": 13.77,
+      "stage": 1,
+      "mood": "专注",
+      "experience": "发现木质路标",
+      "label": "可调查",
+      "text": "[E] 查看木质路标",
+      "dialogue": [
+        "这个标记指向山坡。",
+        "沿着箭头走吧。"
+      ],
+      "confirm_at": 11.1,
+      "collect_at": 11.37,
+      "collected": [
+        "图鉴 · 已收录",
+        "木质路标"
+      ]
+    },
+    {
+      "in": 14.8,
+      "out": 17.97,
+      "stage": 2,
+      "mood": "满足",
+      "experience": "到达观景点",
+      "label": "成就解锁",
+      "text": "山谷视野已发现",
+      "dialogue": [
+        "抬头就能看见山谷。",
+        "这趟走得值。"
+      ]
+    }
+  ],
+  "award": {
+    "at": 15,
+    "label": "探索完成  3/3",
+    "text": "山谷图鉴   +20 XP"
+  },
+  "music": {
+    "m1_start": 5.0,
+    "m1_full_start": 6.17,
+    "lofi_start": 12.0,
+    "fanfare_start": 15,
+    "lofi_scene_gains": [
+      [
+        12,
+        1
+      ],
+      [
+        14.8,
+        0.88
+      ]
+    ],
+    "sfx": [
+      {
+        "name": "Play 高亮",
+        "at": 2.92,
+        "notes": [
+          [
+            0,
+            72,
+            0.09
+          ]
+        ]
+      },
+      {
+        "name": "任务领取",
+        "at": 5.65,
+        "notes": [
+          [
+            0,
+            74,
+            0.12
+          ],
+          [
+            0.12,
+            79,
+            0.18
+          ]
+        ]
+      },
+      {
+        "name": "按键反馈",
+        "at": 11.1,
+        "notes": [
+          [
+            0,
+            76,
+            0.09
+          ]
+        ]
+      },
+      {
+        "name": "图鉴收录",
+        "at": 11.37,
+        "notes": [
+          [
+            0,
+            84,
+            0.13
+          ],
+          [
+            0.1,
+            88,
+            0.22
+          ]
+        ]
+      }
+    ]
+  },
+  "armor": 8,
+  "level": 6,
+  "splash": "That's Numberwang!"
+}

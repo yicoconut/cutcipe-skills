@@ -23,6 +23,10 @@ for d in "${DESTS[@]}"; do
   done
   echo "installed ${SKILLS[*]} -> $d"
 done
+if [[ "$#" == 1 && "$1" == minecraft ]]; then
+  printf '\n▶ Minecraft · 像素探险 HUD（18 秒）  %s\n' "${DESTS[0]}/minecraft/examples/preview.mp4"
+  printf '%s\n' '直接把视频发给我就好，无需输入指令。我会根据画面和口播拆解场景，帮你制作一场像素冒险游戏。' '开场标题默认使用《Minecraft》，也可以自定义。'
+fi
 if [[ "$#" == 1 && "$1" == pixel-video-hud ]]; then
   printf '\n▶ EARTH ONLINE · 像素探险 HUD（18 秒）  %s\n' "${DESTS[0]}/pixel-video-hud/examples/preview.mp4"
   printf '%s\n' '直接把视频发给我就好，无需输入指令。我会根据画面和口播拆解场景，帮你制作一场像素冒险游戏。' '开场标题　建议使用《EARTH ONLINE》，也可以自定义。'
