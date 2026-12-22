@@ -1,10 +1,12 @@
-# 像素探险 HUD 2.0
+# EARTH ONLINE · 像素探险 HUD 3.0
 
-先安装 [Pixel Video HUD Skill](https://github.com/yicoconut/cutcipe-skills/tree/main/skills/pixel-video-hud)。准备原片、角色显示名、开场标题和原声选择。需要自定义角色时，提供人物图并逐帧制作 128×128 像素 GIF。
+安装 [pixel-video-hud](https://github.com/yicoconut/cutcipe-skills/tree/main/skills/pixel-video-hud)，在已选中技能的对话中先看 18 秒动效。
 
-1. 复制 `params.example.json` 为项目的 `timeline.json`。模板示例长 16 秒，用原片实际时码替换。把开场、加载、任务、对白、调查亮键、收录和 XP 结算交给用户确认。
-2. 用 `cues` 设置对白和卡点。每条 `dialogue` 填两行短句，`stage` 是路线的零基序号。用 `card_position` 在 1600×900 的界面坐标中微调提示框，避开人物脸和动作。
-3. 确认音频。默认保留原声。需要配乐时，将 WAV 传给 `--score`。需要静音原片时，将 `source_audio` 设置为 `mute`。
-4. 运行 Skill 的 `scripts/render_hud.py 原片.mov timeline.json 成片.mp4`。提供 `--avatar` 可替换动态角色。交付前检查逐字对白、调查反馈、结算、原画质和音轨。
+> 直接把视频发给我就好，无需输入指令。我会根据画面和口播拆解场景，帮你制作一场像素冒险游戏。
+>
+> **开场标题**　建议使用《EARTH ONLINE》，也可以自定义。
 
-示例配乐可使用 Skill 内的 `scripts/synthesize_arcade_score.py`。需 Python 3.11+、Pillow、NumPy 和 FFmpeg。自带合成器支持横版恒定帧率 BT.709 SDR 和 HLG HDR 片源。中文需要可用 CJK 字体。输出 MP4 与可编辑 JSON。
+1. 确认角色、开场标题及是否保留原声。合成画面保留原片，纯色底仅用于动效展示。
+2. 助手读完画面和口播后生成带时间码的确认卡，列出角色对白、任务目标、调查、收录、奖励和音乐节点。拟写对白与真实口播分开标注。
+3. 从 params.example.json 复制一份 plan.json。示例对应虚构的 18 秒花市剧情。按实际动作重写所有节点，移除或调整示例中居中的 card_position，避开人脸、动作与字幕。字段说明见技能目录 FORMAT.md。
+4. 确认时间表后，在技能目录用 Python 3.11+、Pillow、NumPy 和 FFmpeg 执行 python scripts/render.py 原片.mp4 plan.json out。检查小样和混音后交付 MP4、可编辑时间表、节点清单与配乐。详见技能目录 README.md。

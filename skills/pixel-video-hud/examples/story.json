@@ -1,0 +1,163 @@
+{
+  "title": "EARTH ONLINE",
+  "character": "阿岚",
+  "source_audio": "keep",
+  "language": "zh",
+  "opening": {
+    "press": 1.57,
+    "end": 1.8,
+    "loading_end": 2.6
+  },
+  "initialXp": 20,
+  "xpGoal": 50,
+  "route": [
+    "街角",
+    "钟楼",
+    "花市"
+  ],
+  "hearts": [
+    2.6,
+    2.7,
+    2.8,
+    3.1,
+    5,
+    8.7,
+    10,
+    12.5,
+    14.6,
+    15
+  ],
+  "hunger": [
+    5,
+    7.5,
+    10,
+    12.5
+  ],
+  "armor": 3,
+  "level": 2,
+  "audio": {
+    "style": "explore",
+    "cuts": [
+      1.57,
+      2.6,
+      5,
+      7.5,
+      8.7,
+      10,
+      12.5,
+      14.6
+    ],
+    "music": 0.9,
+    "effects": 1
+  },
+  "events": [
+    {
+      "at": 2.6,
+      "type": "quest",
+      "questId": "market",
+      "total": 2,
+      "title": "找到周日花市",
+      "mood": "期待",
+      "experience": "出发去老街",
+      "dialogue": [
+        "听说今天有花市。",
+        "从哪条路过去呢？"
+      ],
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    },
+    {
+      "at": 5,
+      "type": "pickup",
+      "title": "老城地图",
+      "icon": "map",
+      "mood": "好奇",
+      "experience": "展开地图",
+      "dialogue": [
+        "地图上画着一座钟楼。",
+        "先去那里看看。"
+      ],
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    },
+    {
+      "at": 7.5,
+      "type": "progress",
+      "title": "经过老钟楼",
+      "questId": "market",
+      "current": 1,
+      "xp": 5,
+      "mood": "专注",
+      "experience": "辨认地标",
+      "dialogue": [
+        "就是这座钟楼！",
+        "路牌指向右边。"
+      ],
+      "investigate": "老钟楼",
+      "confirm_at": 8.4,
+      "collect_at": 8.7,
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    },
+    {
+      "at": 10,
+      "type": "pickup",
+      "title": "小雏菊",
+      "icon": "flower",
+      "mood": "惊喜",
+      "experience": "收到一朵花",
+      "dialogue": [
+        "卖花的阿婆送了我一朵。",
+        "放进背包吧。"
+      ],
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    },
+    {
+      "at": 12.5,
+      "type": "experience",
+      "title": "闻到花香",
+      "mood": "愉快",
+      "experience": "走过花巷",
+      "dialogue": [
+        "拐过这条巷子，",
+        "花香越来越浓了。"
+      ],
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    },
+    {
+      "at": 14.6,
+      "type": "complete",
+      "title": "花市探路人",
+      "questId": "market",
+      "xp": 15,
+      "mood": "满足",
+      "experience": "抵达花市",
+      "dialogue": [
+        "找到花市了！",
+        "下次带朋友一起来。"
+      ],
+      "card_position": [
+        520,
+        350
+      ],
+      "evidence": "纯色动效示例，剧情为创作设定。"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EARTH ONLINE · 像素探险 HUD"
+  short_description: "先看浅灰底动效，再发视频。按镜头和口播设计剧情、任务、成就与配乐。"
+  default_prompt: "$pixel-video-hud 先展示 EARTH ONLINE 纯色动效。收到视频后确认角色、标题和原声，再按场景设计剧情、任务与节点配乐。"

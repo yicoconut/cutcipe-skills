@@ -11,10 +11,16 @@ import numpy as np
 RATE = 44100
 CHORDS = ((50, 57, 62, 66, 69), (43, 55, 59, 62, 69), (47, 54, 59, 62, 66), (45, 57, 61, 64, 71))
 CUES = {
+    "pickup": ((0, 83, .11), (.08, 90, .22)),
+    "progress": ((0, 71, .13), (.14, 78, .2)),
+    "inspect": ((0, 69, .08), (.075, 71, .13)),
+    "collect": ((0, 78, .11), (.10, 81, .12), (.2, 86, .29)),
+    "complete": ((0, 62, .56), (0, 74, .17), (.12, 78, .18), (.24, 81, .21),
+                 (.43, 86, .48), (.43, 78, .53), (.93, 81, .27), (1.23, 86, .76), (1.23, 69, .76)),
     "play": ((0, 81, .11), (.07, 86, .18)),
     "quest": ((0, 74, .16), (.10, 81, .27)),
     "achievement": ((0, 74, .16), (.09, 78, .18), (.18, 81, .23), (.30, 86, .40)),
-    "experience": ((.22, 81, .11), (.39, 85, .13), (.56, 90, .25)),
+    "experience": ((0, 81, .11), (.17, 85, .13), (.34, 90, .25)),
 }
 
 
@@ -41,12 +47,15 @@ def voice(mix, start, length, midi, volume, pan, kind):
     mix[begin:begin + count] += (sound * envelope * volume)[:, None] * weights
 
 
-def compose(duration, mode, cuts, cues):
+def compose(duration, mode, cuts, cues, style="explore", music_gain=1., effects_gain=1.):
     music = np.zeros((round(duration * RATE), 2), dtype=np.float32)
     effects = np.zeros_like(music)
     if mode == "default":
         cuts = list(np.arange(0, duration, 4 * 60 / 96))
     markers = sorted({0.0, duration, *(t for t in cuts if .3 < t < duration - .2)})
+    # Fill long gaps with phrases, always landing back on the next edit.
+    seconds = {"narration":3.16,"explore":2.61,"brisk":2.07}[style]
+    markers=[a+(b-a)*i/n for a,b in zip(markers,markers[1:]) for n in [max(1,round((b-a)/seconds))] for i in range(n)]+[duration]
     for index, (start, end) in enumerate(zip(markers, markers[1:])):
         length = end - start
         chord = CHORDS[index % len(CHORDS)]
@@ -55,6 +64,10 @@ def compose(duration, mode, cuts, cues):
             voice(music, start, length + .34, pitch, .022, pan, "pad")
         phrase = ((.05, chord[2] + 12, -.32), (.26, chord[3] + 12, .36),
                   (.47, chord[4] + 12, .18), (.71, chord[3] + 12, -.24))
+        if style=="brisk":
+            for k in range(4):
+                voice(music,start+k*length/4,.23,chord[0],.08,0,"bass")
+        if style=="narration":phrase=phrase[::2]
         for position, pitch, pan in phrase:
             voice(music, start + length * position, .62, pitch, .09, pan, "bell")
         if length > 2:
@@ -73,15 +86,15 @@ def compose(duration, mode, cuts, cues):
     rms = float(np.sqrt(np.mean(music ** 2)))
     if rms:
         music *= .054 / rms
-    mix = music + effects
+    mix = music * music_gain * (.52 if style=="narration" else 1) + effects * effects_gain
     fade_in, fade_out = min(round(.14 * RATE), len(mix)), min(round(.72 * RATE), len(mix))
     mix[:fade_in] *= np.linspace(0, 1, fade_in)[:, None]
     mix[-fade_out:] *= np.linspace(1, 0, fade_out)[:, None]
     return mix
 
 
-def save_score(path, duration, mode, cuts=(), cues=()):
-    samples = np.clip(compose(duration, mode, cuts, cues), -1, 1)
+def save_score(path, duration, mode, cuts=(), cues=(), **options):
+    samples = np.clip(compose(duration, mode, cuts, cues, **options), -1, 1)
     with wave.open(str(path), "wb") as stream:
         stream.setparams((2, 2, RATE, 0, "NONE", "not compressed"))
         stream.writeframes(np.round(samples * 32767).astype("<i2").tobytes())

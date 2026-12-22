@@ -1,7 +1,7 @@
 {
   "id": "pixel-video-hud",
-  "version": "2.0.0",
-  "title": "像素探险 HUD 2.0",
+  "version": "3.0.0",
+  "title": "EARTH ONLINE · 像素探险 HUD",
   "sourceAspect": "16:9",
   "entry": "params.example.json",
   "dependsOn": [

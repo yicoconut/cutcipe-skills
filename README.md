@@ -78,7 +78,7 @@ Pick one skill for the job. Each name opens its setup instructions.
 | [`space-tunnel`](skills/space-tunnel/SKILL.md) | Build a 3D tunnel of shards that move on the beat. | FFmpeg · Python · Node (Hypit) · Chrome |
 | [`neon-video-hud`](skills/neon-video-hud/SKILL.md) | Add missions, a moving minimap and XP to street footage. | macOS · Python 3.11+ · Pillow · FFmpeg |
 | [`pixel-quest-hud`](skills/pixel-quest-hud/) | [Watch Sunny Ridge](skills/pixel-quest-hud/examples/sunny-ridge.mp4), then send a video for a timed quest, pickups, XP, music and cues. | Node.js 22.2+ · FFmpeg · Chrome or Chromium |
-| [`pixel-video-hud`](skills/pixel-video-hud/SKILL.md) | Turn a walk into a pixel adventure with dialogue and clues. | Python 3.11+ · Pillow · NumPy · FFmpeg |
+| [`pixel-video-hud`](skills/pixel-video-hud/) | [Preview EARTH ONLINE](skills/pixel-video-hud/examples/preview.mp4) and add quests, dialogue, items and a timed score to your video. | Python 3.11+ · Pillow · NumPy · FFmpeg |
 
 **When editing your footage**, ask the agent to inspect the shots and show a timecoded plan. Approve the cuts first, then review three frames or a short motion preview. Check framing, sound and transitions before accepting the final export.
 
@@ -149,7 +149,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
 | [`pixel-quest-hud` 晴风岭 · 像素任务 HUD](skills/pixel-quest-hud/) | [先看样片](skills/pixel-quest-hud/examples/sunny-ridge.mp4)，再直接发视频。读完画面和口播后按场景编排任务、道具、奖励和音乐，保留原声。 |
-| `pixel-video-hud` 像素探险 HUD 2.0 | 逐字对白、按键调查、图鉴和 XP 结算，支持原画质叠加 |
+| [`pixel-video-hud` EARTH ONLINE · 像素探险 HUD 3.0](skills/pixel-video-hud/) | [先看 18 秒动效](skills/pixel-video-hud/examples/preview.mp4)，再发视频。确认角色、开场标题和原声后，按镜头与口播设计剧情、奖励和配乐 |
 | `neon-video-hud` 霓虹游戏 HUD | 给实拍加动态地图、任务和 XP，交付成片及可编辑的事件文件 |
 | `motion-prompt` 动效参考 | 按 Cutcipe 编号或网址查找动效、提示词和绘制代码，跟随实际素材时长 |
 
