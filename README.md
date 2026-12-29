@@ -4,7 +4,7 @@
 
 Edit video locally with **Codex or Claude Code**. Add bilingual captions, place a title behind a moving subject or turn a night walk into a game.
 
-**[Browse templates ↗](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=browse)** · [Try the demo](#try-the-demo) · [All 12 skills](#choose-a-skill) · [Español](#español) · [中文](#中文说明)
+**[Browse templates ↗](https://cutcipe.com/?utm_source=github&utm_medium=readme&utm_campaign=skills_en&utm_content=browse)** · [Try the demo](#try-the-demo) · [All skills](#choose-a-skill) · [Español](#español) · [中文](#中文说明)
 
 ## Try the demo
 
@@ -70,6 +70,7 @@ Pick one skill for the job. Each name opens its setup instructions.
 |:---|:---|:---|
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Find an effect by number or URL and adapt its prompt and Canvas code. | Node 18+ · offline after install |
 | [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Review a timestamped list of pauses, fillers and repeated takes before cutting. | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
+| [`tiktok-commerce`](skills/tiktok-commerce/SKILL.md) | Edit vertical product videos. Compare three five-second openings, check product claims against the footage, then export the selected cut. |
 | [`podcast-edit`](skills/podcast-edit/SKILL.md) | Edit a video podcast with word highlights, bilingual captions and speaker titles. Review the cuts before exporting MP4 and SRT. [macOS setup](skills/podcast-edit/references/video.md) |
 | [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Preview a talking head with bilingual captions and screen recordings. | FFmpeg · Python · Pillow · NumPy · OpenCV |
 | [`ktv-captions`](skills/ktv-captions/SKILL.md) | Highlight Chinese words in time with speech, with English below. Export ASS or SRT. | FFmpeg · faster-whisper |
@@ -139,7 +140,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 [浏览模板](https://cutcipe.com/?lang=zh&utm_source=github&utm_medium=readme&utm_campaign=skills_zh&utm_content=library) · [示例视频](motion-library/assets/samples/presenter.mp4?raw=true) · [时间码和示例文案](motion-library/assets/samples/script.json?raw=true)
 
 <details>
-<summary><b>查看全部 12 个 Skill 和安装说明</b></summary>
+<summary><b>查看全部 Skill 和安装说明</b></summary>
 
 | Skill | 用途 |
 |---|---|
@@ -149,6 +150,7 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 | `title-package` 标题包装 | 电影片名、章节卡、地点标签、打字机、合拢、砸字、人名条 |
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
+| [`tiktok-commerce` TikTok 电商短视频](skills/tiktok-commerce/SKILL.md) | 核对商品信息，按目标买家的疑问比较三种前五秒开场，再剪辑并导出竖屏成片。 |
 | [`podcast-edit` 双语访谈 · 视频播客剪辑](skills/podcast-edit/SKILL.md) | 对齐访谈机位、核对剪点和翻译，生成带逐词高亮、人物卡和声波的双语视频及 SRT 字幕。 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
 | [`pixel-quest-hud` 晴风岭 · 像素任务 HUD](skills/pixel-quest-hud/) | [先看样片](skills/pixel-quest-hud/examples/sunny-ridge.mp4)，再直接发视频。读完画面和口播后按场景编排任务、道具、奖励和音乐，保留原声。 |

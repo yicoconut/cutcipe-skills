@@ -1,0 +1,179 @@
+{
+  "subtitle_audit": "示例素材为收纳包演示。原字幕只列商品名，未说明耳机和线材放在哪里。按新素材替换本例全部时间、依据与文案。",
+  "audiences": {
+    "travel": {
+      "who": "出行时需要收纳充电线和耳机的人",
+      "pain": "打开包时要翻找耳机，线材容易混在一起。",
+      "basis": "示例镜头拍到在包里翻找物件，需用本次素材复核。",
+      "status": "hypothesis",
+      "selling_point": "通过开合和分格实拍说明物件放置位置。"
+    }
+  },
+  "hooks": {
+    "visual": {
+      "audience": "travel",
+      "answer": "打开包能看见分开的线材和耳机。",
+      "bridge": "接完整装包演示。",
+      "beats": [
+        {
+          "shot": {
+            "source": [
+              0,
+              0.96
+            ],
+            "until": 1
+          },
+          "visual": "拉开拉链",
+          "lines": [
+            "UNZIP"
+          ],
+          "voice": "Watch this.",
+          "sound": "拉链声",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              1,
+              2.96
+            ],
+            "until": 3
+          },
+          "visual": "取出耳机",
+          "lines": [
+            "EARBUDS HERE"
+          ],
+          "voice": "Earbuds on this side.",
+          "sound": "轻拍",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              3,
+              4.96
+            ],
+            "until": 5
+          },
+          "visual": "展示另一侧",
+          "lines": [
+            "CABLE HERE"
+          ],
+          "voice": "Cable on the other.",
+          "sound": "落点",
+          "refs": []
+        }
+      ]
+    },
+    "curiosity": {
+      "audience": "travel",
+      "answer": "揭示耳机所在小袋。",
+      "bridge": "接完整包身。",
+      "beats": [
+        {
+          "shot": {
+            "source": [
+              0,
+              0.96
+            ],
+            "until": 1
+          },
+          "visual": "在包中翻找",
+          "lines": [
+            "LOST AGAIN?"
+          ],
+          "voice": "Again?",
+          "sound": "衣料声",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              1,
+              2.96
+            ],
+            "until": 3
+          },
+          "visual": "手伸向口袋",
+          "lines": [
+            "WHERE ARE THEY?"
+          ],
+          "voice": "Where are the earbuds?",
+          "sound": "短暂停顿",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              3,
+              4.96
+            ],
+            "until": 5
+          },
+          "visual": "打开小袋",
+          "lines": [
+            "RIGHT HERE"
+          ],
+          "voice": "Right here.",
+          "sound": "拉链声",
+          "refs": []
+        }
+      ]
+    },
+    "checklist": {
+      "audience": "travel",
+      "answer": "展示两类随身物品各自的位置。",
+      "bridge": "接合包镜头。",
+      "beats": [
+        {
+          "shot": {
+            "source": [
+              0,
+              0.96
+            ],
+            "until": 1
+          },
+          "visual": "摊开随身物品",
+          "lines": [
+            "PACK WITH ME"
+          ],
+          "voice": "Packing?",
+          "sound": "轻响",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              1,
+              2.96
+            ],
+            "until": 3
+          },
+          "visual": "放耳机",
+          "lines": [
+            "EARBUDS"
+          ],
+          "voice": "Earbuds in.",
+          "sound": "轻拍",
+          "refs": []
+        },
+        {
+          "shot": {
+            "source": [
+              3,
+              4.96
+            ],
+            "until": 5
+          },
+          "visual": "放入充电线",
+          "lines": [
+            "CHARGING CABLE"
+          ],
+          "voice": "Charging cable in.",
+          "sound": "轻拍",
+          "refs": []
+        }
+      ]
+    }
+  }
+}
