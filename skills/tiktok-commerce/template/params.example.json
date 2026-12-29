@@ -1,0 +1,155 @@
+{
+  "seconds": 22,
+  "accent": "#ff792e",
+  "facts": {},
+  "shots": [
+    {
+      "until": 1,
+      "source": [
+        8,
+        8.96
+      ],
+      "zoom": [
+        1.06,
+        1
+      ]
+    },
+    {
+      "until": 3,
+      "source": [
+        0,
+        1.96
+      ],
+      "zoom": [
+        1,
+        1.06
+      ]
+    },
+    {
+      "until": 5,
+      "source": [
+        10,
+        11.96
+      ],
+      "zoom": [
+        1.06,
+        1
+      ]
+    },
+    {
+      "until": 8,
+      "source": [
+        2,
+        4.96
+      ],
+      "zoom": [
+        1,
+        1.06
+      ]
+    },
+    {
+      "until": 12,
+      "source": [
+        12,
+        15.96
+      ],
+      "zoom": [
+        1.06,
+        1
+      ]
+    },
+    {
+      "until": 15,
+      "source": [
+        5,
+        7.96
+      ],
+      "zoom": [
+        1,
+        1.06
+      ]
+    },
+    {
+      "until": 18,
+      "source": [
+        16,
+        18.96
+      ],
+      "zoom": [
+        1.06,
+        1
+      ]
+    },
+    {
+      "until": 21.5,
+      "source": [
+        19,
+        22.46
+      ],
+      "zoom": [
+        1,
+        1.06
+      ]
+    },
+    {
+      "until": 22,
+      "source": [
+        7.5,
+        7.96
+      ],
+      "zoom": [
+        1.06,
+        1
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "time": [
+        0,
+        3
+      ],
+      "lines": [
+        "WHAT’S",
+        "INSIDE?"
+      ]
+    },
+    {
+      "time": [
+        3,
+        5
+      ],
+      "lines": [
+        "TAKE A LOOK"
+      ]
+    },
+    {
+      "time": [
+        5,
+        8
+      ],
+      "lines": [
+        "UP CLOSE"
+      ]
+    },
+    {
+      "time": [
+        12,
+        15
+      ],
+      "lines": [
+        "IN USE"
+      ]
+    },
+    {
+      "time": [
+        18,
+        21.5
+      ],
+      "lines": [
+        "CHECK",
+        "THE DETAILS"
+      ]
+    }
+  ]
+}

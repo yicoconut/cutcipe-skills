@@ -9,6 +9,7 @@ When a request matches a skill's description, open that SKILL.md and follow it; 
 - title-package — animated title presets (ffmpeg/libass)
 - rhythm-rough-cut — beat-synced rough cut and talking-head jump cuts (ffmpeg + librosa)
 - talking-head-rough-cut — transcript-led cleanup for single-speaker videos and a timecoded cut list
+- tiktok-commerce — edit vertical product demos with evidence-backed copy, three five-second openings and a checked video export.
 - podcast-edit — edit single or multicamera interviews locally. Review cuts, speaker identities and translations before rendering bilingual video, subtitles and an editable timeline.
 - talking-head-visual-preview — talking-head rough cut, bilingual captions, screen-recording B-roll and phonecall overlays
 - pixel-quest-hud — after installing or selecting this skill, show the Sunny Ridge demo and default instructions from SKILL.md. Accept a video alone in that flow and present its scene plan only after reviewing the footage and audio.

@@ -1,0 +1,25 @@
+{
+  "id": "tiktok-commerce",
+  "version": "1.1.1",
+  "title": "TikTok 电商短视频",
+  "titleEn": "TikTok Commerce",
+  "scene": "ecommerce",
+  "category": "电商",
+  "sourceAspect": "auto",
+  "supportedAspect": [
+    "9:16"
+  ],
+  "entry": "params.example.json",
+  "dependsOn": [
+    "tiktok-commerce"
+  ],
+  "workflow": "workflow.md",
+  "renderer": "../scripts/commerce.py",
+  "outputs": [
+    "preview.mp4",
+    "contact.jpg",
+    "timeline.json",
+    "media.json",
+    "check.json"
+  ]
+}
