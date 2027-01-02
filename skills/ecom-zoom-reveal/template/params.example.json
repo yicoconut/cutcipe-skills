@@ -1,0 +1,122 @@
+{
+  "style": "ecom-zoom-reveal",
+  "audience": "需要辨认纹理像皮革的手机壳实际特点的购买者（示例）",
+  "expectation": "A WALLET?",
+  "reality": "形似钱包的皮纹，拉远看到镜头开孔。",
+  "bridge": "接实际使用过程，说明适用条件。",
+  "facts": {
+    "demo": {
+      "text": "形似钱包的皮纹，拉远看到镜头开孔。",
+      "source": "示例，请替换为本次原片时间码和证据",
+      "status": "example"
+    }
+  },
+  "beats": [
+    {
+      "role": "detail",
+      "shot": {
+        "source": [
+          0,
+          1.1667
+        ],
+        "until": 1.2,
+        "zoom": [
+          2.3,
+          2.5
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "A WALLET?"
+      ],
+      "voice": "A wallet?",
+      "sound": "环境声"
+    },
+    {
+      "role": "pullback",
+      "shot": {
+        "source": [
+          1.2,
+          1.9667
+        ],
+        "until": 2,
+        "zoom": [
+          2.5,
+          1.05
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "LOOK CLOSER"
+      ],
+      "voice": "Look closer",
+      "sound": "短暂停顿"
+    },
+    {
+      "role": "identity",
+      "shot": {
+        "source": [
+          2,
+          3.4667
+        ],
+        "until": 3.5,
+        "zoom": [
+          1.05,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "PHONE CASE"
+      ],
+      "voice": "Phone case",
+      "sound": "重拍",
+      "refs": [
+        "demo"
+      ],
+      "proof": "形似钱包的皮纹，拉远看到镜头开孔。",
+      "target": [
+        0.15,
+        0.28,
+        0.7,
+        0.26
+      ]
+    },
+    {
+      "role": "proof",
+      "shot": {
+        "source": [
+          3.5,
+          4.9667
+        ],
+        "until": 5,
+        "zoom": [
+          1,
+          1.09
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "CAMERA CUTOUT"
+      ],
+      "voice": "Camera cutout",
+      "sound": "回到正文节奏",
+      "refs": [
+        "demo"
+      ],
+      "proof": "形似钱包的皮纹，拉远看到镜头开孔。"
+    }
+  ]
+}

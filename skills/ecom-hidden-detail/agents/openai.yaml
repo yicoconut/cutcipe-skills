@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商 · 卖点反转 · 还有一层"
+  short_description: "为电商短视频制作五秒竖屏开场，使用卖点反转手法展示产品细节"
+  default_prompt: "使用 $ecom-hidden-detail 从附件选取真实镜头，制作一条五秒竖屏卖点反转开场，附上接回正文的建议。"

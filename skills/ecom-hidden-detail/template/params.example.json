@@ -1,0 +1,126 @@
+{
+  "style": "ecom-hidden-detail",
+  "audience": "需要辨认有隐藏夹层的帆布袋实际特点的购买者（示例）",
+  "expectation": "JUST A TOTE?",
+  "reality": "看起来是普通布袋，拉动侧边拉环露出装钥匙的暗袋。",
+  "bridge": "接实际使用过程，说明适用条件。",
+  "facts": {
+    "demo": {
+      "text": "看起来是普通布袋，拉动侧边拉环露出装钥匙的暗袋。",
+      "source": "示例，请替换为本次原片时间码和证据",
+      "status": "example"
+    }
+  },
+  "beats": [
+    {
+      "role": "obvious",
+      "shot": {
+        "source": [
+          0,
+          1.1667
+        ],
+        "until": 1.2,
+        "zoom": [
+          1.2,
+          1.22
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "JUST A TOTE?"
+      ],
+      "voice": "Just a tote?",
+      "sound": "环境声"
+    },
+    {
+      "role": "clue",
+      "shot": {
+        "source": [
+          1.2,
+          1.9667
+        ],
+        "until": 2,
+        "zoom": [
+          1.25,
+          1.25
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "focus_end": [
+          0.58,
+          0.55
+        ]
+      },
+      "lines": [
+        "PULL THE TAB"
+      ],
+      "voice": "Pull the tab",
+      "sound": "短暂停顿"
+    },
+    {
+      "role": "extra",
+      "shot": {
+        "source": [
+          2,
+          3.4667
+        ],
+        "until": 3.5,
+        "zoom": [
+          1.25,
+          1.3
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "HIDDEN POCKET"
+      ],
+      "voice": "Hidden pocket",
+      "sound": "重拍",
+      "refs": [
+        "demo"
+      ],
+      "proof": "看起来是普通布袋，拉动侧边拉环露出装钥匙的暗袋。",
+      "target": [
+        0.15,
+        0.28,
+        0.7,
+        0.26
+      ]
+    },
+    {
+      "role": "proof",
+      "shot": {
+        "source": [
+          3.5,
+          4.9667
+        ],
+        "until": 5,
+        "zoom": [
+          1.14,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "KEYS GO HERE"
+      ],
+      "voice": "Keys go here",
+      "sound": "回到正文节奏",
+      "refs": [
+        "demo"
+      ],
+      "proof": "看起来是普通布袋，拉动侧边拉环露出装钥匙的暗袋。"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ecom-fine-print",
+  "version": "1.0.0",
+  "title": "规格反转 · 看清单位",
+  "titleEn": "Fine Print Flip",
+  "scene": "ecommerce",
+  "category": "电商",
+  "sourceAspect": "auto",
+  "supportedAspect": [
+    "9:16"
+  ],
+  "ratio": "9:16",
+  "previewRatio": "9:16",
+  "entry": "params.example.json",
+  "renderer": "../scripts/reveal.py",
+  "workflow": "workflow.md",
+  "dependsOn": [
+    "ecom-fine-print"
+  ],
+  "effect": "fineprint",
+  "accent": "#65EAD3",
+  "roles": [
+    "number",
+    "qualifier",
+    "correction",
+    "context"
+  ],
+  "outputs": [
+    "preview.mp4",
+    "timeline.json",
+    "brief.json",
+    "contact.jpg",
+    "media.json",
+    "check.json"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "style": "ecom-decoy-cut",
+  "audience": "需要辨认桌面理线夹实际特点的购买者（示例）",
+  "expectation": "NEW KEYBOARD?",
+  "reality": "镜头从键盘沿线移动，最终指向固定线缆的小夹子。",
+  "bridge": "接实际使用过程，说明适用条件。",
+  "facts": {
+    "demo": {
+      "text": "镜头从键盘沿线移动，最终指向固定线缆的小夹子。",
+      "source": "示例，请替换为本次原片时间码和证据",
+      "status": "example"
+    }
+  },
+  "beats": [
+    {
+      "role": "prop",
+      "shot": {
+        "source": [
+          0,
+          1.1667
+        ],
+        "until": 1.2,
+        "zoom": [
+          1.15,
+          1.2
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "NEW KEYBOARD?"
+      ],
+      "voice": "New keyboard?",
+      "sound": "环境声"
+    },
+    {
+      "role": "misdirect",
+      "shot": {
+        "source": [
+          1.2,
+          1.9667
+        ],
+        "until": 2,
+        "zoom": [
+          1.4,
+          1.4
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "focus_end": [
+          0.58,
+          0.55
+        ]
+      },
+      "lines": [
+        "FOLLOW THE CORD"
+      ],
+      "voice": "Follow the cord",
+      "sound": "短暂停顿"
+    },
+    {
+      "role": "switch",
+      "shot": {
+        "source": [
+          2,
+          3.4667
+        ],
+        "until": 3.5,
+        "zoom": [
+          1,
+          1.09
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "CABLE CLIP"
+      ],
+      "voice": "Cable clip",
+      "sound": "重拍",
+      "refs": [
+        "demo"
+      ],
+      "proof": "镜头从键盘沿线移动，最终指向固定线缆的小夹子。",
+      "target": [
+        0.15,
+        0.28,
+        0.7,
+        0.26
+      ]
+    },
+    {
+      "role": "hero",
+      "shot": {
+        "source": [
+          3.5,
+          4.9667
+        ],
+        "until": 5,
+        "zoom": [
+          1.1,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "STAYS ON THE DESK"
+      ],
+      "voice": "Stays on the desk",
+      "sound": "回到正文节奏",
+      "refs": [
+        "demo"
+      ],
+      "proof": "镜头从键盘沿线移动，最终指向固定线缆的小夹子。"
+    }
+  ]
+}

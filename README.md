@@ -71,6 +71,10 @@ Pick one skill for the job. Each name opens its setup instructions.
 | [`motion-prompt`](skills/motion-prompt/SKILL.md) | Find an effect by number or URL and adapt its prompt and Canvas code. | Node 18+ · offline after install |
 | [`talking-head-rough-cut`](skills/talking-head-rough-cut/SKILL.md) | Review a timestamped list of pauses, fillers and repeated takes before cutting. | Timestamped transcript or audio review · FFmpeg for optional MP4 rendering |
 | [`tiktok-commerce`](skills/tiktok-commerce/SKILL.md) | Edit vertical product videos. Compare three five-second openings, check product claims against the footage, then export the selected cut. |
+| [`ecom-zoom-reveal`](skills/ecom-zoom-reveal/SKILL.md) | Start with a macro shot and pull back to reveal the product. [Preview](https://cutcipe.com/templates/ecom-zoom-reveal) | Python · FFmpeg · [dependencies](skills/ecom-zoom-reveal/requirements.txt) |
+| [`ecom-fine-print`](skills/ecom-fine-print/SKILL.md) | Show the unit or qualifier that changes how a shopper reads the label. [Preview](https://cutcipe.com/templates/ecom-fine-print) | Python · FFmpeg · [dependencies](skills/ecom-fine-print/requirements.txt) |
+| [`ecom-decoy-cut`](skills/ecom-decoy-cut/SKILL.md) | Shift focus from a prop to the product in use. [Preview](https://cutcipe.com/templates/ecom-decoy-cut) | Python · FFmpeg · [dependencies](skills/ecom-decoy-cut/requirements.txt) |
+| [`ecom-hidden-detail`](skills/ecom-hidden-detail/SKILL.md) | Reveal a hidden feature and show how it works. [Preview](https://cutcipe.com/templates/ecom-hidden-detail) | Python · FFmpeg · [dependencies](skills/ecom-hidden-detail/requirements.txt) |
 | [`podcast-edit`](skills/podcast-edit/SKILL.md) | Edit a video podcast with word highlights, bilingual captions and speaker titles. Review the cuts before exporting MP4 and SRT. [macOS setup](skills/podcast-edit/references/video.md) |
 | [`talking-head-visual-preview`](skills/talking-head-visual-preview/SKILL.md) | Preview a talking head with bilingual captions and screen recordings. | FFmpeg · Python · Pillow · NumPy · OpenCV |
 | [`ktv-captions`](skills/ktv-captions/SKILL.md) | Highlight Chinese words in time with speech, with English below. Export ASS or SRT. | FFmpeg · faster-whisper |
@@ -151,6 +155,10 @@ Respeta la duración de cada frase. Muéstrame el plan y espera mi aprobación.
 | `rhythm-rough-cut` 节奏粗剪 | 素材打分 + 按音乐节拍卡点，输出可改的剪辑表；口播一键去停顿 |
 | `talking-head-rough-cut` 口播粗剪 | 去口癖、重复录制和长停顿，保留自然呼吸，先提供带时间码的剪辑清单 |
 | [`tiktok-commerce` TikTok 电商短视频](skills/tiktok-commerce/SKILL.md) | 核对商品信息，按目标买家的疑问比较三种前五秒开场，再剪辑并导出竖屏成片。 |
+| [`ecom-zoom-reveal` 局部反转 · 猜错了](skills/ecom-zoom-reveal/SKILL.md) | 微距开场，拉远揭晓商品。 [预览](https://cutcipe.com/templates/ecom-zoom-reveal?lang=zh) |
+| [`ecom-fine-print` 规格反转 · 看清单位](skills/ecom-fine-print/SKILL.md) | 放大包装上的单位或限定语，讲清规格。 [预览](https://cutcipe.com/templates/ecom-fine-print?lang=zh) |
+| [`ecom-decoy-cut` 主角反转 · 猜错商品](skills/ecom-decoy-cut/SKILL.md) | 从抢眼的道具切到真正使用的商品。 [预览](https://cutcipe.com/templates/ecom-decoy-cut?lang=zh) |
+| [`ecom-hidden-detail` 卖点反转 · 还有一层](skills/ecom-hidden-detail/SKILL.md) | 打开隐藏结构，展示卖点和实际用途。 [预览](https://cutcipe.com/templates/ecom-hidden-detail?lang=zh) |
 | [`podcast-edit` 双语访谈 · 视频播客剪辑](skills/podcast-edit/SKILL.md) | 对齐访谈机位、核对剪点和翻译，生成带逐词高亮、人物卡和声波的双语视频及 SRT 字幕。 |
 | `talking-head-visual-preview` 口播剪辑与画面预览 | 粗剪、双语字幕和操作录屏 B-roll，内含 phonecall 模板与两轮确认流程 |
 | [`pixel-quest-hud` 晴风岭 · 像素任务 HUD](skills/pixel-quest-hud/) | [先看样片](skills/pixel-quest-hud/examples/sunny-ridge.mp4)，再直接发视频。读完画面和口播后按场景编排任务、道具、奖励和音乐，保留原声。 |
