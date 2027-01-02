@@ -1,0 +1,36 @@
+{
+  "id": "ecom-hidden-detail",
+  "version": "1.0.0",
+  "title": "卖点反转 · 还有一层",
+  "titleEn": "Hidden Detail",
+  "scene": "ecommerce",
+  "category": "电商",
+  "sourceAspect": "auto",
+  "supportedAspect": [
+    "9:16"
+  ],
+  "ratio": "9:16",
+  "previewRatio": "9:16",
+  "entry": "params.example.json",
+  "renderer": "../scripts/reveal.py",
+  "workflow": "workflow.md",
+  "dependsOn": [
+    "ecom-hidden-detail"
+  ],
+  "effect": "extra",
+  "accent": "#FFADCF",
+  "roles": [
+    "obvious",
+    "clue",
+    "extra",
+    "proof"
+  ],
+  "outputs": [
+    "preview.mp4",
+    "timeline.json",
+    "brief.json",
+    "contact.jpg",
+    "media.json",
+    "check.json"
+  ]
+}

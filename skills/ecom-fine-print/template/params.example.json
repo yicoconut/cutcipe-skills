@@ -1,0 +1,122 @@
+{
+  "style": "ecom-fine-print",
+  "audience": "需要辨认按对出售的袜子实际特点的购买者（示例）",
+  "expectation": "SINGLE SOCK?",
+  "reality": "看起来只有一只，包装注明按对出售，最后同时展示两只。",
+  "bridge": "接实际使用过程，说明适用条件。",
+  "facts": {
+    "demo": {
+      "text": "看起来只有一只，包装注明按对出售，最后同时展示两只。",
+      "source": "示例，请替换为本次原片时间码和证据",
+      "status": "example"
+    }
+  },
+  "beats": [
+    {
+      "role": "number",
+      "shot": {
+        "source": [
+          0,
+          1.1667
+        ],
+        "until": 1.2,
+        "zoom": [
+          1,
+          1.16
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "SINGLE SOCK?"
+      ],
+      "voice": "Single sock?",
+      "sound": "环境声"
+    },
+    {
+      "role": "qualifier",
+      "shot": {
+        "source": [
+          1.2,
+          1.9667
+        ],
+        "until": 2,
+        "zoom": [
+          1.18,
+          1.41
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "CHECK THE PACK"
+      ],
+      "voice": "Check the pack",
+      "sound": "短暂停顿"
+    },
+    {
+      "role": "correction",
+      "shot": {
+        "source": [
+          2,
+          3.4667
+        ],
+        "until": 3.5,
+        "zoom": [
+          1.4,
+          1.4
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "SOLD IN PAIRS"
+      ],
+      "voice": "Sold in pairs",
+      "sound": "重拍",
+      "refs": [
+        "demo"
+      ],
+      "proof": "看起来只有一只，包装注明按对出售，最后同时展示两只。",
+      "target": [
+        0.15,
+        0.28,
+        0.7,
+        0.26
+      ]
+    },
+    {
+      "role": "context",
+      "shot": {
+        "source": [
+          3.5,
+          4.9667
+        ],
+        "until": 5,
+        "zoom": [
+          1.16,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "lines": [
+        "LEFT + RIGHT"
+      ],
+      "voice": "Left + right",
+      "sound": "回到正文节奏",
+      "refs": [
+        "demo"
+      ],
+      "proof": "看起来只有一只，包装注明按对出售，最后同时展示两只。"
+    }
+  ]
+}

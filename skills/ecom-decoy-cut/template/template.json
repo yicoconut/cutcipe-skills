@@ -1,0 +1,36 @@
+{
+  "id": "ecom-decoy-cut",
+  "version": "1.0.0",
+  "title": "主角反转 · 猜错商品",
+  "titleEn": "Wrong Hero",
+  "scene": "ecommerce",
+  "category": "电商",
+  "sourceAspect": "auto",
+  "supportedAspect": [
+    "9:16"
+  ],
+  "ratio": "9:16",
+  "previewRatio": "9:16",
+  "entry": "params.example.json",
+  "renderer": "../scripts/reveal.py",
+  "workflow": "workflow.md",
+  "dependsOn": [
+    "ecom-decoy-cut"
+  ],
+  "effect": "decoy",
+  "accent": "#B8F65A",
+  "roles": [
+    "prop",
+    "misdirect",
+    "switch",
+    "hero"
+  ],
+  "outputs": [
+    "preview.mp4",
+    "timeline.json",
+    "brief.json",
+    "contact.jpg",
+    "media.json",
+    "check.json"
+  ]
+}
